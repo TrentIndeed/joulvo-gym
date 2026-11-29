@@ -3,8 +3,8 @@
 Copyright (c) 2026 Trent ([@TrentIndeed](https://github.com/TrentIndeed)), the maker of Joulvo Gym (formerly Kinetiq Gym).
 
 Joulvo Gym is open hardware in development. V1's design files are released after the physical prototype has been built and
-load-tested. V0's design files (the earlier, 3D-printed design) will be available once a verification pass is done. They will
-not have been load-tested, and building V0 is not recommended. When they are released, both come under these licences:
+load-tested. V0's design files (the earlier, 3D-printed design) are in `v0/`. They have not been load-tested, and building V0 is
+not recommended. V0's files come under these licences now, and V1's will when they are released:
 
 | What | Licence | Full text |
 |---|---|---|
