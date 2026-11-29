@@ -1,0 +1,2602 @@
+{
+ "name": "Joulvo Gym V0 design files",
+ "status": "released 2026-11-28; not recommended to build; not load-tested",
+ "built": "2026-11-27",
+ "licences": {
+  "hardware": "CERN-OHL-S-2.0",
+  "documentation": "CC-BY-SA-4.0",
+  "software": "GPL-3.0"
+ },
+ "counts": {
+  "files": 146,
+  "bytes": 71676272,
+  "printed_parts": 44,
+  "stl": 44,
+  "step": 44
+ },
+ "parts": [
+  {
+   "file": "frame",
+   "qty": 1,
+   "group": "Chassis",
+   "version": "original (Oct 26)",
+   "source": "Plate 1",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 48950,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 407948.56,
+    "extents": [
+     251.0,
+     123.35,
+     99.8
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 407939.58007803635,
+    "area": 126586.17315144968,
+    "principal_moments": [
+     911044460.4611071,
+     2275665763.1801395,
+     2767840109.59224
+    ],
+    "extents": [
+     251.15,
+     123.35,
+     99.8
+    ]
+   },
+   "volume_diff_pct": 0.002,
+   "area_diff_pct": 0.001,
+   "inertia_diff_pct": 0.002,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "side_left",
+   "qty": 1,
+   "group": "Chassis",
+   "version": "original (Oct 27)",
+   "source": "Plate 2",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 48230,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 255387.92,
+    "extents": [
+     171.6,
+     163.0,
+     100.4
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 255387.6376852288,
+    "area": 73643.32192744187,
+    "principal_moments": [
+     521552964.40681636,
+     738407429.8599758,
+     962246615.11446
+    ],
+    "extents": [
+     171.6,
+     163.99,
+     101.78
+    ]
+   },
+   "volume_diff_pct": 0.0,
+   "area_diff_pct": 0.001,
+   "inertia_diff_pct": 0.001,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "side_right",
+   "qty": 1,
+   "group": "Chassis",
+   "version": "original (Oct 28)",
+   "source": "Plate 3",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 36832,
+    "bodies": 1,
+    "watertight": false,
+    "winding_consistent": true,
+    "volume": 175872.08,
+    "extents": [
+     144.5,
+     169.5,
+     99.8
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 175870.10253917324,
+    "area": 79014.1924438141,
+    "principal_moments": [
+     314640725.15826595,
+     637644445.5743076,
+     700744025.299783
+    ],
+    "extents": [
+     144.5,
+     169.5,
+     99.8
+    ]
+   },
+   "volume_diff_pct": 0.001,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.001,
+   "problems": [],
+   "accepted": {
+    "STL not watertight": "one non-manifold edge, 0.1 mm long, where two faces of the solid meet edge to edge; it is in the original CAD (the STEP re-tessellated has it too, and the STEP is one valid solid). The part was printed from this file. Left as it is: no geometry invented."
+   }
+  },
+  {
+   "file": "top_tie",
+   "qty": 1,
+   "group": "Chassis",
+   "version": "original (Oct 30)",
+   "source": "Plate 6",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 2076,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 22343.78,
+    "extents": [
+     103.0,
+     38.0,
+     10.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 22343.613309693214,
+    "area": 7947.576087889359,
+    "principal_moments": [
+     1256358.2839477062,
+     22507853.70711407,
+     23386028.405476928
+    ],
+    "extents": [
+     38.0,
+     103.0,
+     10.0
+    ]
+   },
+   "volume_diff_pct": 0.001,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.003,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "cover_left_v2",
+   "qty": 1,
+   "group": "Enclosure",
+   "version": "v2 (Oct 31)",
+   "source": "Plate 11",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 51312,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 125526.89,
+    "extents": [
+     202.1,
+     117.72,
+     96.5
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 125528.51213926512,
+    "area": 97561.27219861519,
+    "principal_moments": [
+     285816812.2184822,
+     642783935.944267,
+     770365601.9111384
+    ],
+    "extents": [
+     202.1,
+     121.32,
+     97.24
+    ]
+   },
+   "volume_diff_pct": 0.001,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.002,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "cover_right_v2",
+   "qty": 1,
+   "group": "Enclosure",
+   "version": "v2 (Oct 31)",
+   "source": "Plate 12",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 59662,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 204226.96,
+    "extents": [
+     208.0,
+     169.5,
+     96.5
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 204228.2774907554,
+    "area": 144059.40910287472,
+    "principal_moments": [
+     670787411.0907761,
+     1185818579.4371684,
+     1513518278.1728365
+    ],
+    "extents": [
+     208.0,
+     170.98,
+     97.24
+    ]
+   },
+   "volume_diff_pct": 0.001,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.001,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "rear_io_panel_v3",
+   "qty": 1,
+   "group": "Enclosure",
+   "version": "v3 (Nov 1)",
+   "source": "Plate 21",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 5168,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 3005.44,
+    "extents": [
+     55.8,
+     24.1,
+     6.1
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 3005.364682604216,
+    "area": 3155.2070757139336,
+    "principal_moments": [
+     178713.225919591,
+     764513.8178326461,
+     931211.5628448419
+    ],
+    "extents": [
+     24.1,
+     6.1,
+     55.8
+    ]
+   },
+   "volume_diff_pct": 0.002,
+   "area_diff_pct": 0.001,
+   "inertia_diff_pct": 0.003,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "screen_mount_left",
+   "qty": 1,
+   "group": "Enclosure",
+   "version": "Nov 6",
+   "source": "Plate 31 / 32",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 3068,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 2886.17,
+    "extents": [
+     60.7,
+     14.48,
+     13.59
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 2886.165378425715,
+    "area": 2392.6290755286423,
+    "principal_moments": [
+     84766.27482742877,
+     591955.7113054129,
+     640097.8616960895
+    ],
+    "extents": [
+     14.48,
+     13.59,
+     60.7
+    ]
+   },
+   "volume_diff_pct": 0.0,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.001,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "screen_mount_right",
+   "qty": 1,
+   "group": "Enclosure",
+   "version": "Nov 6",
+   "source": "Plate 31 / 32",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 3092,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 6582.26,
+    "extents": [
+     60.7,
+     38.0,
+     13.59
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 6582.252098425715,
+    "area": 4022.8402755286406,
+    "principal_moments": [
+     784687.9765587299,
+     858455.5196027275,
+     1575558.7307456543
+    ],
+    "extents": [
+     38.0,
+     13.59,
+     60.7
+    ]
+   },
+   "volume_diff_pct": 0.0,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.0,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "drum_v4",
+   "qty": 1,
+   "group": "Drum",
+   "version": "v4, rope maze (Nov 1)",
+   "source": "Plate 18",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 27062,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 93247.1,
+    "extents": [
+     54.0,
+     53.9,
+     112.7
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 93257.74612066873,
+    "area": 24377.268102789534,
+    "principal_moments": [
+     19467613.13242507,
+     139068007.06934908,
+     139087470.06305963
+    ],
+    "extents": [
+     112.7,
+     54.0,
+     53.9
+    ]
+   },
+   "volume_diff_pct": 0.011,
+   "area_diff_pct": 0.005,
+   "inertia_diff_pct": 0.023,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "rope_maze_plate",
+   "qty": 1,
+   "group": "Drum",
+   "version": "Nov 1",
+   "source": "Plate 18",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 19996,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 8924.45,
+    "extents": [
+     53.6,
+     53.25,
+     7.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 8925.554341701529,
+    "area": 5084.442350346292,
+    "principal_moments": [
+     1967653.034669503,
+     2339632.8911433904,
+     4235328.853038899
+    ],
+    "extents": [
+     7.0,
+     53.6,
+     53.6
+    ]
+   },
+   "volume_diff_pct": 0.012,
+   "area_diff_pct": 0.008,
+   "inertia_diff_pct": 0.025,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "bearing_holder_left_v2",
+   "qty": 1,
+   "group": "Drum",
+   "version": "v2 (Nov 1)",
+   "source": "Plate 18",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 8752,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 25278.54,
+    "extents": [
+     53.0,
+     40.0,
+     63.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 25277.893269561264,
+    "area": 10526.261125598654,
+    "principal_moments": [
+     7947194.407907596,
+     10430978.404578634,
+     17226428.722360037
+    ],
+    "extents": [
+     40.0,
+     53.0,
+     63.0
+    ]
+   },
+   "volume_diff_pct": 0.003,
+   "area_diff_pct": 0.001,
+   "inertia_diff_pct": 0.003,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "bearing_holder_right_v2",
+   "qty": 1,
+   "group": "Drum",
+   "version": "v2 (Nov 1)",
+   "source": "Plate 18",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 8752,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 25278.54,
+    "extents": [
+     53.0,
+     40.0,
+     63.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 25277.89326956065,
+    "area": 10526.261125598923,
+    "principal_moments": [
+     7947194.412933946,
+     10430978.409457803,
+     17226428.722210854
+    ],
+    "extents": [
+     40.0,
+     53.0,
+     63.0
+    ]
+   },
+   "volume_diff_pct": 0.003,
+   "area_diff_pct": 0.001,
+   "inertia_diff_pct": 0.003,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "bearing_cheek_left_front_v2",
+   "qty": 1,
+   "group": "Drum",
+   "version": "v2 (Nov 1)",
+   "source": "Plate 18",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 3048,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 3511.0,
+    "extents": [
+     53.0,
+     42.0,
+     2.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 3510.904504690607,
+    "area": 4084.426612151785,
+    "principal_moments": [
+     621822.6744889542,
+     994695.3162888475,
+     1614177.3877746724
+    ],
+    "extents": [
+     2.0,
+     53.0,
+     42.0
+    ]
+   },
+   "volume_diff_pct": 0.003,
+   "area_diff_pct": 0.002,
+   "inertia_diff_pct": 0.001,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "bearing_cheek_left_rear_v2",
+   "qty": 1,
+   "group": "Drum",
+   "version": "v2 (Nov 1)",
+   "source": "Plate 18",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 3048,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 3511.0,
+    "extents": [
+     53.0,
+     42.0,
+     2.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 3510.904504690607,
+    "area": 4084.426612151785,
+    "principal_moments": [
+     621822.6744889636,
+     994695.3162888475,
+     1614177.3877746724
+    ],
+    "extents": [
+     2.0,
+     53.0,
+     42.0
+    ]
+   },
+   "volume_diff_pct": 0.003,
+   "area_diff_pct": 0.002,
+   "inertia_diff_pct": 0.001,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "bearing_cheek_right_front_v2",
+   "qty": 1,
+   "group": "Drum",
+   "version": "v2 (Nov 1)",
+   "source": "Plate 18",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 3048,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 3511.0,
+    "extents": [
+     53.0,
+     42.0,
+     2.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 3510.9045046906076,
+    "area": 4084.426612151785,
+    "principal_moments": [
+     621822.6744889915,
+     994695.3162888587,
+     1614177.3877746724
+    ],
+    "extents": [
+     2.0,
+     53.0,
+     42.0
+    ]
+   },
+   "volume_diff_pct": 0.003,
+   "area_diff_pct": 0.002,
+   "inertia_diff_pct": 0.001,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "bearing_cheek_right_rear_v2",
+   "qty": 1,
+   "group": "Drum",
+   "version": "v2 (Nov 1)",
+   "source": "Plate 18",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 3048,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 3511.0,
+    "extents": [
+     53.0,
+     42.0,
+     2.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 3510.9045046906076,
+    "area": 4084.426612151785,
+    "principal_moments": [
+     621822.674489066,
+     994695.3162889183,
+     1614177.3877746798
+    ],
+    "extents": [
+     2.0,
+     53.0,
+     42.0
+    ]
+   },
+   "volume_diff_pct": 0.003,
+   "area_diff_pct": 0.002,
+   "inertia_diff_pct": 0.001,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "cheek_nut_keeper",
+   "qty": 2,
+   "group": "Drum",
+   "version": "Nov 1",
+   "source": "Plate 18",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 3656,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 2865.5,
+    "extents": [
+     53.0,
+     41.0,
+     2.95
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 2865.608977274146,
+    "area": 2900.6849596580923,
+    "principal_moments": [
+     517135.2755234968,
+     837921.1914229236,
+     1350870.9378480958
+    ],
+    "extents": [
+     2.95,
+     53.0,
+     41.0
+    ]
+   },
+   "volume_diff_pct": 0.004,
+   "area_diff_pct": 0.003,
+   "inertia_diff_pct": 0.02,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "drum_gear_27T",
+   "qty": 1,
+   "group": "Level-wind",
+   "version": "27T, captive nuts (Nov 7)",
+   "source": "Plate 33",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 12424,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 13802.25,
+    "extents": [
+     65.89,
+     65.98,
+     7.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 13802.338276163524,
+    "area": 8356.045564482742,
+    "principal_moments": [
+     3276737.8576366366,
+     3276737.8576373397,
+     6476884.5886401385
+    ],
+    "extents": [
+     7.0,
+     66.0,
+     65.92
+    ]
+   },
+   "volume_diff_pct": 0.001,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.001,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "screw_gear_15T",
+   "qty": 1,
+   "group": "Level-wind",
+   "version": "15T, captive nuts (Nov 7)",
+   "source": "Plate 33",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 8692,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 5830.98,
+    "extents": [
+     41.24,
+     41.35,
+     7.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 5830.937856574927,
+    "area": 4066.3465672311468,
+    "principal_moments": [
+     574369.1446438917,
+     574369.1446463278,
+     1100569.132209912
+    ],
+    "extents": [
+     7.0,
+     41.41,
+     41.31
+    ]
+   },
+   "volume_diff_pct": 0.001,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.0,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "screw_thrust_ring",
+   "qty": 1,
+   "group": "Level-wind",
+   "version": "Nov 7",
+   "source": "Plate 33",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 2016,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 553.29,
+    "extents": [
+     14.6,
+     14.6,
+     5.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 553.3522760216841,
+    "area": 584.1948618983137,
+    "principal_moments": [
+     11023.584310419743,
+     11023.584310427423,
+     19741.534137420356
+    ],
+    "extents": [
+     5.0,
+     14.6,
+     14.6
+    ]
+   },
+   "volume_diff_pct": 0.01,
+   "area_diff_pct": 0.006,
+   "inertia_diff_pct": 0.021,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "gear_tie",
+   "qty": 1,
+   "group": "Level-wind",
+   "version": "Nov 6",
+   "source": "Plate 29 / 32",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 3510,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 4900.34,
+    "extents": [
+     87.05,
+     15.9,
+     19.5
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 4900.390945754958,
+    "area": 4014.4642153878535,
+    "principal_moments": [
+     159473.05480399166,
+     3519402.6825520266,
+     3562218.2056254707
+    ],
+    "extents": [
+     15.9,
+     87.05,
+     19.5
+    ]
+   },
+   "volume_diff_pct": 0.001,
+   "area_diff_pct": 0.001,
+   "inertia_diff_pct": 0.004,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "screw_end_tower_v3",
+   "qty": 1,
+   "group": "Level-wind",
+   "version": "v3 (Nov 6)",
+   "source": "Plate 27 / 32",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 19220,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 26018.24,
+    "extents": [
+     67.0,
+     39.0,
+     33.85
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 26018.181364262233,
+    "area": 11408.378446586548,
+    "principal_moments": [
+     4991118.417396825,
+     10015798.614582505,
+     11955773.616331391
+    ],
+    "extents": [
+     39.0,
+     33.85,
+     67.0
+    ]
+   },
+   "volume_diff_pct": 0.0,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.0,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "left_screw_end_holder_L1b",
+   "qty": 1,
+   "group": "Level-wind",
+   "version": "L1b (Nov 21)",
+   "source": "Plate 44",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 2754,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 21406.41,
+    "extents": [
+     30.55,
+     33.0,
+     69.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 21406.405158359692,
+    "area": 7830.316945120176,
+    "principal_moments": [
+     2241532.823817776,
+     9149583.927045397,
+     10166393.092851117
+    ],
+    "extents": [
+     30.55,
+     33.0,
+     69.0
+    ]
+   },
+   "volume_diff_pct": 0.0,
+   "area_diff_pct": 0.001,
+   "inertia_diff_pct": 0.001,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "fixed_roller_bracket_v3",
+   "qty": 1,
+   "group": "Level-wind",
+   "version": "v3 with rope guides (Nov 20)",
+   "source": "Plate 43",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 33182,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 47248.63,
+    "extents": [
+     79.5,
+     80.0,
+     11.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 47240.00549718168,
+    "area": 20768.791336330596,
+    "principal_moments": [
+     29642350.06959358,
+     32527308.397563335,
+     61148896.95494291
+    ],
+    "extents": [
+     80.05,
+     11.17,
+     79.55
+    ]
+   },
+   "volume_diff_pct": 0.018,
+   "area_diff_pct": 0.003,
+   "inertia_diff_pct": 0.011,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "traveller_frame_v4",
+   "qty": 1,
+   "group": "Level-wind",
+   "version": "v4 with rope guides (Nov 20)",
+   "source": "Plate 43",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 29860,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 23004.52,
+    "extents": [
+     51.78,
+     32.4,
+     48.6
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 23002.21754161757,
+    "area": 12564.411005390128,
+    "principal_moments": [
+     5414270.775184269,
+     7323999.845429953,
+     9991251.652144263
+    ],
+    "extents": [
+     51.78,
+     32.4,
+     48.6
+    ]
+   },
+   "volume_diff_pct": 0.01,
+   "area_diff_pct": 0.002,
+   "inertia_diff_pct": 0.011,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "exit_bearing_housing_v3",
+   "qty": 1,
+   "group": "Exit swivel",
+   "version": "v3 (Nov 1)",
+   "source": "Plate 22",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 14496,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 52452.27,
+    "extents": [
+     79.97,
+     79.97,
+     26.7
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 52443.50735468224,
+    "area": 19860.1258414948,
+    "principal_moments": [
+     36075043.248336315,
+     36075043.393314645,
+     65761510.61335869
+    ],
+    "extents": [
+     80.0,
+     26.7,
+     80.0
+    ]
+   },
+   "volume_diff_pct": 0.017,
+   "area_diff_pct": 0.001,
+   "inertia_diff_pct": 0.015,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "exit_front_retainer_v3",
+   "qty": 1,
+   "group": "Exit swivel",
+   "version": "v3 (Nov 1)",
+   "source": "Plate 21",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 14804,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 8304.07,
+    "extents": [
+     80.0,
+     80.0,
+     4.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 8302.24451909472,
+    "area": 6099.4252024410225,
+    "principal_moments": [
+     5490657.10803304,
+     5490657.108035049,
+     10959858.068285823
+    ],
+    "extents": [
+     80.0,
+     4.0,
+     80.0
+    ]
+   },
+   "volume_diff_pct": 0.022,
+   "area_diff_pct": 0.01,
+   "inertia_diff_pct": 0.017,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "exit_rear_retainer_v4",
+   "qty": 1,
+   "group": "Exit swivel",
+   "version": "v4 (Nov 2)",
+   "source": "Plate 26",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 5016,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 6053.29,
+    "extents": [
+     45.0,
+     45.0,
+     5.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 6053.9782292649315,
+    "area": 3743.9057096958204,
+    "principal_moments": [
+     939534.888202303,
+     947508.5224416896,
+     1861760.4473084086
+    ],
+    "extents": [
+     45.0,
+     5.0,
+     45.0
+    ]
+   },
+   "volume_diff_pct": 0.011,
+   "area_diff_pct": 0.008,
+   "inertia_diff_pct": 0.022,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "exit_carrier_v6",
+   "qty": 1,
+   "group": "Exit swivel",
+   "version": "v6 (Nov 4)",
+   "source": "fixed parts (no plate)",
+   "stl_orientation": "assembly",
+   "stl": {
+    "faces": 38290,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 39787.78,
+    "extents": [
+     51.44,
+     50.2,
+     71.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 39789.199279811386,
+    "area": 21599.868415107096,
+    "principal_moments": [
+     15671257.51631781,
+     18927829.954449322,
+     22216050.29693926
+    ],
+    "extents": [
+     51.44,
+     50.2,
+     71.0
+    ]
+   },
+   "volume_diff_pct": 0.004,
+   "area_diff_pct": 0.002,
+   "inertia_diff_pct": 0.004,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "exit_clamp_bar_left_v6",
+   "qty": 1,
+   "group": "Exit swivel",
+   "version": "v6 (Nov 4)",
+   "source": "fixed parts (no plate)",
+   "stl_orientation": "assembly",
+   "stl": {
+    "faces": 6176,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 3394.22,
+    "extents": [
+     15.66,
+     4.7,
+     66.6
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 3394.199547016022,
+    "area": 2604.5297401285884,
+    "principal_moments": [
+     64786.25521439314,
+     1258328.7172869835,
+     1315561.391208483
+    ],
+    "extents": [
+     15.66,
+     4.7,
+     66.6
+    ]
+   },
+   "volume_diff_pct": 0.001,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.001,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "exit_clamp_bar_right_v6",
+   "qty": 1,
+   "group": "Exit swivel",
+   "version": "v6 (Nov 4)",
+   "source": "fixed parts (no plate)",
+   "stl_orientation": "assembly",
+   "stl": {
+    "faces": 6176,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 3394.22,
+    "extents": [
+     15.66,
+     4.7,
+     66.6
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 3394.1995470173774,
+    "area": 2604.5297401290686,
+    "principal_moments": [
+     64786.25521439314,
+     1258328.7172874312,
+     1315561.3912089665
+    ],
+    "extents": [
+     15.66,
+     4.7,
+     66.6
+    ]
+   },
+   "volume_diff_pct": 0.001,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.001,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "odrive_bracket_v6",
+   "qty": 1,
+   "group": "Electronics mounts",
+   "version": "v6 (Nov 10)",
+   "source": "Plate 40",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 9934,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 15747.52,
+    "extents": [
+     80.7,
+     71.5,
+     21.5
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 15747.29236686869,
+    "area": 8994.35837378448,
+    "principal_moments": [
+     8370335.580074065,
+     12191446.068057198,
+     20087840.75966102
+    ],
+    "extents": [
+     21.5,
+     71.5,
+     80.7
+    ]
+   },
+   "volume_diff_pct": 0.001,
+   "area_diff_pct": 0.001,
+   "inertia_diff_pct": 0.003,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "front_board_plate_v3",
+   "qty": 1,
+   "group": "Electronics mounts",
+   "version": "v3, standoffs built in (Nov 9)",
+   "source": "Plate 34",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 324376,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 24447.15,
+    "extents": [
+     77.5,
+     43.3,
+     21.5
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 24447.146666533947,
+    "area": 11613.341748931964,
+    "principal_moments": [
+     4301948.846128481,
+     13735601.308633015,
+     17520939.278723147
+    ],
+    "extents": [
+     44.83,
+     21.5,
+     77.5
+    ]
+   },
+   "volume_diff_pct": 0.0,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.0,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "wago_bracket_v2",
+   "qty": 1,
+   "group": "Electronics mounts",
+   "version": "v2 (Nov 1)",
+   "source": "Plate 18",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 2688,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 3232.43,
+    "extents": [
+     48.03,
+     24.96,
+     17.2
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 3232.411091578841,
+    "area": 2640.9832691960587,
+    "principal_moments": [
+     162454.3601091689,
+     592931.7346502643,
+     617585.3087713677
+    ],
+    "extents": [
+     17.2,
+     27.95,
+     42.9
+    ]
+   },
+   "volume_diff_pct": 0.001,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.001,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "fan_duct_frame",
+   "qty": 1,
+   "group": "Electronics mounts",
+   "version": "original (Oct 30)",
+   "source": "Plate 9",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 2552,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 5475.27,
+    "extents": [
+     40.0,
+     40.0,
+     11.3
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 5470.046070757042,
+    "area": 4600.8495920948835,
+    "principal_moments": [
+     1311145.789050472,
+     1311145.789050552,
+     2505879.8809717894
+    ],
+    "extents": [
+     40.0,
+     11.3,
+     40.0
+    ]
+   },
+   "volume_diff_pct": 0.095,
+   "area_diff_pct": 0.016,
+   "inertia_diff_pct": 0.074,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "rack_mount_10lb_test",
+   "qty": 1,
+   "group": "Rack mount",
+   "version": "Nov 24 (10 lb test)",
+   "source": "Nov 24 rack mount, its plate 1",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 34652,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 205533.75,
+    "extents": [
+     110.0,
+     91.3,
+     72.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 205531.97146352392,
+    "area": 45436.302782956845,
+    "principal_moments": [
+     230697145.54224923,
+     431252972.3449924,
+     482752465.4685975
+    ],
+    "extents": [
+     110.0,
+     91.3,
+     72.0
+    ]
+   },
+   "volume_diff_pct": 0.001,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.002,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "rack_mount_nut_bar_left",
+   "qty": 1,
+   "group": "Rack mount",
+   "version": "Nov 24 (10 lb test)",
+   "source": "Nov 24 rack mount, its plate 1",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 1348,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 6761.15,
+    "extents": [
+     20.6,
+     66.8,
+     5.2
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 6761.137116268229,
+    "area": 3793.078017074416,
+    "principal_moments": [
+     264885.4416296772,
+     2469593.82495836,
+     2703821.8011780907
+    ],
+    "extents": [
+     20.6,
+     5.2,
+     66.8
+    ]
+   },
+   "volume_diff_pct": 0.0,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.0,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "rack_mount_nut_bar_right",
+   "qty": 1,
+   "group": "Rack mount",
+   "version": "Nov 24 (10 lb test)",
+   "source": "Nov 24 rack mount, its plate 1",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 1348,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 6462.67,
+    "extents": [
+     19.8,
+     66.6,
+     5.2
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 6462.6571162679475,
+    "area": 3667.87801707451,
+    "principal_moments": [
+     224718.51308742104,
+     2418546.9322656053,
+     2613965.0101990243
+    ],
+    "extents": [
+     19.8,
+     5.2,
+     66.6
+    ]
+   },
+   "volume_diff_pct": 0.0,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.0,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "battery_hold_down_pad",
+   "qty": 2,
+   "group": "Battery pads (optional)",
+   "version": "original (Oct 30)",
+   "source": "Plate 10",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 12,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 390.0,
+    "extents": [
+     10.0,
+     39.0,
+     1.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 390.0,
+    "area": 878.0,
+    "principal_moments": [
+     3282.5,
+     49465.0,
+     52682.5
+    ],
+    "extents": [
+     39.0,
+     10.0,
+     1.0
+    ]
+   },
+   "volume_diff_pct": 0.0,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.0,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "battery_separator_pad",
+   "qty": 1,
+   "group": "Battery pads (optional)",
+   "version": "original (Oct 30)",
+   "source": "Plate 10",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 12,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 12126.0,
+    "extents": [
+     141.0,
+     43.0,
+     2.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 12126.0,
+    "area": 12862.0,
+    "principal_moments": [
+     1872456.4999998808,
+     20093792.5,
+     21958165.0
+    ],
+    "extents": [
+     43.0,
+     141.0,
+     2.0
+    ]
+   },
+   "volume_diff_pct": 0.0,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.0,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "battery_front_pad",
+   "qty": 1,
+   "group": "Battery pads (optional)",
+   "version": "original (Oct 30)",
+   "source": "Plate 10",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 12,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 3442.49,
+    "extents": [
+     62.01,
+     37.01,
+     1.5
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 3442.4849205010023,
+    "area": 4887.040180195998,
+    "principal_moments": [
+     393587.93577456474,
+     1103743.8874995038,
+     1496040.8916009367
+    ],
+    "extents": [
+     37.01,
+     1.5,
+     62.01
+    ]
+   },
+   "volume_diff_pct": 0.0,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.0,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "tools/tool_drill_template_L3b",
+   "qty": 1,
+   "group": "Tools",
+   "version": "L3b (Nov 21)",
+   "source": "Plate 44",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 2316,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 5361.95,
+    "extents": [
+     24.0,
+     31.0,
+     9.0
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 5361.811079353263,
+    "area": 2523.1684585755243,
+    "principal_moments": [
+     261874.9408679225,
+     523750.14895893604,
+     713859.7154312313
+    ],
+    "extents": [
+     24.0,
+     31.0,
+     9.0
+    ]
+   },
+   "volume_diff_pct": 0.003,
+   "area_diff_pct": 0.0,
+   "inertia_diff_pct": 0.003,
+   "problems": [],
+   "accepted": {}
+  },
+  {
+   "file": "tools/tool_magnet_centring_cap",
+   "qty": 1,
+   "group": "Tools",
+   "version": "Nov 1",
+   "source": "Plate 18",
+   "stl_orientation": "print",
+   "stl": {
+    "faces": 4788,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 1349.82,
+    "extents": [
+     18.0,
+     18.0,
+     7.5
+    ]
+   },
+   "step": {
+    "read": true,
+    "solids": 1,
+    "valid": true,
+    "volume": 1349.9667105906801,
+    "area": 1064.5587900091957,
+    "principal_moments": [
+     38101.10841195923,
+     38101.108411962035,
+     65938.85604316436
+    ],
+    "extents": [
+     18.0,
+     18.0,
+     7.5
+    ]
+   },
+   "volume_diff_pct": 0.011,
+   "area_diff_pct": 0.006,
+   "inertia_diff_pct": 0.022,
+   "problems": [],
+   "accepted": {}
+  }
+ ],
+ "files": [
+  {
+   "path": "assembly/V0_assembly_with_placeholders.glb",
+   "bytes": 2918104,
+   "sha256": "24c3db63b3c522c60d95d7633506793322a8310735af1b5969ff1ca9cbd5711f"
+  },
+  {
+   "path": "bom.csv",
+   "bytes": 12753,
+   "sha256": "1ce83237960da2bcf61a34443ba704e39c5fe0483b716d9e0a03c8d4928965e8"
+  },
+  {
+   "path": "BOM.md",
+   "bytes": 15174,
+   "sha256": "98fd11c1ba33ebfa0d0f2616e8c72d6f1c1ed3fd380c48fbffeec32639edeb2d"
+  },
+  {
+   "path": "BUILD.md",
+   "bytes": 100297,
+   "sha256": "44e50ab3eba10949243298fef04e3e803bdcd7ae1b1641eb327ee1f6eaeaecde"
+  },
+  {
+   "path": "docs/fig/maze_1_rope.png",
+   "bytes": 83073,
+   "sha256": "bd03926a71b3c363bab4a24a2c92ac45b4be84aa4e249c1857272f54a41d88ef"
+  },
+  {
+   "path": "docs/fig/maze_2_plate.png",
+   "bytes": 122892,
+   "sha256": "3ba0ef01b81298adc6fb16b471b3f9433cc5e8af7ac635c3412dcc23ccf5814a"
+  },
+  {
+   "path": "docs/fig/plate44_drill.png",
+   "bytes": 170109,
+   "sha256": "6eae66d3a7750cbb43a9e5a63f948f5046f8ff139f456deb64ef22cdd763fbdd"
+  },
+  {
+   "path": "docs/fig/plate44_flat.png",
+   "bytes": 139970,
+   "sha256": "d32153639da3f04f98a5d2f8fe624b827b35a6d7b43be5778d1819470533a5ca"
+  },
+  {
+   "path": "docs/fig/plate44_holder.png",
+   "bytes": 177034,
+   "sha256": "84b871b4c97b1bd7472e4491665303da51ee4d9cb303494199245a98de68bd41"
+  },
+  {
+   "path": "docs/fig/plate44_in_place.png",
+   "bytes": 366169,
+   "sha256": "de795fedb0d4d0020203d5ea5dafc967f108bbf553845b1017774121562fbb97"
+  },
+  {
+   "path": "docs/fig/w_bms_harness.svg",
+   "bytes": 14633,
+   "sha256": "bb747e534ffe927647ca7a41d041ba4240a0261b8134fe91d2d6259d2ba77f16"
+  },
+  {
+   "path": "docs/fig/w_can_board.svg",
+   "bytes": 4692,
+   "sha256": "f23aff4d4fab4d82e27b613711113a5c397e45f31f44b8ce97d057f3dbcc11c6"
+  },
+  {
+   "path": "docs/fig/w_can_bus.svg",
+   "bytes": 13157,
+   "sha256": "481662aa4485db759bdac956075c27236829b88fbf4e2233715a8ab97585f8ac"
+  },
+  {
+   "path": "docs/fig/w_can_wires.svg",
+   "bytes": 22395,
+   "sha256": "4c108ac90da4b4e932902a78b3914e6961401a59bcc7741e6153b20299bde000"
+  },
+  {
+   "path": "docs/fig/w_crimp.svg",
+   "bytes": 6694,
+   "sha256": "8146327ce2100997fa3945f72ffaf76c7c9fe8f0551323f7bab16dbf8e01f909"
+  },
+  {
+   "path": "docs/fig/w_dc_leads.svg",
+   "bytes": 10752,
+   "sha256": "ce14bacbb594afebef423e1e3d3695abdb98cafd6dc33ca974fe7dc0760d0195"
+  },
+  {
+   "path": "docs/fig/w_fan.svg",
+   "bytes": 6482,
+   "sha256": "23e0566bc34051654fa8bc7cc2046161880eef130e50011461fcea337bddb5bd"
+  },
+  {
+   "path": "docs/fig/w_fuse_block.svg",
+   "bytes": 8019,
+   "sha256": "ef97244504c8f0190565d357341be60d1bacd11647c659e7d61f0334eb807eb1"
+  },
+  {
+   "path": "docs/fig/w_ground.svg",
+   "bytes": 11122,
+   "sha256": "3b0e01ddf0f3e9600280be466bc1b6b6c46bf0bb4529624dcb5d6456c6aa9e7b"
+  },
+  {
+   "path": "docs/fig/w_harness_final.svg",
+   "bytes": 23453,
+   "sha256": "754997f57fbe0bb5f61e3af466b480f983cfb9f68283082f2a4d757b25a41158"
+  },
+  {
+   "path": "docs/fig/w_harness_first.svg",
+   "bytes": 21243,
+   "sha256": "bd7fad0ab483ce62961c5f69990cbdfbb34d3069969763cabd055f2621655578"
+  },
+  {
+   "path": "docs/fig/w_motor_face.svg",
+   "bytes": 5702,
+   "sha256": "3fc305b8d03d0ffd90fa5f3978ff03370cea9b6ac37a338de1ae31e45bddf2dc"
+  },
+  {
+   "path": "docs/fig/w_motor_leads.svg",
+   "bytes": 8906,
+   "sha256": "685e1eef79b0ed78474e67c3f51a6ed7343300c72e6a06a3eb7cb84144555b9b"
+  },
+  {
+   "path": "docs/fig/w_motor_ntc.svg",
+   "bytes": 10977,
+   "sha256": "ce894ee982beaca037e7505470c81b7ab5ab45ec9538bf15611a25c7899ce440"
+  },
+  {
+   "path": "docs/fig/w_odrive_block.svg",
+   "bytes": 7741,
+   "sha256": "c2c304e56f1c789a6b9f59f262dbbbf3947240904e9ff5c7c4516c68892ec57b"
+  },
+  {
+   "path": "docs/fig/w_packs.svg",
+   "bytes": 14100,
+   "sha256": "567864e6ac1fd8f80318b5c4f3b374148bbfa4f411f162fc38efbaea81971e48"
+  },
+  {
+   "path": "docs/fig/w_phases.svg",
+   "bytes": 9717,
+   "sha256": "683bab2a36cced206a126a60e351b4b43926e44a2e547ba0ec05097c74a28e21"
+  },
+  {
+   "path": "docs/fig/w_pi_gpio.svg",
+   "bytes": 12104,
+   "sha256": "487207166bbf0ce5fa0663b67208d3e86b12839980aa24605bdc1349713cf7dd"
+  },
+  {
+   "path": "docs/fig/w_pin2.svg",
+   "bytes": 8832,
+   "sha256": "350741635497a36431e355ff1a22d895f877b0af5f4b380dc10a72518743a8d8"
+  },
+  {
+   "path": "docs/fig/w_port_leads.svg",
+   "bytes": 8989,
+   "sha256": "7a08054b1937146a9ae16b367374d1417fa178c9287e34399b4935eb55da4d03"
+  },
+  {
+   "path": "docs/fig/w_power_button.svg",
+   "bytes": 12216,
+   "sha256": "e36cf38f470e869a1fab5877a1d907ecf1bf6e762a71d15715d1a58ac9182152"
+  },
+  {
+   "path": "docs/fig/w_reg_check.svg",
+   "bytes": 5108,
+   "sha256": "6ba2235be1e9acfafaeef85d0649ba8d62314c756fc5858c5477ae678197ccf2"
+  },
+  {
+   "path": "docs/fig/w_reg_perf.svg",
+   "bytes": 16787,
+   "sha256": "c8349ce132134f66b876c4690cefad709a198d0c0730365d0ffa7a0c009e9114"
+  },
+  {
+   "path": "docs/fig/w_reg_pins.svg",
+   "bytes": 8445,
+   "sha256": "9a2919262cf3dc6d7ccb99b925d48fbc67e51b2ebfac3f2c4f66426c05a8b781"
+  },
+  {
+   "path": "docs/fig/w_reg_power.svg",
+   "bytes": 9033,
+   "sha256": "c8c4584b664fc20370809220bd4d494cf6de8a660c87ba261ed8a88550468402"
+  },
+  {
+   "path": "docs/fig/w_screen_pi.svg",
+   "bytes": 6942,
+   "sha256": "78a5d202947070d3c7b607815dfecd84e689388dcb8eabf621dfab1ce6807e00"
+  },
+  {
+   "path": "docs/fig/w_solder_joint.svg",
+   "bytes": 18333,
+   "sha256": "0798fc46345b24555bfcd1200da3077e63f16e0786539ebcbf518ea7cf0f8f05"
+  },
+  {
+   "path": "docs/fig/w_teensy_5v.svg",
+   "bytes": 14443,
+   "sha256": "f62cf80768693277d8a0b7edf53be448752a71969a464f373e1c8f4eef4a9529"
+  },
+  {
+   "path": "docs/fig/w_teensy_headers.svg",
+   "bytes": 7718,
+   "sha256": "a1553635f03a56858874c2404f59efe69bec014642eb2b2a00ed2d545e4d3658"
+  },
+  {
+   "path": "docs/fig/w_teensy_pins.svg",
+   "bytes": 9254,
+   "sha256": "04c53ec2f760f5e3a4552981a692ff3e579293963f29736623ab9280ff87c550"
+  },
+  {
+   "path": "docs/fig/w_teensy_strips.svg",
+   "bytes": 20678,
+   "sha256": "d3db84f7128ad7eec0725befab7d973a591acbfa5e8633e075c1785060756688"
+  },
+  {
+   "path": "docs/fig/w_thermistor.svg",
+   "bytes": 5689,
+   "sha256": "11379e01a0e258f5fc89f9e805c99ee8a0ecba7e8521c5bda7a9bb419c3cd2df"
+  },
+  {
+   "path": "docs/fig/w_usb_first.svg",
+   "bytes": 9052,
+   "sha256": "6058de8473dfd8f5cd42b31d2c8df4a2a9fab8fb3489b327ed8fcc224ff6f8a0"
+  },
+  {
+   "path": "docs/fig/w_wire_list.svg",
+   "bytes": 27978,
+   "sha256": "03aaaa335b02841d7b3e26ab1785ba51e9477a7f55a41d2cebef5ed9b540a811"
+  },
+  {
+   "path": "docs/fig/w_wire_list_final.svg",
+   "bytes": 3179,
+   "sha256": "a37f5c7f2a12c976580bda01ad337871e2b60c353caec9789f8a9d85296be795"
+  },
+  {
+   "path": "KNOWN_ISSUES.md",
+   "bytes": 13289,
+   "sha256": "c74d7a4dc60b3a6030af4b765f4b09d58b442a2c5c0658a5fa735dc4095260c1"
+  },
+  {
+   "path": "LICENSES/CC-BY-SA-4.0.txt",
+   "bytes": 20138,
+   "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+  },
+  {
+   "path": "LICENSES/CERN-OHL-S-2.0.txt",
+   "bytes": 13419,
+   "sha256": "253ad3f89603e728abfa60c36fbcaf8225cf55c1eab12725f19fb3d74d647f3a"
+  },
+  {
+   "path": "LICENSES/GPL-3.0.txt",
+   "bytes": 35149,
+   "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+   "path": "LICENSES.md",
+   "bytes": 1708,
+   "sha256": "0a075c0421d3f6784dabe6eedd12f68df2974141084d6ba36959cb39ff0aba6a"
+  },
+  {
+   "path": "made-parts/README.md",
+   "bytes": 3023,
+   "sha256": "328fc34e0c3156cd7c39d85959848443ad10164459b23279a53853fe4d4c1058"
+  },
+  {
+   "path": "printed-parts/battery_front_pad.step",
+   "bytes": 15741,
+   "sha256": "8efef966359e56a6ec0c1ff692ff69d1bd52388bddd791235285211ba6161612"
+  },
+  {
+   "path": "printed-parts/battery_front_pad.stl",
+   "bytes": 684,
+   "sha256": "b8596d18c5b042ad83a1ba71ab1c48e5b084c08769043556f3755023441ef9a8"
+  },
+  {
+   "path": "printed-parts/battery_hold_down_pad.step",
+   "bytes": 15520,
+   "sha256": "fb67927789d301f9cfac49d9d22142fb58baa87f4c66fa8c1f657ccea859fff2"
+  },
+  {
+   "path": "printed-parts/battery_hold_down_pad.stl",
+   "bytes": 684,
+   "sha256": "376e73cb40bd10bd5a36afeac31d416f924744bcd9cc2734c35c6b0184c0fc0c"
+  },
+  {
+   "path": "printed-parts/battery_separator_pad.step",
+   "bytes": 15566,
+   "sha256": "43c87855bb9e9f9d5eb8b3f3f968ad3ab1a4ec7f40c9d6de8fac970cfa74ffc5"
+  },
+  {
+   "path": "printed-parts/battery_separator_pad.stl",
+   "bytes": 684,
+   "sha256": "8b4e26c64490a717b4515a327729378e496280c8174ab14c69c665b50def4d69"
+  },
+  {
+   "path": "printed-parts/bearing_cheek_left_front_v2.step",
+   "bytes": 28754,
+   "sha256": "cd05de09dc119a32062e1bc622261d65ac17cf75a87fe6df4b6dbb48fa8b6b47"
+  },
+  {
+   "path": "printed-parts/bearing_cheek_left_front_v2.stl",
+   "bytes": 152484,
+   "sha256": "997645c088c5412dc5e648b79262724f1f4ef3314f3dffdfeb9e421a1ea40379"
+  },
+  {
+   "path": "printed-parts/bearing_cheek_left_rear_v2.step",
+   "bytes": 28750,
+   "sha256": "1aa9fb27f9a86a032739ec9c866285c193dffce6317257aa7b9c314bc5da4c3b"
+  },
+  {
+   "path": "printed-parts/bearing_cheek_left_rear_v2.stl",
+   "bytes": 152484,
+   "sha256": "446c09034ed4e30ae24d22bece147e53e76b2ab7651d360469ea37a92ae8daab"
+  },
+  {
+   "path": "printed-parts/bearing_cheek_right_front_v2.step",
+   "bytes": 26512,
+   "sha256": "002079567af53e35310b2161810a1de14eac058fbc10372a0abee59fd6b1dd34"
+  },
+  {
+   "path": "printed-parts/bearing_cheek_right_front_v2.stl",
+   "bytes": 152484,
+   "sha256": "4e43d94390eebeac49bfc18795ef257336b691fcce269ed48498b6b0d6b5c957"
+  },
+  {
+   "path": "printed-parts/bearing_cheek_right_rear_v2.step",
+   "bytes": 26508,
+   "sha256": "9dc52e127e172036932b4bd40630a6881a08db13bedbf8aa9f2bb7a8a9b4d228"
+  },
+  {
+   "path": "printed-parts/bearing_cheek_right_rear_v2.stl",
+   "bytes": 152484,
+   "sha256": "474d5e6a81e915a7a4a0979a5e4e06eadcd1c04bb74508d068863dfa73f7f1e5"
+  },
+  {
+   "path": "printed-parts/bearing_holder_left_v2.step",
+   "bytes": 183828,
+   "sha256": "7363edeee0d5922ac3e8352578bc630ca61a3f6c854c7005684cd26373543e0a"
+  },
+  {
+   "path": "printed-parts/bearing_holder_left_v2.stl",
+   "bytes": 437684,
+   "sha256": "3e21a50e97e445be39ea5db0f4237fb8102f3496c77a6e8a39c5105325ae4c33"
+  },
+  {
+   "path": "printed-parts/bearing_holder_right_v2.step",
+   "bytes": 181320,
+   "sha256": "feb76387b5fce07696e05538482578984671d8ced72e2bd9c6970bbf27f66a60"
+  },
+  {
+   "path": "printed-parts/bearing_holder_right_v2.stl",
+   "bytes": 437684,
+   "sha256": "35580579f9d8fc015e1aad6664807bb0ba7f16de6f8c95893ea7216019f672f3"
+  },
+  {
+   "path": "printed-parts/cheek_nut_keeper.step",
+   "bytes": 75651,
+   "sha256": "0f13636ff3999d88c1f62c498b93626abffe407c973ed52a58c0b56790c36d7e"
+  },
+  {
+   "path": "printed-parts/cheek_nut_keeper.stl",
+   "bytes": 182884,
+   "sha256": "ce95da4808eaff9527a389dc0a11c3ea2e5a1c1bd65fb7c777ac5a7d94c0ecaf"
+  },
+  {
+   "path": "printed-parts/cover_left_v2.step",
+   "bytes": 721769,
+   "sha256": "46124f0a8b9cab2c99b3488dc44acbb3606a12b70f8110eb02ffcebc08b62c56"
+  },
+  {
+   "path": "printed-parts/cover_left_v2.stl",
+   "bytes": 2565684,
+   "sha256": "c2ff7baf4d697d75608ddd5afdcbafc48f68d4f0c9459cb7c04188b34942906d"
+  },
+  {
+   "path": "printed-parts/cover_right_v2.step",
+   "bytes": 587752,
+   "sha256": "f01df70cbe48313fe0af386543580dc2d244dad4607126eff71086d6b0773706"
+  },
+  {
+   "path": "printed-parts/cover_right_v2.stl",
+   "bytes": 2983184,
+   "sha256": "f887977873c053bdf2ba26503447b0660207334979e40402b2082bc261068cf9"
+  },
+  {
+   "path": "printed-parts/drum_gear_27T.step",
+   "bytes": 3967830,
+   "sha256": "1495e443fdc5f3ae9eec4d988e934c4e2aa8082d25a08b60fbdb078bd90880ec"
+  },
+  {
+   "path": "printed-parts/drum_gear_27T.stl",
+   "bytes": 621284,
+   "sha256": "a397da26ed789201cccf16ed05991d6fdca5c4020a20babdc22c1a09391e3635"
+  },
+  {
+   "path": "printed-parts/drum_v4.step",
+   "bytes": 1281377,
+   "sha256": "e64d93071ea2affe853bea90e08a114d3a47b3fb700069ef9fce75772ad0c564"
+  },
+  {
+   "path": "printed-parts/drum_v4.stl",
+   "bytes": 1353184,
+   "sha256": "c967decbee2f8782639da924e9384e6b16b56a977a97f6891a8d77c24e7b2cde"
+  },
+  {
+   "path": "printed-parts/exit_bearing_housing_v3.step",
+   "bytes": 408388,
+   "sha256": "8fbec50b99466b29e8a779e3111088be59753e4ac32c8051a14c9246b255f384"
+  },
+  {
+   "path": "printed-parts/exit_bearing_housing_v3.stl",
+   "bytes": 724884,
+   "sha256": "c72d8eb698c683a85e54ca81806dc44ca0040a0d1b7a1f43d63bb6994ec9e62d"
+  },
+  {
+   "path": "printed-parts/exit_carrier_v6.step",
+   "bytes": 1200533,
+   "sha256": "0f2d08bc3f07f9fb2b7334083702b8e063ea216da9c075b32b2a780f94167298"
+  },
+  {
+   "path": "printed-parts/exit_carrier_v6.stl",
+   "bytes": 1914584,
+   "sha256": "089b2fdb3731d55ff0039a748b4838d808d05233b9c6b18c4d0e7327e44e42a1"
+  },
+  {
+   "path": "printed-parts/exit_clamp_bar_left_v6.step",
+   "bytes": 136035,
+   "sha256": "f22ff1103ebe639e66e31c659b75e2e96e0261fc175fed9054a0f7b916144174"
+  },
+  {
+   "path": "printed-parts/exit_clamp_bar_left_v6.stl",
+   "bytes": 308884,
+   "sha256": "f0516d5659aca163f5e98fd3defa614589f1a2913dfd26e6dfa0fe0de45ae6c6"
+  },
+  {
+   "path": "printed-parts/exit_clamp_bar_right_v6.step",
+   "bytes": 131690,
+   "sha256": "3ac0c6f06ad28eaa37e15505862cb3e4905bb4469bbbe2ce98e8fbb46b14dbeb"
+  },
+  {
+   "path": "printed-parts/exit_clamp_bar_right_v6.stl",
+   "bytes": 308884,
+   "sha256": "749e858054a69ae500f1e59dff11e1a6b74e249a0fd44cba5eb9f3ef79b656fe"
+  },
+  {
+   "path": "printed-parts/exit_front_retainer_v3.step",
+   "bytes": 954755,
+   "sha256": "b9a17d631e043c9ffac7384925b0a4a28ee9c517669b4d983fcdb63c4d83294f"
+  },
+  {
+   "path": "printed-parts/exit_front_retainer_v3.stl",
+   "bytes": 740284,
+   "sha256": "ee6ebe6063cdd60a9718e93ad5bb517ab84b6981591e486450120e1d06ced8a1"
+  },
+  {
+   "path": "printed-parts/exit_rear_retainer_v4.step",
+   "bytes": 186683,
+   "sha256": "89268da03bbd36a8d022bc37efc5cdf81cb4d24d69f8bf7552f824eb53066cd8"
+  },
+  {
+   "path": "printed-parts/exit_rear_retainer_v4.stl",
+   "bytes": 250884,
+   "sha256": "62a5fb857e7ee3888357be6d7759cc48d3b24ae69fe80bd4bf869956d11a73a7"
+  },
+  {
+   "path": "printed-parts/fan_duct_frame.step",
+   "bytes": 38000,
+   "sha256": "a4f6ddec4361d9246d8cef861361475cd5110898ef9f6bc3741424afdba954a6"
+  },
+  {
+   "path": "printed-parts/fan_duct_frame.stl",
+   "bytes": 127684,
+   "sha256": "6180d7930f721ed1417779defe26c8eb9873f34f3d632b540f2e70452c2d11e3"
+  },
+  {
+   "path": "printed-parts/fixed_roller_bracket_v3.step",
+   "bytes": 1524863,
+   "sha256": "33822bc78311a27e9031da7da05ecc29e00076f88723fe1414e818cdb04981e4"
+  },
+  {
+   "path": "printed-parts/fixed_roller_bracket_v3.stl",
+   "bytes": 1659184,
+   "sha256": "b3da0447061bdac0093e654cb36886e31b16cccc7378af0d19765b7fa2dd78c8"
+  },
+  {
+   "path": "printed-parts/frame.step",
+   "bytes": 617507,
+   "sha256": "af79c9add3187304d00465cc6355e9c0b0a9418d31ff108eb0d9db5fd1aa4f95"
+  },
+  {
+   "path": "printed-parts/frame.stl",
+   "bytes": 2447584,
+   "sha256": "3b50eba13ca696b1af090d5f733d6416b6215963e35a9ced1b74ced4b23cc35c"
+  },
+  {
+   "path": "printed-parts/front_board_plate_v3.step",
+   "bytes": 514967,
+   "sha256": "7bd1226ef790ca92f64130c4fd56a687721856f12d656ba4b2034b4d6300167b"
+  },
+  {
+   "path": "printed-parts/front_board_plate_v3.stl",
+   "bytes": 16218884,
+   "sha256": "c4a9d5919f7e61a005966174bf753d5f592d6816dc33129b5f16449c05a21066"
+  },
+  {
+   "path": "printed-parts/gear_tie.step",
+   "bytes": 189400,
+   "sha256": "248d1b496d9e9b5814b4e60f004aa770d71bfe685f1da77357ed58d6e70ab5b8"
+  },
+  {
+   "path": "printed-parts/gear_tie.stl",
+   "bytes": 175584,
+   "sha256": "77dfcc7e3fbadaee24adc75663246bfaa31ed5bd42c53b85d1b41de68f88da98"
+  },
+  {
+   "path": "printed-parts/left_screw_end_holder_L1b.step",
+   "bytes": 252262,
+   "sha256": "7e7022573a9500cd48f9b83c0fe5dd725839199b3785c91bff760b6a6ca5001a"
+  },
+  {
+   "path": "printed-parts/left_screw_end_holder_L1b.stl",
+   "bytes": 137784,
+   "sha256": "43bff9d7e0e29f7351bb12ded765ade1655c91d3fc3ec8cc06716eb3bea4dac8"
+  },
+  {
+   "path": "printed-parts/odrive_bracket_v6.step",
+   "bytes": 528143,
+   "sha256": "aa89acc5423ec1a7366d90b2ac86164d83bdd93c17ae6687699d39b956199fda"
+  },
+  {
+   "path": "printed-parts/odrive_bracket_v6.stl",
+   "bytes": 496784,
+   "sha256": "04f955f02fd0f2c940a844c24db28942c47fff0371c7600752261e9f4f1bb4d4"
+  },
+  {
+   "path": "printed-parts/rack_mount_10lb_test.step",
+   "bytes": 816279,
+   "sha256": "8af3aca27edcfd0a876ab0fb39fa42bc6fc6c694042a03de258056b1a3e18de9"
+  },
+  {
+   "path": "printed-parts/rack_mount_10lb_test.stl",
+   "bytes": 1732684,
+   "sha256": "1a54eba3de53a398dd127b1314cb76c5a7414a4a4e1377956a24263ef9fd985e"
+  },
+  {
+   "path": "printed-parts/rack_mount_nut_bar_left.step",
+   "bytes": 85398,
+   "sha256": "44f8f267b3d3d501ad899ef0e89b910649013639f0912f4343282594fc959667"
+  },
+  {
+   "path": "printed-parts/rack_mount_nut_bar_left.stl",
+   "bytes": 67484,
+   "sha256": "a68efa19bd00de07afab4536a8787adbfe53855e19ed78248f9e4a5c2a56d75c"
+  },
+  {
+   "path": "printed-parts/rack_mount_nut_bar_right.step",
+   "bytes": 85481,
+   "sha256": "b6989f474900f8a4ba119e5615c8d75c0af7e40232d4917d5968f95eedf8ddd0"
+  },
+  {
+   "path": "printed-parts/rack_mount_nut_bar_right.stl",
+   "bytes": 67484,
+   "sha256": "48ea661f236391ecc46c8eceb0c19c2c5c875cd31633fc030a1a9e2980b01d74"
+  },
+  {
+   "path": "printed-parts/README.md",
+   "bytes": 14338,
+   "sha256": "e05334efbdec39935610687a717d3bd7326340cb7eee51b5444ee92d8badee5c"
+  },
+  {
+   "path": "printed-parts/rear_io_panel_v3.step",
+   "bytes": 117831,
+   "sha256": "9168ee17fc443fdd3c97d475359a101e972dca23acbc47a46e86b169a137f1cf"
+  },
+  {
+   "path": "printed-parts/rear_io_panel_v3.stl",
+   "bytes": 258484,
+   "sha256": "725972d4ac801450ce75dc974f4210273d26e9f8dd1daea8222c63aba255cf55"
+  },
+  {
+   "path": "printed-parts/rope_maze_plate.step",
+   "bytes": 284799,
+   "sha256": "a4557d5399d5cc14a7423b1455c70f36d4a0d5df641405e58019addb5c6bebb4"
+  },
+  {
+   "path": "printed-parts/rope_maze_plate.stl",
+   "bytes": 999884,
+   "sha256": "972b7d06c58333854df094e92bc9f6a58146efc8b2f9646b24cbd61ad2fc4044"
+  },
+  {
+   "path": "printed-parts/screen_mount_left.step",
+   "bytes": 48099,
+   "sha256": "5a3403d56ce451bdc6fbf64f5468213533a5c4752ccf42221671316093d2c1e5"
+  },
+  {
+   "path": "printed-parts/screen_mount_left.stl",
+   "bytes": 153484,
+   "sha256": "a67d5af1bb4c424bb8012f0cb3b5c0ff1aa54e3794aaf36044ef2b8200cc4c3c"
+  },
+  {
+   "path": "printed-parts/screen_mount_right.step",
+   "bytes": 69123,
+   "sha256": "4d85e2b2f28f73a3e1c6a4a0a9d24303d2bba914d2b579eead5b2a9d5e11199f"
+  },
+  {
+   "path": "printed-parts/screen_mount_right.stl",
+   "bytes": 154684,
+   "sha256": "361677ef865fd0a90e44d8e78575cb658c1ced1e4499c5c4cba83d24ad37378a"
+  },
+  {
+   "path": "printed-parts/screw_end_tower_v3.step",
+   "bytes": 296346,
+   "sha256": "e2c917058b778bd89713e93e4894a26c298fbf6bb1a5668c2ca4bc556680e98c"
+  },
+  {
+   "path": "printed-parts/screw_end_tower_v3.stl",
+   "bytes": 961084,
+   "sha256": "0125e035070e11b5c74eeb0cef77e336fb51991905df7b2e5e6677c775edc569"
+  },
+  {
+   "path": "printed-parts/screw_gear_15T.step",
+   "bytes": 2248047,
+   "sha256": "0a60e785e1267f2d4a2542d443c12067ef15414ade8f788211b8f65c3247e0df"
+  },
+  {
+   "path": "printed-parts/screw_gear_15T.stl",
+   "bytes": 434684,
+   "sha256": "8096c7d7de83e961f66f4c606fba43b81d91a1a298573853a67922efa717fc00"
+  },
+  {
+   "path": "printed-parts/screw_thrust_ring.step",
+   "bytes": 9269,
+   "sha256": "5996e596994aec0946c1e4031d8df2ba48d7983d32a4e3177098806c1e5880cf"
+  },
+  {
+   "path": "printed-parts/screw_thrust_ring.stl",
+   "bytes": 100884,
+   "sha256": "09073ca17e10bd0976430646d7ece58400b9f6ca8e5d6d8467f810b5664d5056"
+  },
+  {
+   "path": "printed-parts/side_left.step",
+   "bytes": 667052,
+   "sha256": "b47b3f42bde947211a2dcb92bc2c1d4127f41bac23235634c52524d80c4a6e0d"
+  },
+  {
+   "path": "printed-parts/side_left.stl",
+   "bytes": 2411584,
+   "sha256": "2f180ec1ca9f9217d5aa3d81aa7b3570ce6ce0cf0ab9d8b648f93f91086ba5ed"
+  },
+  {
+   "path": "printed-parts/side_right.step",
+   "bytes": 733999,
+   "sha256": "34aa63d61b74bc0fbffb74a955db2c91cb67308f0c902e1f4380e9cdd0aa2c3e"
+  },
+  {
+   "path": "printed-parts/side_right.stl",
+   "bytes": 1841684,
+   "sha256": "08b943d326e9f3367ef3e8a976425521f1b71a67a920d505b2acaa0388698b43"
+  },
+  {
+   "path": "printed-parts/tools/tool_drill_template_L3b.step",
+   "bytes": 53431,
+   "sha256": "6b0d87264859b16ab67e8fa6f562e5d9a9a610a3fb2d172730b49e36eba531f1"
+  },
+  {
+   "path": "printed-parts/tools/tool_drill_template_L3b.stl",
+   "bytes": 115884,
+   "sha256": "503f5879129de1a95b1d4d1e882d00b5477e19ba14298a165f7af5a971ca996c"
+  },
+  {
+   "path": "printed-parts/tools/tool_magnet_centring_cap.step",
+   "bytes": 19622,
+   "sha256": "371733283a971c83d17a529b600604bc56d079fc23cbc5ca528517bbe53f4389"
+  },
+  {
+   "path": "printed-parts/tools/tool_magnet_centring_cap.stl",
+   "bytes": 239484,
+   "sha256": "ce5e47e1c16510f9d2607353b82301f92bc5aa5245fd1cac047878da11ce2f25"
+  },
+  {
+   "path": "printed-parts/top_tie.step",
+   "bytes": 57944,
+   "sha256": "336f4ce0b406a748a7b4da3dd42a11dcb289495915e13e198d35f5f2f60b1ec4"
+  },
+  {
+   "path": "printed-parts/top_tie.stl",
+   "bytes": 103884,
+   "sha256": "5f750e75ad3bbde8094af2c33583d57629bb1520ddfb14d7a552ccfb08e711d2"
+  },
+  {
+   "path": "printed-parts/traveller_frame_v4.step",
+   "bytes": 1506580,
+   "sha256": "baeed55e0905eb257bc87542e7ef3da0cc1beb1eeb3bb90284d7362c62bb457f"
+  },
+  {
+   "path": "printed-parts/traveller_frame_v4.stl",
+   "bytes": 1493084,
+   "sha256": "548601869dae9e8ac4f3dfd3b16fdb28c9e62b7548a0171a0572cd5de686871c"
+  },
+  {
+   "path": "printed-parts/wago_bracket_v2.step",
+   "bytes": 87640,
+   "sha256": "978ff2ff51a0c16e98373285f6156fd2858377beb85e6ea54a13ac2dbd6086cb"
+  },
+  {
+   "path": "printed-parts/wago_bracket_v2.stl",
+   "bytes": 134484,
+   "sha256": "817fb2ebf9560d5c53a604dc2427f582fdf4162f23ec383ba4cc6d9c27af8ba5"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4672,
+   "sha256": "4b12c5d95a25117947a96f7dac9ebe590b345e7c8da6dbf93a3449d5c0cf625f"
+  },
+  {
+   "path": "VENDOR_CAD.md",
+   "bytes": 3562,
+   "sha256": "dfe82772555646fd2a7ee07dac41507aa19423d0f51ee52f07bfd44aa003a4d5"
+  },
+  {
+   "path": "VERIFY_REPORT.md",
+   "bytes": 29366,
+   "sha256": "f08c071b20b851d60aed5aae2af879a9dadb0e15a8159534d13023119c2f868e"
+  },
+  {
+   "path": "WIRING.md",
+   "bytes": 18180,
+   "sha256": "4910d2153e8bbd71194f261bd6b0b8c5a5a3cc33d31616788a9825591a50b0bf"
+  }
+ ],
+ "verify": {
+  "problems_open": 0,
+  "accepted": [
+   {
+    "file": "side_right",
+    "finding": "STL not watertight",
+    "reason": "one non-manifold edge, 0.1 mm long, where two faces of the solid meet edge to edge; it is in the original CAD (the STEP re-tessellated has it too, and the STEP is one valid solid). The part was printed from this file. Left as it is: no geometry invented."
+   }
+  ],
+  "privacy_hits_to_check": 0
+ }
+}

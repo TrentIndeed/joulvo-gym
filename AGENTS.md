@@ -275,7 +275,7 @@ The AI-visitor inbox (`/owner/agent-replies`) is for the owner only:
 
 1. **No CAD or code is published until it is verified.** That means no STEP, DXF, STL or 3MF files, no FreeCAD or other CAD
    source, no CAD pipeline scripts, no print files, and no Pi, Teensy, phone-app or firmware code. Until the prototype passes its
-   tests, the public repository holds only the website, docs, renders and licences. (V0's design files: rule 2.)
+   tests, the public repository holds only the website, docs, renders and licences, plus V0's design files in `v0/` (rule 2).
 2. **The owner's printed build stays private.** The 3D-printed fit-test unit is never a public build option, a parts-list choice
    or a download. The printed parts of the metal builds, in `docs/printing.md`, are a different thing and are fine.
    - **V0's design files, the owner's words (November 23, 2026):** "the v0 design files will be available once a verify pass is done,
@@ -284,8 +284,9 @@ The AI-visitor inbox (`/owner/agent-replies`) is for the owner only:
      recommended: V1 is the version to wait for". No date, and nothing that calls V0 safe or tested.
    - Licence and place (the owner, the same day): CERN-OHL-S-2.0 like the rest of the hardware design, in their own folder of this
      repository, with a "not recommended to build" note on top. Supplier CAD stays out (rule 3).
-   - This is an announcement, not permission to publish: no V0 file goes into this repository or onto the site until the owner says
-     the pass is done. V0 stays out of the build options and the parts lists.
+   - The owner said the pass is done on November 28, 2026 ("Review and release v0 to public repo"): V0's files are in `v0/`, with
+     its own README, licences and checks. Change them only on the owner's word. V0 stays out of the build options and the parts
+     lists, and no other CAD or print files come in with it.
    - V1's release rule is unchanged: after it is built and load-tested.
 3. **No vendor CAD.** Never publish supplier models of motors, controllers, bearings or other bought parts.
 4. **No private data.** That includes:

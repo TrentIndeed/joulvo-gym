@@ -9,12 +9,13 @@ A direct-drive motor turns a rope drum, a geared rope guide lays the rope, and t
 It mounts on a rack upright. The design is built to be trained with, built, modified and programmed.
 
 > **Status: open hardware in development. CAD only: nothing is built in metal or load-tested yet.** The current design, V1,
-> is drawn in CAD and still under review; a 3D-printed prototype of the earlier design is on the bench. **V1's CAD, build
-> files and software are released after a prototype has been built and load-tested**, so what you download is something
-> that has actually worked. For now, this repository holds the website, the documentation and the pictures.
+> is drawn in CAD and still under review; a 3D-printed prototype of the earlier design (V0) was built and tested on the bench, and
+> is now stopped. **V1's CAD, build files and software are released after a prototype has been built and load-tested**, so what
+> you download is something that has actually worked. For now, this repository holds the website, the documentation, the
+> pictures and V0's design files.
 >
-> V0 is the earlier design, 3D-printed and on the bench. Its design files will be available once a verification pass is done.
-> Building V0 is not recommended: V1 is the version to wait for.
+> V0 is the earlier design: a 3D-printed prototype, now stopped. Its design files are in [v0/](v0/). They have not been
+> load-tested. Building V0 is not recommended: V1 is the version to wait for.
 
 <p align="center"><img src="site/media/launch/inside.webp" alt="Render with the covers shown see-through: the motor, the cable drum, the lead screw and the electronics" width="100%"></p>
 
@@ -62,13 +63,14 @@ the earlier design (October 2026) and are marked so; they are rewritten for V1 a
 | `src/worker.js` | the Cloudflare Worker behind the site: the build list, the project form, and the move from kinetiqgym.com (`src/host-move.js`) |
 | `docs/` | build order, wiring, printing, modifying, setup and roadmap (drafts until testing) |
 | `bom/BOM.md` | the bill of materials |
+| `v0/` | V0's design files: the 3D-printed prototype, stopped, not load-tested, not recommended to build |
 | `SAFETY.md` | read before building or powering anything |
 | `LICENSE.md`, `LICENSES/` | the licences, and the reserved name and logo |
 | `AGENTS.md` | instructions for AI coding agents working on this repository |
 
-**Not here yet:** CAD (STEP, DXF, editable source), print files, and the Pi, Teensy and phone software. V1's are released
-together after testing. V0's design files will go in their own folder of this repository, with a "not recommended to build" note on
-top. Supplier CAD is never included.
+**Not here yet:** V1's CAD (STEP, DXF, editable source), print files, and the Pi, Teensy and phone software. They are released
+together after testing. V0's design files are in [v0/](v0/), with a "not recommended to build" note on top. Supplier CAD is never
+included.
 
 ## Kits
 

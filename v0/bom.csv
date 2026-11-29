@@ -1,0 +1,107 @@
+section,item,qty,maker,part_number,link,notes
+Motor and drive,"Brushless outrunner motor, 80 mm, 50 Kv",1,APS (Alien Power System),"8072S, 50 Kv",,Its 3 phase leads are too short and were extended (WIRING.md). Its 6-wire sensor cable was not used.
+Motor and drive,ODrive Pro motor controller (screw-terminal version),1,ODrive Robotics,ODrive Pro,https://shop.odriverobotics.com/products/odrive-pro,Firmware 0.6.12. Its USB cannot be reached in the unit; set up over CAN.
+Motor and drive,ODrive Pro heat spreader,1,ODrive Robotics,,https://shop.odriverobotics.com/,
+Motor and drive,"Diametric encoder magnet, 6 x 5 mm, N45SH",1,ODrive Robotics,,,"Glued to the drum shaft's right end, read by the ODrive's on-board encoder."
+Motor and drive,"ODrive Pro connector pack (Molex Nano-Fit housings, pre-crimped leads)",1,ODrive Robotics,ACC-0001,,The 4-pin CAN plug (and the 14-pin J8 plug if a motor temperature sensor is ever added).
+Motor and drive,"Clamp coupling, 10 mm to 12 mm, aluminium",1,uxcell,,https://www.amazon.com/dp/B06XB22GG1,No torque rating; estimated to slip somewhere around 30-50 lb at the rope.
+Motor and drive,"Aluminium spacer, 5.2 mm ID x 10 mm OD x 3 mm (motor)",4,,,,Between the motor and the frame's motor face.
+Drum,"Round steel shaft, 12 mm, 200 mm long",1,,,,Used uncut.
+Drum,"goBILDA 1301 round-bore hub, 12 mm bore",2,goBILDA,1301-0016-0012,,"One on the drum, one on the 27T gear. Their 4 threaded holes are drilled through to 3/16 in (made-parts/README.md)."
+Drum,"Ball bearing 6001-2RS, 12 x 28 x 8 mm (plain, no flange)",2,,6001-2RS,,In the printed bearing holders.
+Drum,"Rope, Dyneema, 1/8 in",1,Samson,AmSteel-Blue 1/8 in,https://www.amazon.com/dp/B0B8WKH8L1,"V0 ran about 6 ft (1.8 m) on the drum, with a stopper knot in the drum and a carabiner at the handle end."
+Level-wind,"Lead screw Tr8 x 2, 200 mm, with brass flange nut",1,,"Tr8x2, 200 mm",https://www.amazon.com/dp/B0B8RKSDJV,Used uncut. The listing is a 2-pack.
+Level-wind,"Linear rail MGN15, 200 mm, with MGN15H carriage",1,Coavoo,MGN15 + MGN15H,https://www.amazon.com/dp/B0D7CLND4B,Used uncut. The listing holds 2 rails and 2 carriages; V0 uses 1 of each.
+Level-wind,"goBILDA 1309 Sonic Hub, 8 mm bore",1,goBILDA,1309-0016-0008,https://www.servocity.com/1309-series-sonic-hub-8mm-bore/,Under the 15T gear; its 4 threaded holes drilled through to 3/16 in.
+Level-wind,"Ball bearing MR128ZZ, 8 x 12 x 3.5 mm",3,,MR128ZZ,https://www.amazon.com/dp/B089GG2YCT,"Screw end tower, gear tie, left screw-end holder."
+Level-wind,Thrust bearing F8-16M,1,uxcell,F8-16M,https://www.amazon.com/dp/B07QLTXJDH,Outside the tower. The inner one is replaced by the printed thrust ring.
+Level-wind,"Shaft collar, 8 mm, set screw",1,,,https://www.amazon.com/dp/B08SK2LNNV,
+Level-wind,"Ball bearing 626ZZ, 6 x 19 x 6 mm",8,XIKE,626ZZ,https://www.amazon.com/dp/B07JHKBG4X,"2 per roller, 2 travelling and 2 fixed rollers."
+Level-wind,"Shoulder bolt ISO 7379, 6 mm x 16 mm shoulder, M5 thread",4,uxcell,,https://www.amazon.com/dp/B0DP6ZRSTT,The 4 roller axles.
+Level-wind,Grease (PTFE),1,Super Lube,,https://www.amazon.com/dp/B000XBH9HI,"Lead screw, gears, the thrust ring."
+Exit swivel,"Ball bearing 16008-2RS, 40 x 68 x 9 mm",2,uxcell,16008-2RS,https://www.amazon.com/dp/B07PPNVNYY,The swivel.
+Exit swivel,"Flanged ball bearing F6001-2RS, 12 x 28 x 8 mm",2,uxcell,F6001-2RS,https://www.amazon.com/dp/B09BVV9BYZ,The exit pulleys: the rope runs on their outer rings.
+Exit swivel,"Shoulder bolt ISO 7379, 12 mm x 25 mm shoulder, M10 thread",2,uxcell,,https://www.amazon.com/dp/B077GX5R3H,Pulley axles.
+Exit swivel,"Flat washer M12, DIN 125A, 13 x 24 x 2.5 mm, stainless",4,,,https://www.amazon.com/dp/B0FQHCTQ5N,2 on each axle shoulder.
+Exit swivel,"Dowel pin 5 x 70 mm, stainless",2,,,https://www.walmart.com/ip/5x70mm-Dowel-Pins-5-Pack-Round-Head-Flat-Chamfered-End-Dowel-Pin/1970594627,The 2 side pins. Check the listing says stainless.
+Exit swivel,"Dowel pin 5 x 40 mm, stainless",2,,,https://www.zoro.com/zoro-select-standard-dowel-pin-5-mm-nominal-dia-40-mm-l-stainless-steel-10-pk-m555800500040/i/G3411409,The 2 cross shafts.
+Power,LiPo pack 5S 3300 mAh (TP3300-5SR70),2,Thunder Power RC,TP3300-5SR70,https://www.thunderpowerrc.com/products/tp3300-5sr70,"In series: 10S, 42 V full. Built to order, no connector."
+Power,"Smart BMS 10-17S, 80 A, common port, Bluetooth (wired for 10S)",1,JBD,SP17S005,https://www.ebay.com/itm/398016908803,Wired with JBD's own 10S method. On V0 it sat outside the unit on cardboard.
+Power,MRBF terminal fuse block,1,Blue Sea Systems,5191,https://www.amazon.com/dp/B0019ZBTV4,Its stud is about 6.5 mm taller than drawn in the CAD. Comes with its M8 stud nut.
+Power,"MRBF fuse, 40 A",1,Blue Sea Systems,5176,https://www.amazon.com/dp/B0016HTXAY,The main fuse (V0 never had the 60 A one).
+Power,"MINI blade fuse 10 A, 58 V DC",1,Littelfuse,0997010.WXN,https://www.digikey.com/en/products/result?keywords=0997010.WXN,Charge port. Common MINI fuses are 32 V: not these.
+Power,"MINI blade fuse 3 A, 58 V DC",1,Littelfuse,0997003.WXN,https://www.digikey.com/en/products/result?keywords=0997003.WXN,Regulator feed.
+Power,"Inline MINI fuse holder, 58 V DC, 18 AWG leads",2,Littelfuse,0FHM0003ZXJS,https://www.digikey.com/en/products/detail/littelfuse-commercial-vehicle-products/0FHM0003ZXJS/29571868,No room was planned for these two inside V0 (KNOWN_ISSUES.md).
+Power,"Lever nut, 5 ports, 20-10 AWG",2,WAGO,221-615,https://www.amazon.com/dp/B07CJR8MH4,"The - WAGO (star point) and the B- WAGO. The 221-615 is a 30 A UL part: fine at V0's currents, not for heavy sets."
+Power,"XT60 panel socket, female (charge port)",1,Amass,XT60E-F,https://www.amazon.com/dp/B09SL2MNN1,In the rear I/O panel.
+Power,"XT60 male lead, for the charger",1,Amass (or compatible),XT60,,Soldered onto the charger in place of its own plug.
+Power,EC5 connector pair,1,Amass,EC5,https://www.amazon.com/dp/B08GPR7SVR,Pack B's red lead: unplugging it is the off. The listing is a 10-pack.
+Power,"Balance extension lead, 5S JST-XH, male to female",2,,,,Plugged onto each pack's balance plug; the far end cut off and soldered to the BMS harness.
+Power,"Li-ion charger, 42 V (10S), 2 A",1,,,https://www.amazon.com/dp/B08JYSZX78,Its plug replaced with the XT60 male lead.
+Power,"5 V step-down regulator, 5.5 A, 5-60 V in",1,Pololu,D42V55F5 (#5571),https://www.pololu.com/product/5571,Powers the Pi (and the fan).
+Power,"Fan, 40 x 10 mm, 5 V",1,Noctua,NF-A4x10 5V,,Taken out at the end to make room for wires.
+Power,"Latching push switch, 12 mm, with ring light",1,APIELE,,https://www.amazon.com/dp/B083QMF2J1,"Optional. Its 2 wires go to the BMS's SW socket; the BMS's switch setting stayed off, so it did nothing on V0."
+Controls,Raspberry Pi 4 Model B,1,Raspberry Pi,Pi 4 Model B,https://www.raspberrypi.com/products/raspberry-pi-4-model-b/,Runs the app and the touch screen.
+Controls,microSD card,1,,,,For the Pi.
+Controls,"Touch screen, 4 in, 720 x 720, HDMI, capacitive",1,Waveshare,4inch HDMI LCD (C),https://www.amazon.com/dp/B09QKR364V,Its touch selector switch (on its back) must be on USB.
+Controls,"Flat HDMI cable kit, HDMI-A to 90 deg micro-HDMI, 10 cm",1,chenyang,,https://www.amazon.com/dp/B0HGXD92P2,Screen to the Pi's HDMI 0.
+Controls,"Flat USB-C cable, up-angled, USB-A to USB-C, 20 cm",1,chenyang,,https://www.amazon.com/dp/B096YFM5QB,Screen touch and power. A right-angle USB-C plug does not fit under V0's left cover.
+Controls,90 deg USB-A adapters,1,AreMe,,https://www.amazon.com/dp/B0C7V37X25,Right angles at the Pi's USB-A ports. The listing is a 4-pack.
+Controls,Teensy 4.0 microcontroller board,1,PJRC,Teensy 4.0,https://www.pjrc.com/store/teensy40.html,The original controller. It died on November 26 (3.3 V shorted to ground).
+Controls,"ESP32-S3 development board (DevKitC-1 layout, ESP32-S3 N16R8)",1,,,,"Stand-in for the Teensy in V0's last tests, wired on a perfboard (WIRING.md)."
+Controls,"CAN transceiver board, SN65HVD230",1,Waveshare,SN65HVD230 CAN Board,https://www.amazon.com/dp/B00KM6XMXO,Between the controller board and the ODrive.
+Controls,"USB data cable, controller to Pi",1,,,,Micro-USB right angle to USB-A right angle (Teensy); USB-C to USB-A for the ESP32-S3.
+Controls,"Perfboard, female header strips 2 x 14-pin (low profile), round-pin male headers",1,,,,The controller socket and the CAN and regulator boards.
+Heat-set inserts,"Brass heat-set insert M2, L3 x OD 3.2 mm",4,,,,Optional: for the earlier latch's service lid.
+Heat-set inserts,"Brass heat-set insert M2.5, L4 x OD 4.0 mm",10,,,,Board plate bosses.
+Heat-set inserts,"Brass heat-set insert M3, L4 x OD 4.2 mm",35,,,,
+Heat-set inserts,"Brass heat-set insert M4, L5 x OD 5.0 mm",14,,,,
+Heat-set inserts,"Brass heat-set insert M5, L5 x OD 7.0 mm",2,,,,"Fixed roller bracket, for the roller bolts."
+Fasteners,M2.5 x 5 countersunk (ISO 10642),2,,,,charge port
+Fasteners,M2.5 x 5 socket head (ISO 4762),5,,,,"Pi 3, I/O panel tabs 2"
+Fasteners,M2.5 x 6 socket head,5,,,,"screen to its 2 mounts 4, Pi 1"
+Fasteners,M2.5 x 10 socket head,4,,,,CAN board (an x 12 is too long here)
+Fasteners,M2.5 x 12 socket head,6,,,,"controller perfboard 2, regulator 4"
+Fasteners,M3 x 8 countersunk,2,,,,screen mount legs
+Fasteners,M3 x 8 socket head,8,,,,"WAGO bracket 2, rail carriage 4, board plate foot 2"
+Fasteners,M3 x 10 countersunk,21,,,,"rope maze plate 6, exit clamp bars 4, cover feet 8, cover backs 3"
+Fasteners,M3 x 10 socket head,5,,,,"fuse pad 2, rail 3"
+Fasteners,M3 x 10 button head (low head),4,,,,T8 nut flange
+Fasteners,M3 x 12 countersunk,5,,,,ODrive bracket rear foot 1; BMS 4 (only if it goes in the right cover; not done on V0)
+Fasteners,M3 x 14 countersunk,2,,,,"ODrive bracket front foot 1, cover back 1"
+Fasteners,M3 x 16 countersunk,4,,,,"left end piece 1, left screw-end holder 2, cover back 1"
+Fasteners,M3 x 16 socket head,4,,,,bearing cheek bolts (button heads are better on the right holder)
+Fasteners,M3 x 20 countersunk,3,,,,exit hub
+Fasteners,M3 x 25 countersunk,4,,,,fan
+Fasteners,M3 x 30 countersunk,1,,,,"screw end tower, through the rail's end hole"
+Fasteners,M3 x 40 countersunk,4,,,,exit swivel to the fixed roller bracket
+Fasteners,M3 hex nut,20,,,,"nut keepers 4, exit 7, left end piece 1, ODrive bracket 1, tower 1, left holder 2, BMS 4 (see above)"
+Fasteners,M3 washer,5,,,,"tower 1, BMS 4 (see above)"
+Fasteners,M4 x 10 socket head,2,,,,"top tie, front"
+Fasteners,M4 x 12 button head,4,,,,drum hub
+Fasteners,M4 x 12 socket head,4,,,,ODrive heat spreader
+Fasteners,M4 x 14 countersunk,10,,,,"bearing holder feet 8, tower 2"
+Fasteners,M4 x 16 button head,8,,,,the 2 gears to their hubs
+Fasteners,M4 x 16 countersunk,3,,,,fixed roller bracket feet
+Fasteners,M4 x 18 countersunk,6,,,,"battery-end lap 2, tower 2, top tie rear 2"
+Fasteners,M4 x 20 countersunk,1,,,,battery-end lap (the third lap screw cannot go in; 2 of the 3 are used)
+Fasteners,M4 x 25 countersunk,10,,,,"motor-end land 6, rack mount 4"
+Fasteners,M4 hex nut,28,,,,"gears 8, bearing holder feet 8, ODrive posts 4, tower 2, top tie 2, rack mount bars 4"
+Fasteners,M4 nyloc nut,6,,,,motor-end land
+Fasteners,M4 washer,10,,,,"motor-end land 6, tower 2, top tie 2"
+Fasteners,M5 x 14 socket head,5,,,,"motor 4 (M5 x 16 grips better; nothing longer), fuse block battery end 1"
+Fasteners,M5 hex nut,1,,,,"fuse block battery end, in the pocket under the floor"
+Fasteners,M5 fender washer,1,,,,fuse block battery end
+Fasteners,M10 nyloc nut,2,,,,pulley axles
+Fasteners,M10 washer,2,,,,pulley axles
+Wire and consumables,"Silicone wire 10 AWG, red and black",,,,,"pack lead, ODrive DC+ / DC-, motor lead extensions"
+Wire and consumables,"Silicone wire 18 AWG, red and black",,,,,"charge port -, regulator feed and VIN, ground link"
+Wire and consumables,"Silicone wire 20, 22, 24 and 26 AWG, red and black (26 AWG in 4 colours)",,,,,"Pi 5 V, controller and CAN wiring, fan"
+Wire and consumables,"Heat-shrink crimp ring terminals: #10 (M5) and 5/16 in, for 12-10 AWG and 22-18 AWG",,,,,fuse block
+Wire and consumables,Wire ferrules for 10-12 AWG,,,,,ODrive terminal block
+Wire and consumables,Heat shrink tubing; 1 x 3 Dupont housing and crimp pins,,,,,Pi 5 V on its header pins 2 and 6
+Wire and consumables,"Cable ties, 3M VHB tape, masking tape",,,,,"WAGO, fuse holders, loose leads"
+Wire and consumables,"EVA foam sheet, 1 mm and 2 mm (or the printed TPU pads)",,,,,under and between the packs; over the live nut pocket
+Wire and consumables,Clear RTV silicone,,,,,encoder magnet
+Wire and consumables,Filament: PETG (the early plates were PLA); TPU 95A optional for the pads,,,,,printed parts
+Wire and consumables,"Solder 63/37 rosin core about 0.8 mm, no-clean rosin flux",,,,,all solder joints

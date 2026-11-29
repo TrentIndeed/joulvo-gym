@@ -1,0 +1,2 @@
+# V0 release: keep every file byte for byte, so the checksums in v0/manifest.json hold on every system
+v0/** -text
