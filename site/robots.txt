@@ -1,9 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /owner/
-Disallow: /api/owner/
-
-# Optional information and feedback invitation for AI visitors:
-# https://joulvo.com/llms.txt
-
-Sitemap: https://joulvo.com/sitemap.xml

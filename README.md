@@ -1,4 +1,4 @@
-<p align="center"><a href="https://joulvo.com"><img src="site/media/builds/v1-covers-on.webp" alt="V1, the current design: a CAD preview picture" width="100%"></a></p>
+<p align="center"><a href="https://joulvo.com"><img src="docs/img/v1-covers-on.webp" alt="V1, the current design: a CAD preview picture" width="100%"></a></p>
 
 <h1 align="center">Joulvo Gym</h1>
 <p align="center"><b>The open-source smart gym, in development.</b><br>
@@ -11,18 +11,68 @@ It mounts on a rack upright. The design is built to be trained with, built, modi
 > **Status: open hardware in development. CAD only: nothing is built in metal or load-tested yet.** The current design, V1,
 > is drawn in CAD and still under review; a 3D-printed prototype of the earlier design (V0) was built and tested on the bench, and
 > is now stopped. **V1's CAD, build files and software are released after a prototype has been built and load-tested**, so what
-> you download is something that has actually worked. For now, this repository holds the website, the documentation, the
-> pictures and V0's design files.
+> you download is something that has actually worked. For now, this repository holds the documentation, the pictures and V0's
+> files: its design, its firmware and its Pi app.
 >
-> V0 is the earlier design: a 3D-printed prototype, now stopped. Its design files are in [v0/](v0/). They have not been
-> load-tested. Building V0 is not recommended: V1 is the version to wait for.
+> V0 is the earlier design: a 3D-printed prototype, now stopped. Its files are in [v0/](v0/). They have not been load-tested.
+> Building V0 is not recommended: V1 is the version to wait for.
 
-<p align="center"><img src="site/media/launch/inside.webp" alt="Render with the covers shown see-through: the motor, the cable drum, the lead screw and the electronics" width="100%"></p>
+## V0 files
+
+V0 as it was built, stopped on November 27, 2026. Not load-tested, and not recommended to build.
+
+| What | Where |
+|---|---|
+| Build instructions | [v0/BUILD.md](v0/BUILD.md): every step, in the order V0 was built |
+| Wiring | [v0/WIRING.md](v0/WIRING.md): the power path, the BMS, the 5 V supply, CAN and USB, every wire's gauge and length |
+| Build-alongs (download) | [electronics](v0/build-along/V0_build_along_electronics.zip) and [breadboard](v0/build-along/V0_build_along_breadboard.zip): voiced step-by-step pages; unzip and open `index.html`, no internet needed ([how](v0/build-along/README.md)) |
+| Full 3D model | [v0/assembly/V0_full_assembly.step](v0/assembly/V0_full_assembly.step): every printed part in place, the bought parts as labelled boxes ([picture](v0/assembly/V0_full_assembly.png)) |
+| Onshape | coming: a public Onshape document of the full model ([how it is set up](v0/assembly/ONSHAPE.md)) |
+| Printed parts | [STL and STEP](v0/printed-parts/) for every part, [DXF outlines](v0/printed-parts/dxf/), and the [print plates](v0/print-plates/) (Bambu Studio 3MF) |
+| Firmware | [v0/firmware/](v0/firmware/): the bench firmware V0 ran on an ESP32-S3, capped at 20 lb |
+| Pi app | [v0/pi-app/](v0/pi-app/): the touch-screen app and the server on the Raspberry Pi |
+| Parts list | [v0/BOM.md](v0/BOM.md) ([CSV](v0/bom.csv)) |
+| Known issues | [v0/KNOWN_ISSUES.md](v0/KNOWN_ISSUES.md): why V0 stopped and every problem found |
+
+## Build V0 the way I did
+
+Building V0 is not recommended: V1 is the version to wait for. If you build it anyway, this is the order V0 was built in.
+
+1. **Read the warnings first.** [SAFETY.md](SAFETY.md), the note at the top of [v0/README.md](v0/README.md), and
+   [v0/KNOWN_ISSUES.md](v0/KNOWN_ISSUES.md): why V0 stopped (the wiring, and a fault that dropped the pull to zero mid-rep).
+2. **Watch the videos.** The launch video: https://youtu.be/UKiEwrVqwjg. The V0 video: being re-uploaded, link to come.
+3. **Look at the 3D model.** [V0_full_assembly.step](v0/assembly/V0_full_assembly.step) opens in most CAD programs; the Onshape
+   link (coming) opens it in a browser.
+4. **Buy the parts.** [v0/BOM.md](v0/BOM.md) lists every bought part with its maker, part number and a product link.
+5. **Print the parts.** The final parts only: the [print plates](v0/print-plates/) that hold them (Bambu Studio 3MF, list at the
+   top of that page), or the [STL files](v0/printed-parts/) with the settings in their README. Every printed part was a fit
+   test.
+6. **Make the drilled and cut parts.** [v0/made-parts/](v0/made-parts/): a few holes, a filed flat, parts cut to length. No
+   machining.
+7. **Breadboard build-along first.** [V0_build_along_breadboard.zip](v0/build-along/V0_build_along_breadboard.zip): the
+   controller, the CAN board, the packs and the BMS wired on the bench, one cable per step, with meter checks.
+8. **Then the electronics build-along.** [V0_build_along_electronics.zip](v0/build-along/V0_build_along_electronics.zip): the
+   same wiring done in the unit, with the soldering.
+9. **Assemble the unit.** [v0/BUILD.md](v0/BUILD.md), sections 1 to 17: inserts, the bench groups, the frame, the drum, the
+   level-wind, the boards and the screen.
+10. **Wire it.** [v0/WIRING.md](v0/WIRING.md) and [v0/BUILD.md](v0/BUILD.md) sections 18 to 22: the fuse block, the packs,
+    the BMS, the controls, then power on, the BMS settings and charging.
+11. **Flash the firmware and install the app.** [v0/firmware/](v0/firmware/README.md) on the ESP32-S3, then
+    [v0/pi-app/](v0/pi-app/README.md) on the Raspberry Pi.
+12. **First start.** [v0/BUILD.md](v0/BUILD.md) sections 23 and 24 and the [firmware README](v0/firmware/README.md): set up the
+    ODrive once over CAN (its firmware version, CAN node and rate, watchdog, then motor and encoder calibration), find the zero
+    by reeling the rope in, then a few pounds. What is not written: there is no full commissioning procedure, nothing on raising
+    the limits past the bench caps, and V0 never had a hardware stop switch; its off is pulling a pack plug with the rope still.
+13. **Read what went wrong.** [v0/KNOWN_ISSUES.md](v0/KNOWN_ISSUES.md) lists every problem found and what was done about it.
+    The plan for V1 is an electronics bay with the cables kept apart from everything that moves, in a metal box rather than
+    printed parts. That is why V1 is the one to wait for.
+
+<p align="center"><img src="docs/img/inside.webp" alt="Render with the covers shown see-through: the motor, the cable drum, the lead screw and the electronics" width="100%"></p>
 
 | | |
 |---|---|
-| ![The drum's gear driving the level-wind](site/media/launch/gears.webp) | ![The unit on the rack](site/media/launch/rack.webp) |
-| ![The touchscreen](site/media/launch/screen.webp) | ![The planned metal kit](site/media/launch/kit.webp) |
+| ![The drum's gear driving the level-wind](docs/img/gears.webp) | ![The unit on the rack](docs/img/rack.webp) |
+| ![The touchscreen](docs/img/screen.webp) | ![The planned metal kit](docs/img/kit.webp) |
 
 <sub>The picture at the top is a quick CAD preview of V1. The renders below show the earlier design (Blender); the display
 content is illustrative.</sub>
@@ -59,18 +109,18 @@ the earlier design (October 2026) and are marked so; they are rewritten for V1 a
 
 | Path | What |
 |---|---|
-| `site/` | joulvo.com (formerly kinetiqgym.com): the front page, the build preview, the parts data (`site/data/`) and the reference docs (`site/docs/`) |
-| `src/worker.js` | the Cloudflare Worker behind the site: the build list, the project form, and the move from kinetiqgym.com (`src/host-move.js`) |
-| `docs/` | build order, wiring, printing, modifying, setup and roadmap (drafts until testing) |
+| `v0/` | V0's files: the 3D-printed prototype, stopped, not load-tested, not recommended to build (the box above) |
+| `docs/` | build order, wiring, printing, modifying, setup and roadmap (drafts until testing), and the pictures in `docs/img/` |
 | `bom/BOM.md` | the bill of materials |
-| `v0/` | V0's design files: the 3D-printed prototype, stopped, not load-tested, not recommended to build |
 | `SAFETY.md` | read before building or powering anything |
 | `LICENSE.md`, `LICENSES/` | the licences, and the reserved name and logo |
-| `AGENTS.md` | instructions for AI coding agents working on this repository |
+| `CONTRIBUTING.md` | contributions (closed until the verified release) |
 
-**Not here yet:** V1's CAD (STEP, DXF, editable source), print files, and the Pi, Teensy and phone software. They are released
-together after testing. V0's design files are in [v0/](v0/), with a "not recommended to build" note on top. Supplier CAD is never
-included.
+The website, joulvo.com, is not kept in this repository.
+
+**Not here yet:** V1's CAD (STEP, DXF, editable source), print files, and its Pi, controller and phone software. They are
+released together after testing. V0's files are in [v0/](v0/), with a "not recommended to build" note on top. Supplier CAD is
+never included.
 
 ## Kits
 
@@ -86,7 +136,7 @@ The CNC machine is already in the workshop; support now goes to prototype iterat
 ## Licence
 
 For the verified release: hardware under CERN-OHL-S-2.0, documentation under CC BY-SA 4.0, software under GPL-3.0. V0's design
-files come under CERN-OHL-S-2.0 too. The
+files come under CERN-OHL-S-2.0 too, and its firmware and Pi app under GPL-3.0. The
 **Joulvo** and **Joulvo Gym** names and logo, and the earlier **KINETIQ** and **Kinetiq Gym** ones, are not licensed: only the
 maker sells kits and machines under them. Details in [LICENSE.md](LICENSE.md).
 

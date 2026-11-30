@@ -1,0 +1,4 @@
+# QR plan images; sharing text/JSON still works without this package.
+qrcode==8.2
+# Only needed for the real Teensy USB serial transport.
+pyserial==3.5

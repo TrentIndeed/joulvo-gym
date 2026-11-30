@@ -1,0 +1,5 @@
+# V0 bench (Nov 26, 2026): the built-in USB serial of an ESP32-S3 or C3 (Espressif 303a:1001)
+# goes to the dialout group like the Teensy's port did, so the app's user (kinetiq, in dialout) can open it.
+# Install: sudo cp 99-kinetiq-esp32.rules /etc/udev/rules.d/ && sudo udevadm control --reload-rules, then replug the board.
+# Undo: delete the file from /etc/udev/rules.d/, then sudo udevadm control --reload-rules.
+SUBSYSTEM=="tty", ATTRS{idVendor}=="303a", ATTRS{idProduct}=="1001", GROUP="dialout", MODE="0660"

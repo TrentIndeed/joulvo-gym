@@ -1,0 +1,5 @@
+# Made by local runs and tests: workout data, logs, caches. Keep them out of the repository.
+data/
+*.log
+__pycache__/
+.pytest_cache/

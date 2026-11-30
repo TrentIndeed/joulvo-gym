@@ -1,6 +1,6 @@
 # Verify report: V0 release package
 
-Built 2026-11-27; released 2026-11-28 after the maker's review.
+Built 2026-11-27; released 2026-11-28 after the maker's review. Files added 2026-11-30 on the maker's word: see [Additions, November 30, 2026](#additions-november-30-2026) at the end.
 
 > V0 is not recommended to build. Nothing here is load-tested; every rating is a design estimate. These checks are about the files (geometry, versions, privacy), not about strength.
 
@@ -313,3 +313,40 @@ Every file in the folder (146 files): Markdown, CSV, JSON and SVG text and the w
 - Strength of any kind. Every printed part was a fit test; nothing is load-tested.
 - That each STL prints well in a given slicer (they are the files V0 was printed from).
 - Whether each product link still points to the same product (listings change).
+
+## Additions, November 30, 2026
+
+Added on the maker's word (November 30, 2026): the full assembly STEP, a DXF section of every printed part, the print-plate files that can be shared, the firmware and the Pi app V0 ran, and the two build-alongs as downloads. The checks above are unchanged; these are the checks on the new files.
+
+| Check | Result |
+|---|---|
+| Full assembly STEP (`assembly/V0_full_assembly.step`, 22.4 MB) | Re-read with OCP's STEP reader, names and colours kept: 79 solids, all valid. 44 printed parts from the shipped per-part STEP files (the cheek nut keeper and the battery hold-down pad twice, placed as the CAD model places them) and 35 plain boxes for the bought parts at the GLB's places. No maker geometry. File name and description in the header replaced by the plain name. Picture: `assembly/V0_full_assembly.png`, drawn from the file as re-read. |
+| DXF sections (`printed-parts/dxf/`) | 63 files: one main section for each of the 44 printed parts and a cross section for 19 that are not flat plates. Each re-read with ezdxf: audit 0 errors, units mm, only the layers OUTLINE and HOLES; 2,624 lines, 119 circles, 66 arcs, 92 splines in all. Contact sheet drawn from the files and checked by eye. No user name or path in any header. |
+| Print plates (`print-plates/`) | 27 of the 44 plate files (13.5 MB), each one's sha256 equal to the maker's own file (copied byte for byte, never re-saved). Left out: 17 plates and the Nov 24 rack mount's file, which hold the slicer account's user number; their final parts are in `printed-parts/` as STL and STEP. No other private item in any plate file (configs, model metadata, thumbnails). |
+| Firmware (`firmware/`) | 27 files from the firmware as last flashed on V0 (0.4.2, the 20 lb bench build, environment `v0_bench_esp32s3`); `src/`, `include/`, `test/` byte-identical apart from one comment (below). `platformio.ini`: the ESP32-S3 environment's local library folder replaced by the same ArduinoJson version (7.4.2) from the PlatformIO registry; build flags unchanged. Native tests pass (195 + 209 + 512 + 4,303 + 13,051 checks, 4,050 cross-profile vectors). Not built with PlatformIO here (it would download ArduinoJson). The USB-CAN adapter and the prebuilt binaries are not included. |
+| Pi app (`pi-app/`) | 56 files: `server/` and `web/` as deployed on V0's Raspberry Pi with its Nov 26-27 changes (20 lb test limit, the Find zero pull setting, the heartbeat fix, the fault message), the `deploy/` files V0 used (installer, service, settings example, kiosk script, udev rule) and two setup docs. A research comparison page was left out (its two links removed). 87 Python and 14 JavaScript tests pass. |
+| Wording | Three notes in the code said the training models are independent of another company's product, by name: the name was dropped and the meaning kept (two comments and one line of page text; no behaviour changes). |
+| Docs | `BUILD.md` (4 steps) and `KNOWN_ISSUES.md` point at the firmware and the app instead of saying they are not released; `WIRING.md` notes that the bench firmware does not read the stop input; `README.md`, `LICENSES.md` and `printed-parts/README.md` list the new folders. |
+
+### Privacy and wording scan of the whole folder
+
+Every file in `v0/` and every member of every ZIP and 3MF in it: text and code whole, DXF and STEP whole, STL headers, PNG text chunks, JPEG and WEBP metadata, file names. Same rules as above, plus IP and MAC addresses, network names, host names, device serial numbers, ssh keys and code paths.
+
+| Rule | File | Hits | Verdict |
+|---|---|---:|---|
+| store product code | BOM.md, bom.csv | 52 | allowed: inside public product links, as on Nov 28 |
+| network address | pi-app (README, deploy, docs, server, tests) | 21 | allowed: 127.0.0.1 and 0.0.0.0, the app's own listen addresses; no device's address |
+| network address | print-plates (the 8 project files) | 24 | false positive: the slicer's version number |
+| keys and tokens | pi-app (code and docs) | 97 | allowed: the app's pairing-key feature (names, wording, a password field, a browser flag); no key or token value in any file |
+| keys and tokens | LICENSES/ texts | 2 | allowed: the licence texts' own wording |
+| earlier names | firmware, pi-app, LICENSE.md and three top-level docs | 141 | allowed: code identifiers (service name, settings names, the C++ namespace, a storage key) that would change behaviour if renamed, and the reserved-name text |
+| maker's name | LICENSE.md, docs/roadmap.md, assembly/ONSHAPE.md | 6 | allowed: the public copyright line and the repository's own address |
+| prices | DXF headers, pi-app shell and JavaScript | 66 | false positive: DXF header variable names, `$0`, `$1`, `$2` |
+| remote login | pi-app/README.md | 2 | allowed: a port-forward example with placeholders, no host or user |
+| other companies' products | pi-app/README.md | 1 | false positive: the nano text editor |
+| unscanned types | pi-app udev rule; the 3MF files' relationship lists | 28 | read by eye: a udev rule and package relationship XML, nothing private |
+
+Notes:
+
+- The ODrive endpoint list in `firmware/test/fixtures/` is ODrive's own published file (its source is in `SOURCES.md` beside it); only the tests use it.
+- Strength is still not checked: nothing here is load-tested, and neither the firmware nor the app is commissioned for general use.

@@ -1,0 +1,4 @@
+.pio/
+.pio-core/
+.tools/
+__pycache__/
