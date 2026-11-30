@@ -1,6 +1,6 @@
 # Verify report: V0 release package
 
-Built 2026-11-27; released 2026-11-28 after the maker's review.
+Built 2026-11-27; released 2026-11-28 after the maker's review. Files added 2026-11-30 on the maker's word: see [Additions, November 30, 2026](#additions-november-30-2026) at the end. Files added 2026-11-30 on the maker's word: see [Additions, November 30, 2026](#additions-november-30-2026) at the end. Files added 2026-11-30 on the maker's word: see [Additions, November 30, 2026](#additions-november-30-2026) at the end.
 
 > V0 is not recommended to build. Nothing here is load-tested; every rating is a design estimate. These checks are about the files (geometry, versions, privacy), not about strength.
 
@@ -313,3 +313,62 @@ Every file in the folder (146 files): Markdown, CSV, JSON and SVG text and the w
 - Strength of any kind. Every printed part was a fit test; nothing is load-tested.
 - That each STL prints well in a given slicer (they are the files V0 was printed from).
 - Whether each product link still points to the same product (listings change).
+
+## Additions, November 30, 2026
+
+Added on the maker's word (November 30, 2026): the full assembly STEP, a DXF section of every printed part, the print-plate files that can be shared, the firmware and the Pi app V0 ran, and the two build-alongs as downloads. The checks above are unchanged; these are the checks on the new files.
+
+| Check | Result |
+|---|---|
+| Full assembly STEP (`assembly/V0_full_assembly.step`, 22.4 MB) | Re-read with OCP's STEP reader, names and colours kept: 79 solids, all valid. 44 printed parts from the shipped per-part STEP files (the cheek nut keeper and the battery hold-down pad twice, placed as the CAD model places them) and 35 plain boxes for the bought parts at the GLB's places. No maker geometry. File name and description in the header replaced by the plain name. Picture: `assembly/V0_full_assembly.png`, drawn from the file as re-read. |
+| DXF sections (`printed-parts/dxf/`) | 63 files: one main section for each of the 44 printed parts and a cross section for 19 that are not flat plates. Each re-read with ezdxf: audit 0 errors, units mm, only the layers OUTLINE and HOLES; 2,624 lines, 119 circles, 66 arcs, 92 splines in all. Contact sheet drawn from the files and checked by eye. No user name or path in any header. |
+| Print plates (`print-plates/`) | 45 plate files (35.8 MB). 27 are byte-for-byte copies of the maker's files (sha256 equal). 18 (Plates 1-6, 8, 9, 15, 18, 23, 33, 37-40, 43 and the Nov 24 rack mount's file) held the slicer account's user number in one line of `3D/3dmodel.model`; their copies have only that line removed, on the owner's word. Each of the 18 was repacked with every other entry raw-identical (same order, names, flags, compression, CRC and compressed bytes), its model file parses as XML and differs from the original by that one line only, every entry tests good, and the number appears nowhere in the copy (any entry, ASCII or UTF-16, PNG text chunks). The originals were not touched. No other private item in any plate file (configs, model metadata, thumbnails). |
+| Firmware (`firmware/`) | 27 files from the firmware as last flashed on V0 (0.4.2, the 20 lb bench build, environment `v0_bench_esp32s3`); `src/`, `include/`, `test/` byte-identical apart from one comment (below). `platformio.ini`: the ESP32-S3 environment's local library folder replaced by the same ArduinoJson version (7.4.2) from the PlatformIO registry; build flags unchanged. Native tests pass (195 + 209 + 512 + 4,303 + 13,051 checks, 4,050 cross-profile vectors). Not built with PlatformIO here (it would download ArduinoJson). The USB-CAN adapter is not included. Prebuilt image `firmware/prebuilt/joulvo_v0_bench_esp32s3_20lb_0.4.2_merged_0x0.bin` (376,608 bytes, flash at 0x0): the image flashed on V0 (version string `0.4.2-v0-bench-20lb-letgo`; its application equals that build's `firmware.bin`), with six file-path strings that named the build PC's user folder replaced by same-length text and the checksum and SHA-256 recomputed; esptool's image_info reads checksum and hash valid; 74 bytes differ, all in those strings, the checksum and the hash. Library licences in `prebuilt/NOTICES.md` and `prebuilt/licenses/`. |
+| Pi app (`pi-app/`) | 56 files: `server/` and `web/` as deployed on V0's Raspberry Pi with its Nov 26-27 changes (20 lb test limit, the Find zero pull setting, the heartbeat fix, the fault message), the `deploy/` files V0 used (installer, service, settings example, kiosk script, udev rule) and two setup docs. A research comparison page was left out (its two links removed). 87 Python and 14 JavaScript tests pass. |
+| Build-alongs (`build-along/`) | Two zips, each one folder that opens offline from `index.html`: electronics 34.2 MB (218 steps), breadboard 24.5 MB (117 steps), from the Nov 24 builds; each rebuilds byte-identical. Removed: the pictures cropped from purchase records and the code that drew them, two links to private pages, the web-font link, unused clips, a seller's listing diagram. The BMS's Bluetooth address and item number, on its label in 4 clips and 2 posters and read out in 2 voice lines, were blanked and silenced. Tested in headless Chromium from the unzipped copies over file://: every step opened, each step's audio and length matched, 32 audio samples and all 28 clips played on each page, 0 console errors, 0 failed requests, 0 requests outside the folder, no sideways scroll at phone width. |
+| Wording | Three notes in the code said the training models are independent of another company's product, by name: the name was dropped and the meaning kept (two comments and one line of page text; no behaviour changes). |
+| Docs | `BUILD.md` (4 steps) and `KNOWN_ISSUES.md` point at the firmware and the app instead of saying they are not released; `WIRING.md` notes that the bench firmware does not read the stop input; `README.md`, `LICENSES.md` and `printed-parts/README.md` list the new folders. |
+
+### Privacy and wording scan of the whole folder
+
+Every file in `v0/` and every member of every ZIP and 3MF in it: text and code whole, DXF and STEP whole, STL headers, PNG text chunks, JPEG and WEBP metadata, file names. Same rules as above, plus IP and MAC addresses, network names, host names, device serial numbers, ssh keys and code paths.
+
+| Rule | File | Hits | Verdict |
+|---|---|---:|---|
+| AI wording | build-along | 42 | false positive: letters inside the base64 data of the embedded CAD renders |
+| ASIN | BOM.md | 26 | allowed: inside public product links, as on Nov 28 |
+| ASIN | bom.csv | 26 | allowed: inside public product links, as on Nov 28 |
+| IP address | VERIFY_REPORT.md | 2 | false positive: this report quoting the two hits above |
+| IP address | pi-app | 21 | allowed: 127.0.0.1 and 0.0.0.0, the app's own listen addresses; no device's address |
+| IP address | print-plates | 78 | false positive: the slicer's version number |
+| Wi-Fi / network name | build-along | 9 | false positive: letters inside the base64 data of the embedded CAD renders |
+| local path | firmware | 6 | allowed: framework file paths in the prebuilt image, the user folder replaced by "builder" |
+| next product | build-along | 1 | false positive: letters inside the base64 data of the embedded CAD renders |
+| old name | firmware | 35 | allowed: code identifiers (the C++ namespace, build flags) that would change behaviour if renamed |
+| old name | manifest.json | 3 | allowed: the Pi app's deploy file names, listed in the manifest |
+| old name | pi-app | 94 | allowed: code identifiers (service name, settings names, a storage key) that would change behaviour if renamed |
+| old name | top-level docs | 14 | allowed: the reserved-name text and the "formerly" notes |
+| other brands named | VERIFY_REPORT.md | 1 | false positive: this report quoting the hit above |
+| other brands named | pi-app | 1 | false positive: the nano text editor |
+| owner name | assembly | 1 | allowed: the repository's own address |
+| owner name | top-level docs | 5 | allowed: the public copyright line |
+| phone number | print-plates | 1 | false positive: numbers in a part's placement in a model file |
+| prices | VERIFY_REPORT.md | 3 | false positive: this report quoting the hits above |
+| prices | firmware | 2 | false positive: bytes of machine code read as text |
+| prices | pi-app | 3 | false positive: `$0`, `$1`, `$2` in shell and JavaScript |
+| prices | printed-parts | 63 | false positive: DXF header variable names |
+| ssh | VERIFY_REPORT.md | 1 | false positive: this report quoting the hit above |
+| ssh | pi-app | 2 | allowed: a port-forward example with placeholders, no host or user |
+| street address | firmware | 2 | allowed: the Free Software Foundation's address in the LGPL text |
+| token or key | LICENSES | 2 | allowed: the licence texts' own wording |
+| token or key | VERIFY_REPORT.md | 2 | false positive: this report quoting the hits above |
+| token or key | build-along | 5 | false positive: letters inside the base64 data of the CAD renders embedded in the page |
+| token or key | firmware | 1 | allowed: an error-code name inside the firmware image's libraries |
+| token or key | pi-app | 97 | allowed: the app's pairing-key feature (names, wording, a password field, a browser flag); no key or token value in any file |
+| unscanned | print-plates | 45 | read by eye: the package relationship lists inside each 3MF (`_rels/.rels`), nothing private |
+
+Notes:
+
+- The ODrive endpoint list in `firmware/test/fixtures/` is ODrive's own published file (its source is in `SOURCES.md` beside it); only the tests use it.
+- JBD's own 10S wiring drawing is shown in the build-alongs' BMS steps; it is not covered by these licences (LICENSES.md).
+- Strength is still not checked: nothing here is load-tested, and neither the firmware nor the app is commissioned for general use.

@@ -200,7 +200,8 @@ V0 never reached a tidy, final harness. At the end:
 - **CAN GND** goes in the hole beside the controller's GND on its perfboard, bridged to it. Never connect CAN H or L to the
   controller directly.
 - **Stop input:** the controller's stop input (Teensy pin 2; GPIO6 on the ESP32-S3) must read ground for it to run, so it was
-  tied to ground: there is no stop switch. Pin 2's jumper was 26 AWG black, 1 in, to the perfboard's ground row. There is no
+  tied to ground: there is no stop switch. (The bench firmware V0 ran at the end does not read this input at all: see
+  [firmware/README.md](firmware/README.md).) Pin 2's jumper was 26 AWG black, 1 in, to the perfboard's ground row. There is no
   reference button either: the zero was found by reeling the rope in until its knot and carabiner stopped at the exit.
 - **Teensy power:** from its USB cable. Its VIN-VUSB trace was never cut and nothing went on its VIN pin.
 - **Teensy socket:** the Teensy sat on round-pin headers in female strips on its perfboard. It worked loose on its pins, which

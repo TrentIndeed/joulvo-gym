@@ -33,28 +33,54 @@ plates as problems turned up during the build.
 
 | Path | What |
 |---|---|
-| [printed-parts/](printed-parts/) | The final as-built version of every printed part: one STL (as printed) and one STEP each, with a table of versions, print settings and hand fixes in its README. `tools/` holds a drill template and a magnet centring cap |
-| [made-parts/](made-parts/) | The few cutting and drilling jobs (no machined parts) |
-| [assembly/](assembly/) | `V0_assembly_with_placeholders.glb`: V0's printed parts in place, with the main bought parts as plain labelled boxes (not their CAD; positions from the CAD model, approximate) |
-| [BOM.md](BOM.md), [bom.csv](bom.csv) | The bought parts, with makers, part numbers and product links |
-| [VENDOR_CAD.md](VENDOR_CAD.md) | Where each maker publishes its own CAD (none is included here) |
 | [BUILD.md](BUILD.md) | The build, step by step, in the order it was built |
 | [WIRING.md](WIRING.md) | The wiring as built: the power path, the BMS, the 5 V supply, CAN and USB, every wire's gauge and length |
+| [build-along/](build-along/) | The two build-alongs to download: [electronics](build-along/V0_build_along_electronics.zip) and [breadboard](build-along/V0_build_along_breadboard.zip), voiced step-by-step pages that open offline from `index.html` |
+| [assembly/](assembly/) | [`V0_full_assembly.step`](assembly/V0_full_assembly.step): every printed part in place, the main bought parts as plain labelled boxes ([picture](assembly/V0_full_assembly.png)); the same as `V0_assembly_with_placeholders.glb`; [ONSHAPE.md](assembly/ONSHAPE.md) for the public Onshape document (link coming) |
+| [printed-parts/](printed-parts/) | The final as-built version of every printed part: one STL (as printed) and one STEP each, with a table of versions, print settings and hand fixes in its README. `tools/` holds a drill template and a magnet centring cap. [dxf/](printed-parts/dxf/) holds a 2D section of each part (outline and holes) |
+| [print-plates/](print-plates/) | The maker's 45 print-plate files (3MF); the plates holding the final parts are listed first |
+| [made-parts/](made-parts/) | The few cutting and drilling jobs (no machined parts) |
+| [firmware/](firmware/) | The bench firmware V0 ran on an ESP32-S3 (standing in for the Teensy 4.0), capped at 20 lb, with the image V0 ran ready to flash in `prebuilt/` |
+| [pi-app/](pi-app/) | The Raspberry Pi app as it ran on V0: the server that talks to the ESP32-S3 over USB, and the touch-screen kiosk |
+| [BOM.md](BOM.md), [bom.csv](bom.csv) | The bought parts, with makers, part numbers and product links |
+| [VENDOR_CAD.md](VENDOR_CAD.md) | Where each maker publishes its own CAD (none is included here) |
 | [KNOWN_ISSUES.md](KNOWN_ISSUES.md) | Why V0 stopped, and every problem found |
 | [docs/fig/](docs/fig/) | The drawings used in BUILD.md |
 | [VERIFY_REPORT.md](VERIFY_REPORT.md), [manifest.json](manifest.json) | The checks run on this folder before release, and every file's size and checksum |
 | [LICENSES.md](LICENSES.md), [LICENSES/](LICENSES/) | Which licence covers what, and the licence texts |
 
+## Build V0 the way it was built
+
+Not recommended: V1 is the version to wait for. The same order as the repository's front page.
+
+1. Read the warnings: the note at the top of this page, [KNOWN_ISSUES.md](KNOWN_ISSUES.md) (why V0 stopped) and the
+   repository's `SAFETY.md`.
+2. Watch the videos: the launch video, https://youtu.be/UKiEwrVqwjg; the V0 video is being re-uploaded (link to come).
+3. Look at the 3D model: [assembly/V0_full_assembly.step](assembly/V0_full_assembly.step), or [the Onshape document](https://cad.onshape.com/documents/5fc0a6c68ebba410275914a4/w/45bd1a47cc913affe6380898/e/d7b9dd8ff2ab1543b532f56c).
+4. Buy the parts: [BOM.md](BOM.md).
+5. Print the final parts: the [print plates](print-plates/) that hold them, or the [STL files](printed-parts/) with the settings
+   in their README.
+6. Make the drilled and cut parts: [made-parts/](made-parts/).
+7. The breadboard build-along first: [build-along/V0_build_along_breadboard.zip](build-along/V0_build_along_breadboard.zip).
+8. Then the electronics build-along: [build-along/V0_build_along_electronics.zip](build-along/V0_build_along_electronics.zip).
+9. Assemble the unit: [BUILD.md](BUILD.md), sections 1 to 17.
+10. Wire it: [WIRING.md](WIRING.md) and [BUILD.md](BUILD.md) sections 18 to 22.
+11. Flash the firmware and install the app: [firmware/](firmware/README.md), then [pi-app/](pi-app/README.md).
+12. First start: [BUILD.md](BUILD.md) sections 23 and 24 and the [firmware README](firmware/README.md). There is no full
+    commissioning procedure, nothing on raising the limits past the bench caps, and no hardware stop switch.
+13. Read what went wrong: [KNOWN_ISSUES.md](KNOWN_ISSUES.md). V1 is the one to wait for.
+
 ## Not in this release
 
-- **The control software and firmware** (the Pi's app and the controller's program) are not part of this release.
 - **No maker's CAD.** The motor, controller, boards, screen, bearings, hubs and other bought parts are listed in the BOM; their
-  CAD comes from their makers ([VENDOR_CAD.md](VENDOR_CAD.md)).
-- **No slicer projects.** The STL files are the parts as they were printed; set up your own slicer.
+  CAD comes from their makers ([VENDOR_CAD.md](VENDOR_CAD.md)). In the full assembly they are plain boxes.
+- **No commissioning.** The firmware and the app are the bench versions V0 ran, capped at 20 lb; neither is commissioned for
+  general use.
 
 ## Licences
 
-Hardware (the parts, the parts list): CERN-OHL-S-2.0. Documentation and figures: CC BY-SA 4.0. Scripts (none yet): GPL-3.0.
+Hardware (the parts, the plates, the DXF sections, the assembly, the parts list): CERN-OHL-S-2.0. Documentation, figures and
+the build-alongs: CC BY-SA 4.0. Firmware and the Pi app: GPL-3.0.
 Details in [LICENSES.md](LICENSES.md). The Joulvo name and logo are not licensed.
 
 ## Safety, in short

@@ -4,7 +4,7 @@
 
 These are V0's build steps in the order they were built, with the step numbers they had in V0's build notes. Each step lists what goes in. "Print" names a file in [printed-parts/](printed-parts/) (the table in [printed-parts/README.md](printed-parts/README.md) gives print settings and the hand fixes). Bought parts are in [BOM.md](BOM.md), the wiring in [WIRING.md](WIRING.md).
 
-Where V0 as it ended differs from its notes, the step says so: the board plate (v3, standoffs built in), the ODrive bracket (v6), the rack mount (a plain mount for a 10 lb test in place of the spring latch), the controller board (an ESP32-S3 after the Teensy died), and the right side (never reprinted for the taller packs). Steps marked "Not done on V0" were planned and never done. The control software and firmware are not part of this release; steps that belonged to them say so.
+Where V0 as it ended differs from its notes, the step says so: the board plate (v3, standoffs built in), the ODrive bracket (v6), the rack mount (a plain mount for a 10 lb test in place of the spring latch), the controller board (an ESP32-S3 after the Teensy died), and the right side (never reprinted for the taller packs). Steps marked "Not done on V0" were planned and never done. The firmware V0 ran is in [firmware/](firmware/) and the Pi app in [pi-app/](pi-app/); the steps that use them point there.
 
 "Plate N" in a step is the print plate the part came from; the parts table maps each plate to its file. "The model" is V0's CAD model, which the steps were drawn from; where the parts or wires as built differ from it, the step says so. Left and right are as seen from the front, facing the unit. Figures are in [docs/fig/](docs/fig/).
 
@@ -1111,7 +1111,7 @@ Parts and hardware:
 
 ### 122. The app on the touch screen *(by hand)*
 
-The control software is not part of this release.
+The Pi app and its kiosk on the screen: [pi-app/README.md](pi-app/README.md).
 
 ## 18. Wiring: the fuse block, the charge port and the ODrive
 
@@ -1361,11 +1361,11 @@ ODrive firmware 0.6.12, CAN node 0 at 250 kbit/s, its watchdog on. Then motor an
 
 ### 153. The controller's firmware *(by hand)*
 
-The firmware is not part of this release.
+The ESP32-S3 firmware V0 ran, and how to build and flash it: [firmware/README.md](firmware/README.md).
 
 ### 154. The app and the controller *(by hand)*
 
-The control software is not part of this release.
+The Pi app talks to the ESP32-S3 over USB: [pi-app/README.md](pi-app/README.md). Neither is commissioned for general use.
 
 ## 24. First pull: a few pounds
 

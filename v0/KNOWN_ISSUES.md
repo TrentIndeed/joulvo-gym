@@ -174,4 +174,5 @@ Printed holes came out smaller than drawn, and big ones more so. Fits that faile
 - The BMS never went into the right cover; its power button did nothing (the BMS's switch setting stayed off).
 - No load test of any kind, and no check of regen at higher force (if the BMS opens or the plug is pulled while the rope runs out,
   the bus voltage can rise).
-- The control software and firmware stayed at bench limits (10-20 lb) and are not part of this release.
+- The control software and firmware stayed at bench limits (10-20 lb), never commissioned for general use; they are in
+  [firmware/](firmware/) and [pi-app/](pi-app/) as they ran.

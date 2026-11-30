@@ -9,10 +9,10 @@ not recommended. V0's files come under these licences now, and V1's will when th
 | What | Licence | Full text |
 |---|---|---|
 | Hardware design: CAD, STEP, DXF and print files, parts lists | CERN Open Hardware Licence v2, Strongly Reciprocal (CERN-OHL-S-2.0) | [LICENSES/CERN-OHL-S-2.0.txt](LICENSES/CERN-OHL-S-2.0.txt) |
-| Documentation and images: `docs/`, `site/docs/`, `bom/`, website copy and media, renders, `README.md`, `SAFETY.md` | Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) | [LICENSES/CC-BY-SA-4.0.txt](LICENSES/CC-BY-SA-4.0.txt) |
-| Software: the machine software (when released) and the website code (`site/*.js`, `src/`, `tools/`) | GNU General Public License v3.0 (GPL-3.0) | [LICENSES/GPL-3.0.txt](LICENSES/GPL-3.0.txt) |
+| Documentation and images: `docs/` (with the pictures in `docs/img/`), `bom/`, renders, `README.md`, `SAFETY.md`, V0's build notes and build-alongs | Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) | [LICENSES/CC-BY-SA-4.0.txt](LICENSES/CC-BY-SA-4.0.txt) |
+| Software: the machine software. V0's firmware and Pi app are in `v0/firmware/` and `v0/pi-app/`; V1's comes when it is released | GNU General Public License v3.0 (GPL-3.0) | [LICENSES/GPL-3.0.txt](LICENSES/GPL-3.0.txt) |
 
-The documentation, images and website code in this repository are under these licences now.
+The documentation, the images, and V0's design files and software in this repository are under these licences now.
 
 ## What you may do
 

@@ -1,18 +1,24 @@
 {
  "name": "Joulvo Gym V0 design files",
- "status": "released 2026-11-28; not recommended to build; not load-tested",
+ "status": "released 2026-11-28; files added 2026-11-30; not recommended to build; not load-tested",
  "built": "2026-11-27",
  "licences": {
   "hardware": "CERN-OHL-S-2.0",
   "documentation": "CC-BY-SA-4.0",
-  "software": "GPL-3.0"
+  "software": "GPL-3.0 (firmware/, pi-app/)"
  },
  "counts": {
-  "files": 146,
-  "bytes": 71676272,
+  "files": 350,
+  "bytes": 194248064,
   "printed_parts": 44,
   "stl": 44,
-  "step": 44
+  "step": 44,
+  "dxf": 63,
+  "print_plates_3mf": 45,
+  "assembly_step": 1,
+  "build_along_zips": 2,
+  "firmware_files": 32,
+  "pi_app_files": 56
  },
  "parts": [
   {
@@ -1868,9 +1874,24 @@
  ],
  "files": [
   {
+   "path": "assembly/ONSHAPE.md",
+   "bytes": 3675,
+   "sha256": "d8c2449946f82719b2e2cff677a6b4f94f0e6a707c6430018e965a62b3c087ba"
+  },
+  {
    "path": "assembly/V0_assembly_with_placeholders.glb",
    "bytes": 2918104,
    "sha256": "24c3db63b3c522c60d95d7633506793322a8310735af1b5969ff1ca9cbd5711f"
+  },
+  {
+   "path": "assembly/V0_full_assembly.png",
+   "bytes": 130034,
+   "sha256": "70497513e6fb9a0ecd3a7d42d4ab5ab70e07b7a0960652e289fd77f1f0b9aef3"
+  },
+  {
+   "path": "assembly/V0_full_assembly.step",
+   "bytes": 22426526,
+   "sha256": "5d77101ea8ad99508bc8b44841513736385dff294631b67f53d53944a6e41505"
   },
   {
    "path": "bom.csv",
@@ -1883,9 +1904,24 @@
    "sha256": "98fd11c1ba33ebfa0d0f2616e8c72d6f1c1ed3fd380c48fbffeec32639edeb2d"
   },
   {
+   "path": "build-along/README.md",
+   "bytes": 3076,
+   "sha256": "819e514859e81fdced842bb93e8cee65c560f496a7a530dddcd290243f949f32"
+  },
+  {
+   "path": "build-along/V0_build_along_breadboard.zip",
+   "bytes": 24547692,
+   "sha256": "a73a8d3037bd022c33f7c9bf8801429cc3ce6c472307d8d4b16e8c02fe8d260b"
+  },
+  {
+   "path": "build-along/V0_build_along_electronics.zip",
+   "bytes": 34173596,
+   "sha256": "bfa3bdf210b2c67a6249ee28aeacb5eb7bdf5bf611306d65ad3015e3d7aef09a"
+  },
+  {
    "path": "BUILD.md",
-   "bytes": 100297,
-   "sha256": "44e50ab3eba10949243298fef04e3e803bdcd7ae1b1641eb327ee1f6eaeaecde"
+   "bytes": 100482,
+   "sha256": "057ceb167b6a4b0343c477e0b2e4679394048d8845b372a3d39e8489ff3d9a76"
   },
   {
    "path": "docs/fig/maze_1_rope.png",
@@ -2093,9 +2129,169 @@
    "sha256": "a37f5c7f2a12c976580bda01ad337871e2b60c353caec9789f8a9d85296be795"
   },
   {
+   "path": "firmware/.gitignore",
+   "bytes": 38,
+   "sha256": "d877083ef21097a526e8c7cafeba6c093be9efa91f9dc6086bd3cd6dd3ced19a"
+  },
+  {
+   "path": "firmware/include/advanced_core.h",
+   "bytes": 14020,
+   "sha256": "d245e8b7f5f198effcc61b3f9290153ba7c65a2f9d268ad25e663da85b5cd04d"
+  },
+  {
+   "path": "firmware/include/advanced_wire.h",
+   "bytes": 3185,
+   "sha256": "7150706ecd5bbf2a4b2fb880c253dea2cd7583f61281071154b680cd2e50bda5"
+  },
+  {
+   "path": "firmware/include/cansimple.h",
+   "bytes": 2715,
+   "sha256": "c1a34e2b2c609dc42b22af9ca2d0a2246cc38d24dcc9abac2fb6a40cd3c4c232"
+  },
+  {
+   "path": "firmware/include/commissioning.h",
+   "bytes": 6794,
+   "sha256": "fe19bc127885eac6924faf21bfdcd03a80a347cc7f61f8f5500e6c5ac74214cb"
+  },
+  {
+   "path": "firmware/include/control_core.h",
+   "bytes": 38494,
+   "sha256": "87bb5a4740ea978088260c50a1ff597562ab97ff3d4828c278232ef18b057ae1"
+  },
+  {
+   "path": "firmware/include/hw_esp32c3.h",
+   "bytes": 7260,
+   "sha256": "bd9a09754ddeb37d74f0bf40f018cf7a2578a5e2f4b799ae901e3dcdde109748"
+  },
+  {
+   "path": "firmware/include/odrive_endpoints.h",
+   "bytes": 402,
+   "sha256": "32e7da3ad6db4071be8c5107b1f518bcc8e362f11acc5b93a2d3fb4f935a366f"
+  },
+  {
+   "path": "firmware/include/odrive_endpoints_v0.h",
+   "bytes": 370,
+   "sha256": "93b443e98d9a7628d1f9a455938e666f96dc224b19355a161dffe291478ac5dc"
+  },
+  {
+   "path": "firmware/include/wire_protocol.h",
+   "bytes": 932,
+   "sha256": "17acf3df7867b122ea7e394c14bf69c02d911e9ae0c5b87f30353a33f5a3c248"
+  },
+  {
+   "path": "firmware/LICENSE.md",
+   "bytes": 1126,
+   "sha256": "e1797cb595f36afc5ca71f70c5020b0b54b3bdc4fe38f042c2eb36ed3ac084db"
+  },
+  {
+   "path": "firmware/platformio.ini",
+   "bytes": 2070,
+   "sha256": "fc3f53c00579ffd733a0501fa711f622aa1efea646337bc301572073f65ea3f6"
+  },
+  {
+   "path": "firmware/prebuilt/joulvo_v0_bench_esp32s3_20lb_0.4.2_merged_0x0.bin",
+   "bytes": 376608,
+   "sha256": "454aebad6bad35a5fa7c0b2803d0948c1c1556f9d13067010077f026d06328dd"
+  },
+  {
+   "path": "firmware/prebuilt/licenses/Apache-2.0.txt",
+   "bytes": 10140,
+   "sha256": "bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec"
+  },
+  {
+   "path": "firmware/prebuilt/licenses/ArduinoJson-MIT.txt",
+   "bytes": 1117,
+   "sha256": "ebba0906d6c8b3daa8a1b59acb2d3a416485dd77fc10f6dd4c9ed2cbe467ee2d"
+  },
+  {
+   "path": "firmware/prebuilt/licenses/LGPL-2.1.txt",
+   "bytes": 27032,
+   "sha256": "1e7e6bae5a5bde32f1ae5a7c37a082d1ab03cf89354f7f936ac40be9e39a6531"
+  },
+  {
+   "path": "firmware/prebuilt/NOTICES.md",
+   "bytes": 2885,
+   "sha256": "00f8f4f2bf3a805ddf418f88c5d5c032a759f5defa6a546317ae03d1e6703c85"
+  },
+  {
+   "path": "firmware/README.md",
+   "bytes": 15632,
+   "sha256": "14ccdea237e4a9b7de08e732d63347ff3a07bce8348fa40c37560e0e12646a2d"
+  },
+  {
+   "path": "firmware/src/main.cpp",
+   "bytes": 18946,
+   "sha256": "57c8146411f1a563cf1507555da920f6faf55e6adbbd141569ebdb141d6eb15c"
+  },
+  {
+   "path": "firmware/test/fixtures/odrive-pro-0.6.12-1-flat_endpoints.json",
+   "bytes": 106352,
+   "sha256": "29d85131cd33d82c1bc17e781a3b65806a7c911b58beffeb46c4a42bf59c4240"
+  },
+  {
+   "path": "firmware/test/fixtures/SOURCES.md",
+   "bytes": 683,
+   "sha256": "1847f7f334d48a84610f38744fc33e13f739d8ffc389e6e991ad4dd4ac887d70"
+  },
+  {
+   "path": "firmware/test/native/advanced.cpp",
+   "bytes": 7702,
+   "sha256": "a3e409d73fbf13d3c5147b52f3e6bc4962c4b0c2ba4df88193d3e186dccb3bb0"
+  },
+  {
+   "path": "firmware/test/native/bench.cpp",
+   "bytes": 19669,
+   "sha256": "3b695c2fd84878914277da0133a93f17d81df77dc36c69c8ca9894352cdac820"
+  },
+  {
+   "path": "firmware/test/native/demo_vectors.cpp",
+   "bytes": 2618,
+   "sha256": "b3bfdb390df46e6b33b47aebead222d23acddfda916302aec3431b8f4f3d6bef"
+  },
+  {
+   "path": "firmware/test/native/letgo.cpp",
+   "bytes": 16252,
+   "sha256": "b33f4d9c0028d656e342be447696cc8166556df49d0d15119b148e6af8fe327a"
+  },
+  {
+   "path": "firmware/test/native/main.cpp",
+   "bytes": 8837,
+   "sha256": "7f47bba493309e020ab4927444092a2c98b99b497c66f3e81f137c5d2c2e7012"
+  },
+  {
+   "path": "firmware/test/native/profile_vectors.cpp",
+   "bytes": 477,
+   "sha256": "48f1f11823ed588157dcf9cf2d12c3c67c0c9fe4d89b099553967a723225ab33"
+  },
+  {
+   "path": "firmware/test/native/setup.cpp",
+   "bytes": 8897,
+   "sha256": "e31443a7eec85d2660b24be0b6efb08139aa6a7c77e07d4024b2293327f469da"
+  },
+  {
+   "path": "firmware/test/test_endpoints.py",
+   "bytes": 1598,
+   "sha256": "6001c432f0ba833794b0b7834006057218ed7645e8bd96f07ef0a3aeb38c3b50"
+  },
+  {
+   "path": "firmware/tools/extract_endpoints.py",
+   "bytes": 2157,
+   "sha256": "15c327ea8f5389a6d9421376561799b259dfcd119b079edaeaa72a28a0710fd3"
+  },
+  {
+   "path": "firmware/tools/test_cross_profiles.py",
+   "bytes": 2259,
+   "sha256": "aaab9356638a91e250360899c6be91f0c83ce48fe686e293d0435722222ffdb1"
+  },
+  {
+   "path": "firmware/tools/test_native.py",
+   "bytes": 1316,
+   "sha256": "3ec6d801b284c0087ab1a2bf99342d3ceccbde6f07c1fb9b420ebcc6765931d0"
+  },
+  {
    "path": "KNOWN_ISSUES.md",
-   "bytes": 13289,
-   "sha256": "c74d7a4dc60b3a6030af4b765f4b09d58b442a2c5c0658a5fa735dc4095260c1"
+   "bytes": 13365,
+   "sha256": "2cf320f422c8fa6db0d3d785a632a5aac39a059e9fc175f535efca06101b3de2"
   },
   {
    "path": "LICENSES/CC-BY-SA-4.0.txt",
@@ -2114,13 +2310,523 @@
   },
   {
    "path": "LICENSES.md",
-   "bytes": 1708,
-   "sha256": "0a075c0421d3f6784dabe6eedd12f68df2974141084d6ba36959cb39ff0aba6a"
+   "bytes": 2357,
+   "sha256": "81d861cdbc80bb76fe700e4a6048de5270d6de2748895641f1eabd99fa8f3401"
   },
   {
    "path": "made-parts/README.md",
    "bytes": 3023,
    "sha256": "328fc34e0c3156cd7c39d85959848443ad10164459b23279a53853fe4d4c1058"
+  },
+  {
+   "path": "pi-app/.gitignore",
+   "bytes": 133,
+   "sha256": "4ae76a43700e28ffab3608879fd033f5493acbea076dcfedde44e4ce1b5f0424"
+  },
+  {
+   "path": "pi-app/deploy/99-kinetiq-esp32.rules",
+   "bytes": 516,
+   "sha256": "c8be26d4c1c2480e9c22843396162a38b539f70fa522f50278709e5502e8f07a"
+  },
+  {
+   "path": "pi-app/deploy/install.sh",
+   "bytes": 1578,
+   "sha256": "a577a54a0acb7c3cce7679e9a05c8ab67d752a10ce6550cb019e1a7952af4d2e"
+  },
+  {
+   "path": "pi-app/deploy/kinetiqgym.env.example",
+   "bytes": 707,
+   "sha256": "047c0555cef69030787975e8f0d71d999b7cccc94fbafcfd3793f85cb27c0211"
+  },
+  {
+   "path": "pi-app/deploy/kinetiqgym.service",
+   "bytes": 631,
+   "sha256": "4b385b3b57d64dc480bf3c5bbc038621b3fe4724e366ee9aff55af74ba3800ed"
+  },
+  {
+   "path": "pi-app/deploy/kiosk_app.sh",
+   "bytes": 1244,
+   "sha256": "eb2eff8e8fa8c134e99a2d5ed0e69c782ddd17d608076606aeaeff14aab8b77d"
+  },
+  {
+   "path": "pi-app/docs/CONTRACT.md",
+   "bytes": 7964,
+   "sha256": "2407e225dfd9e1f55a4d63a417f554bd002f6254a3c34b366d2552867b6dbf4f"
+  },
+  {
+   "path": "pi-app/docs/find-zero-1-needed.png",
+   "bytes": 24220,
+   "sha256": "4082bfa2561c0962a75f0bd6c2b26b7f147206431ba5c1aade90ac3b2c73c431"
+  },
+  {
+   "path": "pi-app/docs/find-zero-2-reeling.png",
+   "bytes": 23430,
+   "sha256": "c4a0c1d6cf91d841fd506990def8ac1907ae3aff9f37b21bf2160ce4c076b997"
+  },
+  {
+   "path": "pi-app/docs/find-zero-3-set.png",
+   "bytes": 22443,
+   "sha256": "bd6e04d6b10d14017c220e203dfb8b0ff09d210185e1b8102e95cc8d8b03d194"
+  },
+  {
+   "path": "pi-app/docs/INITIAL_SETUP.md",
+   "bytes": 11842,
+   "sha256": "a5a47a9b3a48c336595f4cdd8f48119405d4c734e3572747fe272a13ee063860"
+  },
+  {
+   "path": "pi-app/LICENSE.md",
+   "bytes": 934,
+   "sha256": "a66613e2ae443cdb87ed8e03f95389d5d4db005a3cd463b39835c9d1297f0241"
+  },
+  {
+   "path": "pi-app/README.md",
+   "bytes": 9039,
+   "sha256": "63b3247c270eec839ecf4be1a6fe47959e5d6e13123542c0559ea2a37f745fcf"
+  },
+  {
+   "path": "pi-app/server/__init__.py",
+   "bytes": 74,
+   "sha256": "2f84e79a8d2b54c64f1df684ecbb6fd6fca38a000fe9beeae616001b11d8a884"
+  },
+  {
+   "path": "pi-app/server/__main__.py",
+   "bytes": 1673,
+   "sha256": "7cba9df568772b154aa70ad690cd254e3725c193e77a3b7989be46e30f509261"
+  },
+  {
+   "path": "pi-app/server/calibration.py",
+   "bytes": 2891,
+   "sha256": "84eb262f3c786db39d8a3f55c1021a478a27c5eb1b924bcfa22972c340d9e342"
+  },
+  {
+   "path": "pi-app/server/http.py",
+   "bytes": 7389,
+   "sha256": "51d6035e8bf4ca001546aca42bf02a8854f5835a2889a7e676a4a013e0302a14"
+  },
+  {
+   "path": "pi-app/server/model.py",
+   "bytes": 7253,
+   "sha256": "5723b5cc96a904c23cf10edcb1461a2250db6ead2cb9fcbcf06342784abcd68a"
+  },
+  {
+   "path": "pi-app/server/profiles_v2.py",
+   "bytes": 15174,
+   "sha256": "c5f9dde051b7ca1ddbf7aa9984368ab14fa15f873a44c54825631e1c5b685727"
+  },
+  {
+   "path": "pi-app/server/README.md",
+   "bytes": 3193,
+   "sha256": "6e371cce5cf367a9c344ba5494b3d6587ea6ea3768dcdc0eefca17d4e103237a"
+  },
+  {
+   "path": "pi-app/server/requirements.txt",
+   "bytes": 152,
+   "sha256": "bff3815293e32896646ef1d7d4df8673e1a12f296b4e74abfdb45efc50a1cbb4"
+  },
+  {
+   "path": "pi-app/server/serial_link.py",
+   "bytes": 9520,
+   "sha256": "f114560591238048cc5020bb5151369e8f433ce683dbed55e70e314ed9e9a1e9"
+  },
+  {
+   "path": "pi-app/server/service.py",
+   "bytes": 22557,
+   "sha256": "c42ed8d0932237b40a91463d4ae18f62f8a85df381b44aee1c473362689d0986"
+  },
+  {
+   "path": "pi-app/server/sharing.py",
+   "bytes": 2111,
+   "sha256": "111e6743ff491c161408e314f796d1e9cb04e69349dd6739eadbe162b4ea30ce"
+  },
+  {
+   "path": "pi-app/server/store.py",
+   "bytes": 1546,
+   "sha256": "0d7145027fbab9463248befe81933eb7b782170b97a9e88c1a1d2b540ff79f0f"
+  },
+  {
+   "path": "pi-app/server/store_v2.py",
+   "bytes": 3194,
+   "sha256": "a129794378c6245c55b5424a8c084d8fc544b81f7a8e45dfd13912936ba72d1d"
+  },
+  {
+   "path": "pi-app/server/tests/__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "pi-app/server/tests/test_adjust.py",
+   "bytes": 3849,
+   "sha256": "b2d02350a718639d9df6c124b9803197d8032f320fedc113b97a547ae8f9ce2e"
+  },
+  {
+   "path": "pi-app/server/tests/test_profiles_v2.py",
+   "bytes": 4422,
+   "sha256": "7f5b0d266a9ce24aa4cc5ec923b17a0ee324f8af372fdd862e9f07a6c5ecd23e"
+  },
+  {
+   "path": "pi-app/server/tests/test_service.py",
+   "bytes": 14684,
+   "sha256": "bea1405b6ae643daf2578887c4ea0bb7728669a3df36852b0d01acf0fdfa4244"
+  },
+  {
+   "path": "pi-app/server/tests/test_setup.py",
+   "bytes": 11542,
+   "sha256": "b0fdbfdc893953182f145c26b2b83ec0dc157c26bd37a9634adbfb18546a99ad"
+  },
+  {
+   "path": "pi-app/server/tests/test_sharing.py",
+   "bytes": 1060,
+   "sha256": "3818ba0bc8070da5ed5195c282a3ec0eabbf6999b6375ca54e740576ef5d2d5b"
+  },
+  {
+   "path": "pi-app/server/tests/test_test_limit.py",
+   "bytes": 6098,
+   "sha256": "9eb1a4e5e2b6dec5dcaacf7cd168724b48c7feccb4f1548d1187d5e33905365e"
+  },
+  {
+   "path": "pi-app/server/tests/test_training_v2.py",
+   "bytes": 11778,
+   "sha256": "e8515000ccfae44868a6e7e19b88abf00861c6c14b441648daab44084e7219e6"
+  },
+  {
+   "path": "pi-app/server/training_v2.py",
+   "bytes": 34383,
+   "sha256": "03ff6f0b4c548b1f7ab0e93300d79a43824a189285350a160bc7876697fdea27"
+  },
+  {
+   "path": "pi-app/web/app.js",
+   "bytes": 14619,
+   "sha256": "8ed7f13b4ce336bfdef69db8b45082e705dbcd93d9978fee9d97867fd5772429"
+  },
+  {
+   "path": "pi-app/web/client.js",
+   "bytes": 5615,
+   "sha256": "9307a6ad94ed5c1faddb62110bf34e35978461729bc4e43bbc6a7402f17d1a96"
+  },
+  {
+   "path": "pi-app/web/client.test.js",
+   "bytes": 4452,
+   "sha256": "51a563c4938c4c836dab6455860883b542aff3304cd28990cc5cb07efaba740c"
+  },
+  {
+   "path": "pi-app/web/dom.test.js",
+   "bytes": 742,
+   "sha256": "c3d209b8037c126ae84e11353eccd1b10ab419a5b52f17bbf6d94c6a455b0d86"
+  },
+  {
+   "path": "pi-app/web/fonts/BarlowSemiCondensed-Bold.ttf",
+   "bytes": 111772,
+   "sha256": "5bd6757e459a110da81b44532f0f43058e2dab2401688abca84f2fdbde193cbb"
+  },
+  {
+   "path": "pi-app/web/fonts/BarlowSemiCondensed-Medium.ttf",
+   "bytes": 105560,
+   "sha256": "4998b693a190b76f2b11315844345a8546c1e2e6a320905507a9eed04edf8b48"
+  },
+  {
+   "path": "pi-app/web/fonts/BarlowSemiCondensed-SemiBold.ttf",
+   "bytes": 109772,
+   "sha256": "bd299f4bc5b44d30be8d42e9bad3a5df7d66af1cd55d0ed72a8b8916360a1424"
+  },
+  {
+   "path": "pi-app/web/fonts/OFL.txt",
+   "bytes": 4377,
+   "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+  },
+  {
+   "path": "pi-app/web/index.html",
+   "bytes": 7308,
+   "sha256": "096ff3324f225294386a2f2765832b66b0e7bc2b3ede07e1cf94e29cb835ffde"
+  },
+  {
+   "path": "pi-app/web/model.js",
+   "bytes": 1633,
+   "sha256": "f8cb4fcb9f28cc063b08bc1ad0ea760b1b6951a864be6d31eaa0eb87059eb84d"
+  },
+  {
+   "path": "pi-app/web/model.test.js",
+   "bytes": 1132,
+   "sha256": "e6860f8dafd1895912f4a828534e0e95308f21ac717a2b5aa14cbe00ed4226d5"
+  },
+  {
+   "path": "pi-app/web/README.md",
+   "bytes": 1159,
+   "sha256": "2b6424d192e37ad8a8c555121ef2341c13047168564d4e5b4c777e5c1c1284d0"
+  },
+  {
+   "path": "pi-app/web/setup.html",
+   "bytes": 5123,
+   "sha256": "80f2e1376337d3e912b36c56d89612a300cfa5242d05d3134751d5ca7c993499"
+  },
+  {
+   "path": "pi-app/web/setup.js",
+   "bytes": 4374,
+   "sha256": "3865658f3c522273538a4ba6531135e3558d0313a1a89a69618dbdb12f9e7456"
+  },
+  {
+   "path": "pi-app/web/style.css",
+   "bytes": 8154,
+   "sha256": "39c958794ca9b347e7c312276aad22723cea5dc4e2ae5c2cf9401b607594ac40"
+  },
+  {
+   "path": "pi-app/web/touchscreen.css",
+   "bytes": 12957,
+   "sha256": "12aa4ee24abab99985e0010a5f7fd156d651d7fc2369005c05b6c0cf768908de"
+  },
+  {
+   "path": "pi-app/web/touchscreen.html",
+   "bytes": 8435,
+   "sha256": "d501d5b35103b763a6b55e5b10af95b9ca7bd95d752bbbde10cf0abd95fac565"
+  },
+  {
+   "path": "pi-app/web/touchscreen.js",
+   "bytes": 15121,
+   "sha256": "4b19df9be45e3fb816d4db91f6aeba7b453a4b6fe04a2ad058a986cf037fdf0e"
+  },
+  {
+   "path": "pi-app/web/training.css",
+   "bytes": 11828,
+   "sha256": "a911bad6aad0c9beb39b1546ba1035157243760a3a28d3d65e4891930646828b"
+  },
+  {
+   "path": "pi-app/web/training.html",
+   "bytes": 11178,
+   "sha256": "10c95b267b2eb1a0887df6a4421855b949dfece8a7079fc9475ad58c63fd1dbf"
+  },
+  {
+   "path": "pi-app/web/training.js",
+   "bytes": 49399,
+   "sha256": "fb27a4fba72dce695b102d4b5e48f28b5c33db70f0e630583aa6fb30745dc80b"
+  },
+  {
+   "path": "print-plates/Nov24_rack_mount_V0_mount_and_screen_side.3mf",
+   "bytes": 448944,
+   "sha256": "c18b4ed49621c3dac13afc687bdb52171ef7f64199ff5ffabc32e65608668714"
+  },
+  {
+   "path": "print-plates/Plate10_optional_battery_pads_TPU.3mf",
+   "bytes": 1736,
+   "sha256": "9db6303114e05a73afd6ce403a42c6204b4358cd9433870fbad4b7dd2f01b6ba"
+  },
+  {
+   "path": "print-plates/Plate11_cover_left_v2.3mf",
+   "bytes": 674106,
+   "sha256": "07b8bf4a053c8bf3444417deaffd06f18bace9dd9309b697ef679f2f4397cd22"
+  },
+  {
+   "path": "print-plates/Plate12_cover_right_v2.3mf",
+   "bytes": 752435,
+   "sha256": "700ae5e172826624da5347719d6fdf522bcf85f325a87f321ee9d93047101f32"
+  },
+  {
+   "path": "print-plates/Plate13_traveller_frame_v2.3mf",
+   "bytes": 315906,
+   "sha256": "8f6cf1ae185a95f712d0906452c12a3539c7b38625e10469b5ad67197f38ef3c"
+  },
+  {
+   "path": "print-plates/Plate14_gears_v2.3mf",
+   "bytes": 328385,
+   "sha256": "33996bdadace71d1f5c316480584099f9cc47b684fd57d21d1c0929a341a8ea4"
+  },
+  {
+   "path": "print-plates/Plate15_fixed_parts.3mf",
+   "bytes": 607991,
+   "sha256": "03c29e21b98d9886807743d288561628388a7d30333f4287311e7cab091b6fe8"
+  },
+  {
+   "path": "print-plates/Plate16_wago_bracket_v2.3mf",
+   "bytes": 41379,
+   "sha256": "403aaf7c2b24a7fc80dae96522a09fa6e07a0b8a5c8c54f6c90ecb02819a2736"
+  },
+  {
+   "path": "print-plates/Plate17_drum_v3_rope_holes.3mf",
+   "bytes": 427398,
+   "sha256": "d935008bf4ad935f229fab789cd177443b22d1fc0c0db2699489b3892e77a680"
+  },
+  {
+   "path": "print-plates/Plate18_next_print.3mf",
+   "bytes": 1564689,
+   "sha256": "6740135897a357eb89b0ffe6cca6ec9650a2b993cfdfb24cf83a86beb1c648b0"
+  },
+  {
+   "path": "print-plates/Plate19_rack_mount_and_no_sliding_nuts.3mf",
+   "bytes": 1332863,
+   "sha256": "35c124dbe7ddb540a6d2fe6c6aa6a3dfadbf40bca88143aa8b152b8cfea5f648"
+  },
+  {
+   "path": "print-plates/Plate1_frame_drum_cartridges.3mf",
+   "bytes": 692021,
+   "sha256": "d20e8a7495e2514f5837728d900590fba72467394504416fa66b50effbc9ef20"
+  },
+  {
+   "path": "print-plates/Plate20_exit_swivel_v2.3mf",
+   "bytes": 791034,
+   "sha256": "dc685d3d42d0745e38be138bd25a055e9421e66ba60761de9643f278d33973d8"
+  },
+  {
+   "path": "print-plates/Plate21_weak_parts_v3.3mf",
+   "bytes": 682441,
+   "sha256": "6e25ba18658d3072bf3f756c06c1bee370478db87b7b895a175eb884a5e05663"
+  },
+  {
+   "path": "print-plates/Plate22_exit_housing_v3.3mf",
+   "bytes": 234041,
+   "sha256": "c5326d2b9e0baa3681c4eaa925f5c61b1b40f21b275b46c2cfa1f8acea0ad2bb"
+  },
+  {
+   "path": "print-plates/Plate23_catch_up_A.3mf",
+   "bytes": 1729425,
+   "sha256": "8deaacf76751c4a760b78fd1869fa3d84e3746d29f196789f12748cbd74de9e7"
+  },
+  {
+   "path": "print-plates/Plate24_catch_up_B.3mf",
+   "bytes": 1304818,
+   "sha256": "262ea79d85001bc54cb9457b1b3fcd5010a6e6f7354076fd6ff1b41c2b80814a"
+  },
+  {
+   "path": "print-plates/Plate25_catch_up_C.3mf",
+   "bytes": 809798,
+   "sha256": "1c552031f975c4e2d9475f6a098079cfeaca6930d5c7b2311a74302f89a6919b"
+  },
+  {
+   "path": "print-plates/Plate26_exit_hub_and_rail_caps.3mf",
+   "bytes": 806315,
+   "sha256": "7894146399320b67e03cb13eb629a1f4d476af2a7074055660d2a06d1e53b71d"
+  },
+  {
+   "path": "print-plates/Plate27_big_teeth_gears_and_screw_holders.3mf",
+   "bytes": 712544,
+   "sha256": "948773d0cc65b1644cc81d8e1c54af00ae1b5e389f3372e29142f55bafbdecfd"
+  },
+  {
+   "path": "print-plates/Plate28_clamp_gears.3mf",
+   "bytes": 275856,
+   "sha256": "f1b932f5098d1c29810f87519bf4bc476d1f4e41bfe7d433168209376104b127"
+  },
+  {
+   "path": "print-plates/Plate29_gear_tie.3mf",
+   "bytes": 48586,
+   "sha256": "1d952ada62f9b1a7171c967229138e1e8a04cddf6949fb56900b772936f97d5d"
+  },
+  {
+   "path": "print-plates/Plate2_side_left.3mf",
+   "bytes": 569711,
+   "sha256": "7b0d1b9d5242fb329a2ae58cb09db60efb7a713ca76ae6a7f9039e18706fbd39"
+  },
+  {
+   "path": "print-plates/Plate30_print_now_PETG.3mf",
+   "bytes": 568670,
+   "sha256": "3199ae1f744033ebf4e7878627857e10af7aed4d3a6b72bdc8491d6329d71552"
+  },
+  {
+   "path": "print-plates/Plate31_screen_mounts.3mf",
+   "bytes": 69195,
+   "sha256": "d9c7ad16cc53d08d0c4ed2f7dbb303c74eb067c45978f10cfde861d86aeccb68"
+  },
+  {
+   "path": "print-plates/Plate32_print_tonight_PETG.3mf",
+   "bytes": 629635,
+   "sha256": "4e0687954736c9358e08c0450a9183172caa9e73ccf477b7b9533da7f27c1aed"
+  },
+  {
+   "path": "print-plates/Plate33_captive_nut_gears_PETG.3mf",
+   "bytes": 297464,
+   "sha256": "03ff0a5f01c93a63da2d27f76c378681803a422146d2fa10c648edd53d7d9b21"
+  },
+  {
+   "path": "print-plates/Plate37_board_plate_v3_and_ODrive_bracket_v5.3mf",
+   "bytes": 4075969,
+   "sha256": "3f2c9175422fedddb8a7e44eb79c3f8b4b4e8efa18551017d2c6a5ebd112edfc"
+  },
+  {
+   "path": "print-plates/Plate38_cover_right_v2_board_plate_v3_ODrive_bracket_v5.3mf",
+   "bytes": 4719467,
+   "sha256": "f3852f49d98a325b4513f95b5db75a599ebcc1cf4012a1183762b75328563c88"
+  },
+  {
+   "path": "print-plates/Plate39_cover_left_v2_board_plate_v3_ODrive_bracket_v5.3mf",
+   "bytes": 4633164,
+   "sha256": "2f316bf57955c6720e5882a177e2645ff8ef9ff5fe9d6b3ffa3f9c072cd24067"
+  },
+  {
+   "path": "print-plates/Plate3_side_right.3mf",
+   "bytes": 394226,
+   "sha256": "386e1ab9d5f9894aae4eba2dd1a6240cbe18561702b310465346838ab07c04b0"
+  },
+  {
+   "path": "print-plates/Plate40_ODrive_bracket_v6_PETG.3mf",
+   "bytes": 136369,
+   "sha256": "f02b6cb8f7c9fd3029154a0a3b4fa19a4fa293788fab4c0245ac05d5b50205c7"
+  },
+  {
+   "path": "print-plates/Plate41_side_right_v2_PETG.3mf",
+   "bytes": 828459,
+   "sha256": "d1696f24b5b70f6b08b9277ece2a4e2055acd388f9747623065bafc26e939cc8"
+  },
+  {
+   "path": "print-plates/Plate42_V0_rope_guides_and_left_end_PETG.3mf",
+   "bytes": 465356,
+   "sha256": "35d0fd6c7cd4fa88db123dafd50d7fb093b01cf765840e66856c7ec655c869fc"
+  },
+  {
+   "path": "print-plates/Plate43_V0_square_frame_traveller_tie_PETG.3mf",
+   "bytes": 751897,
+   "sha256": "956e67c328ea45bf54b81c09f47ca852e0e895b50631516946ba7929165ec4be"
+  },
+  {
+   "path": "print-plates/Plate43b_V0_square_frame_traveller_tie_PETG.3mf",
+   "bytes": 698763,
+   "sha256": "deea4ad6297a2dca5ab532ae47e2835f2c799f07589916d996b18e2494c913fe"
+  },
+  {
+   "path": "print-plates/Plate43c_V0_square_frame_traveller_PETG.3mf",
+   "bytes": 667119,
+   "sha256": "359fad494c74c242a25e7c4f072b622203f5146f61a8c38641e9de8da4aea816"
+  },
+  {
+   "path": "print-plates/Plate44_V0_left_holder_PETG.3mf",
+   "bytes": 66535,
+   "sha256": "db49cb70b0389b572e0c644087dfaa44107ca41877d4b7dc26f50d35a6ddd399"
+  },
+  {
+   "path": "print-plates/Plate44b_V0_left_holder_v2_PETG.3mf",
+   "bytes": 42091,
+   "sha256": "65f63b167b8fa8c9e9651bca10606cfd154c36f9c029056d11088a11cd3ee1a9"
+  },
+  {
+   "path": "print-plates/Plate4_cover_left.3mf",
+   "bytes": 268000,
+   "sha256": "80d7491ff626d468df0526588b8666c66d434b9a1bf644a7eff6719d5be04c02"
+  },
+  {
+   "path": "print-plates/Plate5_cover_right.3mf",
+   "bytes": 300301,
+   "sha256": "eabdbb369fff020c86d90ec47f1d5bf090bc00ff02e22074fa731dc3aaad64be"
+  },
+  {
+   "path": "print-plates/Plate6_drum_gears_and_level-wind.3mf",
+   "bytes": 709661,
+   "sha256": "43870a409fc1ab17ddfd2bace84db5dc7107d95e8c00e52a526df158d05b2ce2"
+  },
+  {
+   "path": "print-plates/Plate7_exit_swivel.3mf",
+   "bytes": 579759,
+   "sha256": "9421228dea605dae1568447e027d18f5f5fa547047897891637a51ae0eb41415"
+  },
+  {
+   "path": "print-plates/Plate8_rack_mount_and_latch.3mf",
+   "bytes": 575634,
+   "sha256": "88866d1f420b822faa062a35658616ee32672ea0b3ea21971bbc824c38bbf544"
+  },
+  {
+   "path": "print-plates/Plate9_electronics_mounts_and_bearing_cheeks.3mf",
+   "bytes": 952649,
+   "sha256": "8c83b0b44c0ab0ef30d9a343dae2b22dbd0b46ce11dc10042854909adbd49d4e"
+  },
+  {
+   "path": "print-plates/README.md",
+   "bytes": 16658,
+   "sha256": "21deb2b536c7ce4b13fa01b764462b20ff5deaf6593dd5b7139ad1719f88ed3b"
   },
   {
    "path": "printed-parts/battery_front_pad.step",
@@ -2261,6 +2967,331 @@
    "path": "printed-parts/drum_v4.stl",
    "bytes": 1353184,
    "sha256": "c967decbee2f8782639da924e9384e6b16b56a977a97f6891a8d77c24e7b2cde"
+  },
+  {
+   "path": "printed-parts/dxf/battery_front_pad.dxf",
+   "bytes": 19404,
+   "sha256": "e198fb55e6db35436a89e8af99e0c6b2b2e015c7efc1e4aa72b5b3e6cd1db45f"
+  },
+  {
+   "path": "printed-parts/dxf/battery_hold_down_pad.dxf",
+   "bytes": 19220,
+   "sha256": "d2291d14b0625fe0f0ce69fdfe9b537f5d0fcf3e661952d6665392ca3fe422c2"
+  },
+  {
+   "path": "printed-parts/dxf/battery_separator_pad.dxf",
+   "bytes": 19228,
+   "sha256": "a1c34c7b36c52a35403dc1943f821445cce1d7f11fcbf829c06aee5a0404a559"
+  },
+  {
+   "path": "printed-parts/dxf/bearing_cheek_left_front_v2.dxf",
+   "bytes": 19894,
+   "sha256": "0507d706e0623caa72b929d6f9cc931896d1a7314a784a90ed8fe330296cadcd"
+  },
+  {
+   "path": "printed-parts/dxf/bearing_cheek_left_rear_v2.dxf",
+   "bytes": 19894,
+   "sha256": "b467be3f5b68a9ab2cc1c0ca256b048de0b85859346e1b5a89bfb378e9eec0e3"
+  },
+  {
+   "path": "printed-parts/dxf/bearing_cheek_right_front_v2.dxf",
+   "bytes": 19893,
+   "sha256": "8299786e43cf62e5024110b0660b1d0db0a161eca8dea2156d62903d33243023"
+  },
+  {
+   "path": "printed-parts/dxf/bearing_cheek_right_rear_v2.dxf",
+   "bytes": 19893,
+   "sha256": "6a68085bafdf8fae0c29e9da62d03e484f38625cf1bdc1f0347a1cedecca2036"
+  },
+  {
+   "path": "printed-parts/dxf/bearing_holder_left_v2.dxf",
+   "bytes": 19894,
+   "sha256": "5000208df07a6aded3b8b0145af83a7e531d186054a923870e3a04285c601cf2"
+  },
+  {
+   "path": "printed-parts/dxf/bearing_holder_left_v2_cross_section.dxf",
+   "bytes": 27145,
+   "sha256": "880b09dd20928b04fe254a61a638b7986d53df088d794a3838ab85978a600848"
+  },
+  {
+   "path": "printed-parts/dxf/bearing_holder_right_v2.dxf",
+   "bytes": 19895,
+   "sha256": "fa8c86b83d0a52195185adedee6914c74bedbca7b19cc540435be5e23980b473"
+  },
+  {
+   "path": "printed-parts/dxf/bearing_holder_right_v2_cross_section.dxf",
+   "bytes": 27138,
+   "sha256": "05e9cf80e1bb6e0649e97796fcf1247fe27584f673f179ea8020d4132634786a"
+  },
+  {
+   "path": "printed-parts/dxf/cheek_nut_keeper.dxf",
+   "bytes": 21952,
+   "sha256": "557ce86ed48630a9fb8c268d799f249b9f5f89e3675716691f838a7bd9a827ec"
+  },
+  {
+   "path": "printed-parts/dxf/contact_sheet.png",
+   "bytes": 320140,
+   "sha256": "1519e4be1a4f234be6984d68c132a49c03dc2ab0f397f521aec427242332791a"
+  },
+  {
+   "path": "printed-parts/dxf/cover_left_v2.dxf",
+   "bytes": 24035,
+   "sha256": "bad3d3eb0ec70c2ebbb5ae1c09078a2918d5fcaa564d509ff850ede68304038d"
+  },
+  {
+   "path": "printed-parts/dxf/cover_left_v2_cross_section.dxf",
+   "bytes": 20007,
+   "sha256": "45d4a23b865c7289e60f16644df52b92e0beba4d078c49f73ba179b196060c9f"
+  },
+  {
+   "path": "printed-parts/dxf/cover_right_v2.dxf",
+   "bytes": 25401,
+   "sha256": "8c9c1fd9d459bfe2e1fc14cbb03e76664b1db4877102a30c4adb282ffbc397f4"
+  },
+  {
+   "path": "printed-parts/dxf/cover_right_v2_cross_section.dxf",
+   "bytes": 20043,
+   "sha256": "5154e5034138800517cd17a93d4b5b70b529c3d94218d475f194f3727dbd190d"
+  },
+  {
+   "path": "printed-parts/dxf/drum_gear_27T.dxf",
+   "bytes": 178162,
+   "sha256": "c423a518765379e142f97bfdef5ed9c6f83b5fad356f551df4d6f79efa522367"
+  },
+  {
+   "path": "printed-parts/dxf/drum_v4.dxf",
+   "bytes": 18899,
+   "sha256": "2b006f53c21f743b3ede70a94062efba44466c170288ee55fc94fa05bf5b0090"
+  },
+  {
+   "path": "printed-parts/dxf/drum_v4_cross_section.dxf",
+   "bytes": 44644,
+   "sha256": "212a4e7810895391955efb6b78fcfbb8cd0326021d552f3710fc50cdd493f97c"
+  },
+  {
+   "path": "printed-parts/dxf/exit_bearing_housing_v3.dxf",
+   "bytes": 37360,
+   "sha256": "ff511a073beb78c5025d90ecba682d0e463f9410cb00b104cc677215402491da"
+  },
+  {
+   "path": "printed-parts/dxf/exit_bearing_housing_v3_cross_section.dxf",
+   "bytes": 29244,
+   "sha256": "58a2f656880f1ba910977d8d187a580447c38f3a2560a77d987c641290931939"
+  },
+  {
+   "path": "printed-parts/dxf/exit_carrier_v6.dxf",
+   "bytes": 26148,
+   "sha256": "d81cc0813be7d358928c3469d8b260131386d3f15d38360b7b978adab903f3fd"
+  },
+  {
+   "path": "printed-parts/dxf/exit_carrier_v6_cross_section.dxf",
+   "bytes": 42167,
+   "sha256": "a12abd783b47cecbb775e78c2670200cadd4fb3944578c1ce595646defa389ba"
+  },
+  {
+   "path": "printed-parts/dxf/exit_clamp_bar_left_v6.dxf",
+   "bytes": 23128,
+   "sha256": "177cd9ff86baebef4a9604977ff346bb7d1ad57652528dca98d99ec1c04b4c07"
+  },
+  {
+   "path": "printed-parts/dxf/exit_clamp_bar_right_v6.dxf",
+   "bytes": 23187,
+   "sha256": "0a965ea1044f95377c397660228f80b4f9c31e3b9c11872c8e5a8a8f425b15ba"
+  },
+  {
+   "path": "printed-parts/dxf/exit_front_retainer_v3.dxf",
+   "bytes": 64627,
+   "sha256": "546fa0d28963fda2b189981ee51d8e470903a2410f921de0e04e7d7dd198fdcf"
+  },
+  {
+   "path": "printed-parts/dxf/exit_rear_retainer_v4.dxf",
+   "bytes": 27103,
+   "sha256": "f734b752c7f8a0de6b5f5d7175f7f761cf4c6c0342dbce96ca548828d8861d97"
+  },
+  {
+   "path": "printed-parts/dxf/fan_duct_frame.dxf",
+   "bytes": 20011,
+   "sha256": "8e0eaded959da7645f9f8b4c2ddbd431650f77167a32c26a1b7fc20828ecd36c"
+  },
+  {
+   "path": "printed-parts/dxf/fixed_roller_bracket_v3.dxf",
+   "bytes": 93807,
+   "sha256": "bf3ee22d07bf030443610128cd0f57a867953ef573787592c7be7668fa4e5198"
+  },
+  {
+   "path": "printed-parts/dxf/frame.dxf",
+   "bytes": 26333,
+   "sha256": "9a4234d764b26c92815aeaf9407fbd68668c814a6516e9a69efa1500cd502a1e"
+  },
+  {
+   "path": "printed-parts/dxf/frame_cross_section.dxf",
+   "bytes": 20675,
+   "sha256": "d3a402945aa73c058597a4ded5eeab6f4f709a833b960e77758a9df3fd9e0323"
+  },
+  {
+   "path": "printed-parts/dxf/front_board_plate_v3.dxf",
+   "bytes": 23713,
+   "sha256": "bb457b1e36ef6a82d53469c4c6d1c6dc7b03271da9322679738a94f829107d90"
+  },
+  {
+   "path": "printed-parts/dxf/front_board_plate_v3_cross_section.dxf",
+   "bytes": 20149,
+   "sha256": "c921faa0f44bed6c478a54a1082ef80b742471df7dc297a35d98574c57ae4279"
+  },
+  {
+   "path": "printed-parts/dxf/gear_tie.dxf",
+   "bytes": 20220,
+   "sha256": "6769501d1a9777f22cd50a573bc8886049a980e35697d99b3c9f9ed769d85e43"
+  },
+  {
+   "path": "printed-parts/dxf/gear_tie_cross_section.dxf",
+   "bytes": 19826,
+   "sha256": "87a1adbdcbb406f61e63a3a081ecb57e647cdcf83a24fbe088378f40eb302a17"
+  },
+  {
+   "path": "printed-parts/dxf/left_screw_end_holder_L1b.dxf",
+   "bytes": 22965,
+   "sha256": "7198f86634bc3270be7e5c8ca13c022fd8a9f6f091785656674ee7de424add2f"
+  },
+  {
+   "path": "printed-parts/dxf/odrive_bracket_v6.dxf",
+   "bytes": 33067,
+   "sha256": "680dbea0d00c203a2e81d11bb31fed07d5699c21f31d91411ff1105f7426cb6b"
+  },
+  {
+   "path": "printed-parts/dxf/odrive_bracket_v6_cross_section.dxf",
+   "bytes": 20014,
+   "sha256": "98721d00056ccacfb7b8bc66f93327006fc81a095f6533c0ad8cb23fc2bbf562"
+  },
+  {
+   "path": "printed-parts/dxf/rack_mount_10lb_test.dxf",
+   "bytes": 20800,
+   "sha256": "c6f4e4b97dddf1aa2387903969a8330f49438d11e6ced888b43e599bed195978"
+  },
+  {
+   "path": "printed-parts/dxf/rack_mount_10lb_test_cross_section.dxf",
+   "bytes": 43759,
+   "sha256": "a43ccbc745112a4e7643134c3c6130650c897dfda22a40edb1f545400b355d23"
+  },
+  {
+   "path": "printed-parts/dxf/rack_mount_nut_bar_left.dxf",
+   "bytes": 22531,
+   "sha256": "a0a359cdb404c8203ef0ade11f048bc83d081890903e71fd80119bd105fa7812"
+  },
+  {
+   "path": "printed-parts/dxf/rack_mount_nut_bar_right.dxf",
+   "bytes": 22514,
+   "sha256": "c6a01a7555ccf8433490c2938d2a0a3a693cd8132ba76383b72be4201b500b15"
+  },
+  {
+   "path": "printed-parts/dxf/README.md",
+   "bytes": 10852,
+   "sha256": "bf2c6c18eaa12883e1f9df6941ff74941b97160087791dbf3eec0d2f84adab09"
+  },
+  {
+   "path": "printed-parts/dxf/rear_io_panel_v3.dxf",
+   "bytes": 20367,
+   "sha256": "831cd07310665160fcc4ff0737e014b67e2f0a4bdc76ccc2c9aaa9cc442d7a9a"
+  },
+  {
+   "path": "printed-parts/dxf/rope_maze_plate.dxf",
+   "bytes": 31324,
+   "sha256": "93999e640fcfab762953f21a70ec4f1db30204787ae67ab1f504a0b0b3621a24"
+  },
+  {
+   "path": "printed-parts/dxf/screen_mount_left.dxf",
+   "bytes": 20505,
+   "sha256": "18d121f19dfcb6b913dd0dff77048d29b1e65e85f354d6c9f7055435979b9a60"
+  },
+  {
+   "path": "printed-parts/dxf/screen_mount_left_cross_section.dxf",
+   "bytes": 19348,
+   "sha256": "08f3ea104769bd6b98ff9cde3983c7e3163ed68887491c15e4f5ed83aaebb899"
+  },
+  {
+   "path": "printed-parts/dxf/screen_mount_right.dxf",
+   "bytes": 20517,
+   "sha256": "1bfc8da3d88b34be4c1f569097337ab37c7737478edea9371e9d70e14164bad0"
+  },
+  {
+   "path": "printed-parts/dxf/screen_mount_right_cross_section.dxf",
+   "bytes": 21232,
+   "sha256": "31cf39f422d6aa8aa88904d5876746ed1a8eef20801be5f128cf181996f92feb"
+  },
+  {
+   "path": "printed-parts/dxf/screw_end_tower_v3.dxf",
+   "bytes": 34858,
+   "sha256": "c588b5f5f2bf75738c3010355f3173a3cb255facd9ce6302a8888b1196642b53"
+  },
+  {
+   "path": "printed-parts/dxf/screw_end_tower_v3_cross_section.dxf",
+   "bytes": 20612,
+   "sha256": "ac7ef4909fbbf6caa5cc5e283ef6234324d65440da0dee53d18ea94e451cae3b"
+  },
+  {
+   "path": "printed-parts/dxf/screw_gear_15T.dxf",
+   "bytes": 111512,
+   "sha256": "fb56465baf38c80ef28c201686d777ae568cfda130afe6564ff98b23d78ef34d"
+  },
+  {
+   "path": "printed-parts/dxf/screw_thrust_ring.dxf",
+   "bytes": 18975,
+   "sha256": "f08ca2137f15823fc09d487e122a35b4438bf6553340a49e7e387f6f085972cd"
+  },
+  {
+   "path": "printed-parts/dxf/side_left.dxf",
+   "bytes": 26012,
+   "sha256": "dc4573ed66badd13257969a6de93e5d271806cab48ac317af8b0d872bbebebd4"
+  },
+  {
+   "path": "printed-parts/dxf/side_left_cross_section.dxf",
+   "bytes": 21217,
+   "sha256": "0d8047040e4194a11402012e92bc3670ea8610b271be8d0e0a448b48fa39c546"
+  },
+  {
+   "path": "printed-parts/dxf/side_right.dxf",
+   "bytes": 22374,
+   "sha256": "139ad765f3becbb8a65c6c9236faae51673608dee925c3a2134e4817e68d61df"
+  },
+  {
+   "path": "printed-parts/dxf/side_right_cross_section.dxf",
+   "bytes": 21218,
+   "sha256": "4ae421b8eb1bd6634c53d0d6b0abca273bc1e51fd0a0e644f584cc887ce67adb"
+  },
+  {
+   "path": "printed-parts/dxf/tool_drill_template_L3b.dxf",
+   "bytes": 20906,
+   "sha256": "ca56db913302c62119d34586c86411934b3195208d7c86f74dcb32b928444a1c"
+  },
+  {
+   "path": "printed-parts/dxf/tool_magnet_centring_cap.dxf",
+   "bytes": 18974,
+   "sha256": "3dacaf5afd27bfaaa5c8e7a93d791575b5340d648eb8b022e5236817e5417c69"
+  },
+  {
+   "path": "printed-parts/dxf/top_tie.dxf",
+   "bytes": 23212,
+   "sha256": "5090c2968eb6b84d92f6564cc31c322aadddba67199e7f7e860d483e4a75d6f0"
+  },
+  {
+   "path": "printed-parts/dxf/traveller_frame_v4.dxf",
+   "bytes": 28105,
+   "sha256": "28e445d849135ac9c938389299f8919fb2f7975c531ce46ab0fe852de34796d4"
+  },
+  {
+   "path": "printed-parts/dxf/traveller_frame_v4_cross_section.dxf",
+   "bytes": 46265,
+   "sha256": "14f00ed552152e101df26b1290e2346233d6483553a475c2976001659e6f2847"
+  },
+  {
+   "path": "printed-parts/dxf/wago_bracket_v2.dxf",
+   "bytes": 19719,
+   "sha256": "db817cf73db34673d81f089fa3941c01aab0161da0b6c9975ff1638383c03bbd"
+  },
+  {
+   "path": "printed-parts/dxf/wago_bracket_v2_cross_section.dxf",
+   "bytes": 22227,
+   "sha256": "f7b22383859b7f4c88f156a051cdf4b735180d57545186ef322a54ec2b6cde9c"
   },
   {
    "path": "printed-parts/exit_bearing_housing_v3.step",
@@ -2424,8 +3455,8 @@
   },
   {
    "path": "printed-parts/README.md",
-   "bytes": 14338,
-   "sha256": "e05334efbdec39935610687a717d3bd7326340cb7eee51b5444ee92d8badee5c"
+   "bytes": 14455,
+   "sha256": "51bddf0b9cfc1dc672c96c39d224edab10a11f00632225b60621fac00cecfbdf"
   },
   {
    "path": "printed-parts/rear_io_panel_v3.step",
@@ -2569,8 +3600,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 4672,
-   "sha256": "4b12c5d95a25117947a96f7dac9ebe590b345e7c8da6dbf93a3449d5c0cf625f"
+   "bytes": 7308,
+   "sha256": "33ce13715d4a2eb27d4d02096e866acde651d69d70cd3964c9af34acca57806d"
   },
   {
    "path": "VENDOR_CAD.md",
@@ -2579,13 +3610,13 @@
   },
   {
    "path": "VERIFY_REPORT.md",
-   "bytes": 29366,
-   "sha256": "f08c071b20b851d60aed5aae2af879a9dadb0e15a8159534d13023119c2f868e"
+   "bytes": 38527,
+   "sha256": "e09ded593305ec2d1a0bd10abe8d28014fe6cb567c72238357cb297d25673405"
   },
   {
    "path": "WIRING.md",
-   "bytes": 18180,
-   "sha256": "4910d2153e8bbd71194f261bd6b0b8c5a5a3cc33d31616788a9825591a50b0bf"
+   "bytes": 18300,
+   "sha256": "5bf5b5f0cd48fc93a877d501d11b4862adbfb4988df2efa40a62cf55e4df1264"
   }
  ],
  "verify": {
@@ -2598,5 +3629,17 @@
    }
   ],
   "privacy_hits_to_check": 0
+ },
+ "additions": {
+  "2026-11-30": [
+   "Full assembly STEP (`assembly/V0_full_assembly.step`, 22.4 MB)",
+   "DXF sections (`printed-parts/dxf/`)",
+   "Print plates (`print-plates/`)",
+   "Firmware (`firmware/`)",
+   "Pi app (`pi-app/`)",
+   "Build-alongs (`build-along/`)",
+   "Wording",
+   "Docs"
+  ]
  }
 }

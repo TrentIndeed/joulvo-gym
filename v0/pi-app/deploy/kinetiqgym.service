@@ -1,0 +1,25 @@
+[Unit]
+Description=KinetiqGym local trainer application
+After=network.target
+
+[Service]
+Type=simple
+User=kinetiq
+Group=kinetiq
+SupplementaryGroups=dialout
+WorkingDirectory=/opt/kinetiqgym/software
+EnvironmentFile=/etc/kinetiqgym.env
+ExecStart=/opt/kinetiqgym/venv/bin/python -m server --host ${KINETIQ_HOST} --port 8767 --data /var/lib/kinetiqgym/training.sqlite3 --transport ${KINETIQ_TRANSPORT}
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=5
+StateDirectory=kinetiqgym
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/kinetiqgym
+
+[Install]
+WantedBy=multi-user.target
