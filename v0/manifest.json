@@ -8,15 +8,15 @@
   "software": "GPL-3.0 (firmware/, pi-app/)"
  },
  "counts": {
-  "files": 324,
-  "bytes": 111668924,
+  "files": 327,
+  "bytes": 170394780,
   "printed_parts": 44,
   "stl": 44,
   "step": 44,
   "dxf": 63,
   "print_plates_3mf": 27,
   "assembly_step": 1,
-  "build_along_zips": 0,
+  "build_along_zips": 2,
   "firmware_files": 27,
   "pi_app_files": 56
  },
@@ -1904,6 +1904,21 @@
    "sha256": "98fd11c1ba33ebfa0d0f2616e8c72d6f1c1ed3fd380c48fbffeec32639edeb2d"
   },
   {
+   "path": "build-along/README.md",
+   "bytes": 3076,
+   "sha256": "819e514859e81fdced842bb93e8cee65c560f496a7a530dddcd290243f949f32"
+  },
+  {
+   "path": "build-along/V0_build_along_breadboard.zip",
+   "bytes": 24547692,
+   "sha256": "a73a8d3037bd022c33f7c9bf8801429cc3ce6c472307d8d4b16e8c02fe8d260b"
+  },
+  {
+   "path": "build-along/V0_build_along_electronics.zip",
+   "bytes": 34173596,
+   "sha256": "bfa3bdf210b2c67a6249ee28aeacb5eb7bdf5bf611306d65ad3015e3d7aef09a"
+  },
+  {
    "path": "BUILD.md",
    "bytes": 100482,
    "sha256": "057ceb167b6a4b0343c477e0b2e4679394048d8845b372a3d39e8489ff3d9a76"
@@ -2270,8 +2285,8 @@
   },
   {
    "path": "LICENSES.md",
-   "bytes": 2009,
-   "sha256": "a9f0316aab26dc04a03fac77a56b4d9ea2aa9294400d65f88d545c91f57b3228"
+   "bytes": 2194,
+   "sha256": "b77c1850b8ac7b851b2227b6eb751c578c5d83062f7cfc5722d2f1a9a3a4fc37"
   },
   {
    "path": "made-parts/README.md",
@@ -3480,8 +3495,8 @@
   },
   {
    "path": "VERIFY_REPORT.md",
-   "bytes": 34850,
-   "sha256": "fc4626a2b4b02ee2fd2e7b7ad7d4e298a3852314b50ea001cf75e51fd4c525e3"
+   "bytes": 36157,
+   "sha256": "6a756bafc7f685767d74bf886ef3c428ec200a6e3c747b0b1956dcdbf07375c9"
   },
   {
    "path": "WIRING.md",
@@ -3507,6 +3522,7 @@
    "Print plates (`print-plates/`)",
    "Firmware (`firmware/`)",
    "Pi app (`pi-app/`)",
+   "Build-alongs (`build-along/`)",
    "Wording",
    "Docs"
   ]

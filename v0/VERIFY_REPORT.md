@@ -1,6 +1,6 @@
 # Verify report: V0 release package
 
-Built 2026-11-27; released 2026-11-28 after the maker's review. Files added 2026-11-30 on the maker's word: see [Additions, November 30, 2026](#additions-november-30-2026) at the end.
+Built 2026-11-27; released 2026-11-28 after the maker's review. Files added 2026-11-30 on the maker's word: see [Additions, November 30, 2026](#additions-november-30-2026) at the end. Files added 2026-11-30 on the maker's word: see [Additions, November 30, 2026](#additions-november-30-2026) at the end.
 
 > V0 is not recommended to build. Nothing here is load-tested; every rating is a design estimate. These checks are about the files (geometry, versions, privacy), not about strength.
 
@@ -325,6 +325,7 @@ Added on the maker's word (November 30, 2026): the full assembly STEP, a DXF sec
 | Print plates (`print-plates/`) | 27 of the 44 plate files (13.5 MB), each one's sha256 equal to the maker's own file (copied byte for byte, never re-saved). Left out: 17 plates and the Nov 24 rack mount's file, which hold the slicer account's user number; their final parts are in `printed-parts/` as STL and STEP. No other private item in any plate file (configs, model metadata, thumbnails). |
 | Firmware (`firmware/`) | 27 files from the firmware as last flashed on V0 (0.4.2, the 20 lb bench build, environment `v0_bench_esp32s3`); `src/`, `include/`, `test/` byte-identical apart from one comment (below). `platformio.ini`: the ESP32-S3 environment's local library folder replaced by the same ArduinoJson version (7.4.2) from the PlatformIO registry; build flags unchanged. Native tests pass (195 + 209 + 512 + 4,303 + 13,051 checks, 4,050 cross-profile vectors). Not built with PlatformIO here (it would download ArduinoJson). The USB-CAN adapter and the prebuilt binaries are not included. |
 | Pi app (`pi-app/`) | 56 files: `server/` and `web/` as deployed on V0's Raspberry Pi with its Nov 26-27 changes (20 lb test limit, the Find zero pull setting, the heartbeat fix, the fault message), the `deploy/` files V0 used (installer, service, settings example, kiosk script, udev rule) and two setup docs. A research comparison page was left out (its two links removed). 87 Python and 14 JavaScript tests pass. |
+| Build-alongs (`build-along/`) | Two zips, each one folder that opens offline from `index.html`: electronics 34.2 MB (218 steps), breadboard 24.5 MB (117 steps), from the Nov 24 builds; each rebuilds byte-identical. Removed: the pictures cropped from purchase records and the code that drew them, two links to private pages, the web-font link, unused clips, a seller's listing diagram. The BMS's Bluetooth address and item number, on its label in 4 clips and 2 posters and read out in 2 voice lines, were blanked and silenced. Tested in headless Chromium from the unzipped copies over file://: every step opened, each step's audio and length matched, 32 audio samples and all 28 clips played on each page, 0 console errors, 0 failed requests, 0 requests outside the folder, no sideways scroll at phone width. |
 | Wording | Three notes in the code said the training models are independent of another company's product, by name: the name was dropped and the meaning kept (two comments and one line of page text; no behaviour changes). |
 | Docs | `BUILD.md` (4 steps) and `KNOWN_ISSUES.md` point at the firmware and the app instead of saying they are not released; `WIRING.md` notes that the bench firmware does not read the stop input; `README.md`, `LICENSES.md` and `printed-parts/README.md` list the new folders. |
 
@@ -345,8 +346,10 @@ Every file in `v0/` and every member of every ZIP and 3MF in it: text and code w
 | remote login | pi-app/README.md | 2 | allowed: a port-forward example with placeholders, no host or user |
 | other companies' products | pi-app/README.md | 1 | false positive: the nano text editor |
 | unscanned types | pi-app udev rule; the 3MF files' relationship lists | 28 | read by eye: a udev rule and package relationship XML, nothing private |
+| text in encoded images | build-along/V0_build_along_electronics.zip (index.html) | 57 | false positive: letters inside the base64 data of the 59 CAD renders embedded in the page; decoded, they carry no metadata, and the page's own text has no hits |
 
 Notes:
 
 - The ODrive endpoint list in `firmware/test/fixtures/` is ODrive's own published file (its source is in `SOURCES.md` beside it); only the tests use it.
+- JBD's own 10S wiring drawing is shown in the build-alongs' BMS steps; it is not covered by these licences (LICENSES.md).
 - Strength is still not checked: nothing here is load-tested, and neither the firmware nor the app is commissioned for general use.

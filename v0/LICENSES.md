@@ -15,6 +15,8 @@ keep their own licence (SIL Open Font License, its text beside them).
 **Names and logo:** Joulvo, Joulvo Gym and the Joulvo logo are not licensed by any of the above. See the repository's
 `LICENSE.md` for what you may and may not do with them.
 
+**JBD's drawing:** the BMS wiring drawing shown in the build-alongs' BMS steps is JBD's own 10S drawing for its SP17S005 board. It belongs to JBD and is not covered by these licences.
+
 **Supplier parts:** the bought parts (motor, motor controller, boards, screen, bearings, hubs, couplings, connectors, fuses, fan,
 packs) belong to their makers. Their CAD is not in this folder and is not covered by these licences: see
 [VENDOR_CAD.md](VENDOR_CAD.md).
