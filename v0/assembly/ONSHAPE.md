@@ -6,7 +6,7 @@ This page is for the maker: the steps to put [`V0_full_assembly.step`](V0_full_a
 anyone can open V0 in a browser without installing anything. Onshape (onshape.com) runs in the browser, and a document can be
 shared publicly by link.
 
-**Link:** (coming: paste the public document link here, in the top-level `README.md` "V0 files" box and in `v0/README.md`)
+**Link:** https://cad.onshape.com/documents/5fc0a6c68ebba410275914a4/w/45bd1a47cc913affe6380898/e/d7b9dd8ff2ab1543b532f56c (public; set up on November 30, 2026 from a slimmer copy of `V0_full_assembly.step`: the same solids and part names, without face colours or p-curves, so it fit the browser upload. Onshape gives each imported group its own colour.)
 
 ## What the file holds
 

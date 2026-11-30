@@ -56,7 +56,7 @@ Not recommended: V1 is the version to wait for. The same order as the repository
 1. Read the warnings: the note at the top of this page, [KNOWN_ISSUES.md](KNOWN_ISSUES.md) (why V0 stopped) and the
    repository's `SAFETY.md`.
 2. Watch the videos: the launch video, https://youtu.be/UKiEwrVqwjg; the V0 video is being re-uploaded (link to come).
-3. Look at the 3D model: [assembly/V0_full_assembly.step](assembly/V0_full_assembly.step), or the Onshape link (coming).
+3. Look at the 3D model: [assembly/V0_full_assembly.step](assembly/V0_full_assembly.step), or [the Onshape document](https://cad.onshape.com/documents/5fc0a6c68ebba410275914a4/w/45bd1a47cc913affe6380898/e/d7b9dd8ff2ab1543b532f56c).
 4. Buy the parts: [BOM.md](BOM.md).
 5. Print the final parts: the [print plates](print-plates/) that hold them, or the [STL files](printed-parts/) with the settings
    in their README.
