@@ -26,7 +26,7 @@ V0 as it was built, stopped on November 27, 2026. Not load-tested, and not recom
 | Build instructions | [v0/BUILD.md](v0/BUILD.md): every step, in the order V0 was built |
 | Wiring | [v0/WIRING.md](v0/WIRING.md): the power path, the BMS, the 5 V supply, CAN and USB, every wire's gauge and length |
 | Build-alongs (download) | [electronics](v0/build-along/V0_build_along_electronics.zip) and [breadboard](v0/build-along/V0_build_along_breadboard.zip): voiced step-by-step pages; unzip and open `index.html`, no internet needed ([how](v0/build-along/README.md)) |
-| Full 3D model | [v0/assembly/V0_full_assembly.step](v0/assembly/V0_full_assembly.step): every printed part in place, the bought parts as labelled boxes ([picture](v0/assembly/V0_full_assembly.png)) |
+| Full 3D model | [v0/assembly/V0_full_assembly.step](v0/assembly/V0_full_assembly.step): every printed part in place, the bought parts as plain labelled stand-ins (cylinders for the round ones, boxes for the rest) ([picture](v0/assembly/V0_full_assembly.png)) |
 | Onshape | [the full model in Onshape](https://cad.onshape.com/documents/5fc0a6c68ebba410275914a4/w/45bd1a47cc913affe6380898/e/d7b9dd8ff2ab1543b532f56c): opens in a browser with a free Onshape account ([how it was set up](v0/assembly/ONSHAPE.md)) |
 | Printed parts | [STL and STEP](v0/printed-parts/) for every part, [DXF outlines](v0/printed-parts/dxf/), and the [print plates](v0/print-plates/) (Bambu Studio 3MF) |
 | Firmware | [v0/firmware/](v0/firmware/): the bench firmware V0 ran on an ESP32-S3, capped at 20 lb |
@@ -40,7 +40,7 @@ Building V0 is not recommended: V1 is the version to wait for. If you build it a
 
 1. **Read the warnings first.** [SAFETY.md](SAFETY.md), the note at the top of [v0/README.md](v0/README.md), and
    [v0/KNOWN_ISSUES.md](v0/KNOWN_ISSUES.md): why V0 stopped (the wiring, and a fault that dropped the pull to zero mid-rep).
-2. **Watch the videos.** The launch video: https://youtu.be/UKiEwrVqwjg. The V0 video: being re-uploaded, link to come.
+2. **Watch the videos.** The launch video: https://youtu.be/UKiEwrVqwjg. The V0 video: https://youtu.be/jxUh8IuGAKQ.
 3. **Look at the 3D model.** [V0_full_assembly.step](v0/assembly/V0_full_assembly.step) opens in most CAD programs; the [Onshape
    document](https://cad.onshape.com/documents/5fc0a6c68ebba410275914a4/w/45bd1a47cc913affe6380898/e/d7b9dd8ff2ab1543b532f56c) opens it in a browser.
 4. **Buy the parts.** [v0/BOM.md](v0/BOM.md) lists every bought part with its maker, part number and a product link.

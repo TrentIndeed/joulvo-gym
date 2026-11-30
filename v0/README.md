@@ -36,7 +36,7 @@ plates as problems turned up during the build.
 | [BUILD.md](BUILD.md) | The build, step by step, in the order it was built |
 | [WIRING.md](WIRING.md) | The wiring as built: the power path, the BMS, the 5 V supply, CAN and USB, every wire's gauge and length |
 | [build-along/](build-along/) | The two build-alongs to download: [electronics](build-along/V0_build_along_electronics.zip) and [breadboard](build-along/V0_build_along_breadboard.zip), voiced step-by-step pages that open offline from `index.html` |
-| [assembly/](assembly/) | [`V0_full_assembly.step`](assembly/V0_full_assembly.step): every printed part in place, the main bought parts as plain labelled boxes ([picture](assembly/V0_full_assembly.png)); the same as `V0_assembly_with_placeholders.glb`; [ONSHAPE.md](assembly/ONSHAPE.md) for the public Onshape document (link coming) |
+| [assembly/](assembly/) | [`V0_full_assembly.step`](assembly/V0_full_assembly.step): every printed part in place, the main bought parts as plain labelled stand-ins (cylinders for the round ones, boxes for the rest) ([picture](assembly/V0_full_assembly.png)); `V0_assembly_with_placeholders.glb` has the same parts, with plain boxes for the bought ones; [the public Onshape document](https://cad.onshape.com/documents/5fc0a6c68ebba410275914a4/w/45bd1a47cc913affe6380898/e/d7b9dd8ff2ab1543b532f56c) ([how it was set up](assembly/ONSHAPE.md)) |
 | [printed-parts/](printed-parts/) | The final as-built version of every printed part: one STL (as printed) and one STEP each, with a table of versions, print settings and hand fixes in its README. `tools/` holds a drill template and a magnet centring cap. [dxf/](printed-parts/dxf/) holds a 2D section of each part (outline and holes) |
 | [print-plates/](print-plates/) | The maker's 45 print-plate files (3MF); the plates holding the final parts are listed first |
 | [made-parts/](made-parts/) | The few cutting and drilling jobs (no machined parts) |
@@ -55,7 +55,7 @@ Not recommended: V1 is the version to wait for. The same order as the repository
 
 1. Read the warnings: the note at the top of this page, [KNOWN_ISSUES.md](KNOWN_ISSUES.md) (why V0 stopped) and the
    repository's `SAFETY.md`.
-2. Watch the videos: the launch video, https://youtu.be/UKiEwrVqwjg; the V0 video is being re-uploaded (link to come).
+2. Watch the videos: the launch video, https://youtu.be/UKiEwrVqwjg; the V0 video, https://youtu.be/jxUh8IuGAKQ.
 3. Look at the 3D model: [assembly/V0_full_assembly.step](assembly/V0_full_assembly.step), or [the Onshape document](https://cad.onshape.com/documents/5fc0a6c68ebba410275914a4/w/45bd1a47cc913affe6380898/e/d7b9dd8ff2ab1543b532f56c).
 4. Buy the parts: [BOM.md](BOM.md).
 5. Print the final parts: the [print plates](print-plates/) that hold them, or the [STL files](printed-parts/) with the settings
@@ -73,7 +73,7 @@ Not recommended: V1 is the version to wait for. The same order as the repository
 ## Not in this release
 
 - **No maker's CAD.** The motor, controller, boards, screen, bearings, hubs and other bought parts are listed in the BOM; their
-  CAD comes from their makers ([VENDOR_CAD.md](VENDOR_CAD.md)). In the full assembly they are plain boxes.
+  CAD comes from their makers ([VENDOR_CAD.md](VENDOR_CAD.md)). In the full assembly they are plain stand-ins (cylinders and boxes).
 - **No commissioning.** The firmware and the app are the bench versions V0 ran, capped at 20 lb; neither is commissioned for
   general use.
 
