@@ -38,9 +38,9 @@ plates as problems turned up during the build.
 | [build-along/](build-along/) | The two build-alongs to download: [electronics](build-along/V0_build_along_electronics.zip) and [breadboard](build-along/V0_build_along_breadboard.zip), voiced step-by-step pages that open offline from `index.html` |
 | [assembly/](assembly/) | [`V0_full_assembly.step`](assembly/V0_full_assembly.step): every printed part in place, the main bought parts as plain labelled boxes ([picture](assembly/V0_full_assembly.png)); the same as `V0_assembly_with_placeholders.glb`; [ONSHAPE.md](assembly/ONSHAPE.md) for the public Onshape document (link coming) |
 | [printed-parts/](printed-parts/) | The final as-built version of every printed part: one STL (as printed) and one STEP each, with a table of versions, print settings and hand fixes in its README. `tools/` holds a drill template and a magnet centring cap. [dxf/](printed-parts/dxf/) holds a 2D section of each part (outline and holes) |
-| [print-plates/](print-plates/) | The maker's print-plate files (3MF) that can be shared, unchanged; the plates holding the final parts are listed first |
+| [print-plates/](print-plates/) | The maker's 45 print-plate files (3MF); the plates holding the final parts are listed first |
 | [made-parts/](made-parts/) | The few cutting and drilling jobs (no machined parts) |
-| [firmware/](firmware/) | The bench firmware V0 ran on an ESP32-S3 (standing in for the Teensy 4.0), capped at 20 lb |
+| [firmware/](firmware/) | The bench firmware V0 ran on an ESP32-S3 (standing in for the Teensy 4.0), capped at 20 lb, with the image V0 ran ready to flash in `prebuilt/` |
 | [pi-app/](pi-app/) | The Raspberry Pi app as it ran on V0: the server that talks to the ESP32-S3 over USB, and the touch-screen kiosk |
 | [BOM.md](BOM.md), [bom.csv](bom.csv) | The bought parts, with makers, part numbers and product links |
 | [VENDOR_CAD.md](VENDOR_CAD.md) | Where each maker publishes its own CAD (none is included here) |
@@ -74,8 +74,6 @@ Not recommended: V1 is the version to wait for. The same order as the repository
 
 - **No maker's CAD.** The motor, controller, boards, screen, bearings, hubs and other bought parts are listed in the BOM; their
   CAD comes from their makers ([VENDOR_CAD.md](VENDOR_CAD.md)). In the full assembly they are plain boxes.
-- **Not every print plate.** Some of the maker's plate files hold account data and are left out; their parts are in
-  [printed-parts/](printed-parts/) as STL and STEP ([print-plates/README.md](print-plates/README.md) lists them).
 - **No commissioning.** The firmware and the app are the bench versions V0 ran, capped at 20 lb; neither is commissioned for
   general use.
 

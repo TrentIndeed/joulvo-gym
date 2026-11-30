@@ -69,7 +69,32 @@ pio run -e v0_bench_esp32s3 -t upload --upload-port <port>     # build and flash
 - Flashing from the Pi itself: stop the app first (`sudo systemctl stop kinetiqgym`), because it holds the serial port.
 - `pio run` with no `-e` builds `teensy40`, the locked default build, not V0's.
 
-The images land in `.pio/build/v0_bench_esp32s3/`. No prebuilt image is included in this release.
+The images land in `.pio/build/v0_bench_esp32s3/`.
+
+### The prebuilt image
+
+[`prebuilt/joulvo_v0_bench_esp32s3_20lb_0.4.2_merged_0x0.bin`](prebuilt/) is the image V0 ran in its last tests, so you can
+flash it without building. Its version string reads `0.4.2-v0-bench-20lb-letgo`, and its application was built from the
+same `src/` and `include/` as here (a new build will not match it byte for byte: build tools stamp their own hashes). Its only change from the flashed file: six file paths that the Arduino core
+keeps for its log messages named a user folder on the build PC, and that name was replaced by text of the same length, with the
+image's checksum and hash recomputed ([prebuilt/NOTICES.md](prebuilt/NOTICES.md)).
+
+| | |
+|---|---|
+| SHA-256 | `454aebad6bad35a5fa7c0b2803d0948c1c1556f9d13067010077f026d06328dd` |
+| Size | 376,608 bytes |
+| Flash offset | `0x0` (one merged image: bootloader at 0x0, partition table at 0x8000, `boot_app0` at 0xE000, the application at 0x10000) |
+| Flash settings in the image | DIO, 80 MHz, 8 MB (V0's board had 16 MB; any ESP32-S3 board with 8 MB or more) |
+
+Flash it with esptool (it comes with PlatformIO, or `pip install esptool`), through the board's **UART** port:
+
+```sh
+esptool.py --chip esp32s3 --port <port> --baud 460800 write_flash 0x0 joulvo_v0_bench_esp32s3_20lb_0.4.2_merged_0x0.bin
+```
+
+Check the file first (`sha256sum`, or `certutil -hashfile <file> SHA256` on Windows) against the SHA-256 above. Then connect the Pi
+to the port marked **USB**, as above. The licences of the libraries inside the image are in
+[prebuilt/NOTICES.md](prebuilt/NOTICES.md).
 
 ### The environments in `platformio.ini`
 
@@ -176,5 +201,7 @@ anything), `configure` (a resistance profile, only while stopped), `adjust` (a n
 | `include/advanced_core.h`, `include/advanced_wire.h` | The advanced training modes (disabled) |
 | `test/` | Native tests and the endpoint-list fixture |
 | `tools/` | Test runners and `extract_endpoints.py`, which writes the endpoint header from an ODrive release's `flat_endpoints.json` |
+| `prebuilt/` | The image V0 ran, ready to flash, with the licences of the libraries inside it (`NOTICES.md`, `licenses/`) |
 
-Licence: GPL-3.0, see [LICENSE.md](LICENSE.md).
+Licence: GPL-3.0, see [LICENSE.md](LICENSE.md). The prebuilt image also holds libraries under their own licences: see
+[prebuilt/NOTICES.md](prebuilt/NOTICES.md).

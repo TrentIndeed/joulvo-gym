@@ -8,16 +8,16 @@
   "software": "GPL-3.0 (firmware/, pi-app/)"
  },
  "counts": {
-  "files": 327,
-  "bytes": 170394780,
+  "files": 350,
+  "bytes": 194248064,
   "printed_parts": 44,
   "stl": 44,
   "step": 44,
   "dxf": 63,
-  "print_plates_3mf": 27,
+  "print_plates_3mf": 45,
   "assembly_step": 1,
   "build_along_zips": 2,
-  "firmware_files": 27,
+  "firmware_files": 32,
   "pi_app_files": 56
  },
  "parts": [
@@ -2189,9 +2189,34 @@
    "sha256": "fc3f53c00579ffd733a0501fa711f622aa1efea646337bc301572073f65ea3f6"
   },
   {
+   "path": "firmware/prebuilt/joulvo_v0_bench_esp32s3_20lb_0.4.2_merged_0x0.bin",
+   "bytes": 376608,
+   "sha256": "454aebad6bad35a5fa7c0b2803d0948c1c1556f9d13067010077f026d06328dd"
+  },
+  {
+   "path": "firmware/prebuilt/licenses/Apache-2.0.txt",
+   "bytes": 10140,
+   "sha256": "bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec"
+  },
+  {
+   "path": "firmware/prebuilt/licenses/ArduinoJson-MIT.txt",
+   "bytes": 1117,
+   "sha256": "ebba0906d6c8b3daa8a1b59acb2d3a416485dd77fc10f6dd4c9ed2cbe467ee2d"
+  },
+  {
+   "path": "firmware/prebuilt/licenses/LGPL-2.1.txt",
+   "bytes": 27032,
+   "sha256": "1e7e6bae5a5bde32f1ae5a7c37a082d1ab03cf89354f7f936ac40be9e39a6531"
+  },
+  {
+   "path": "firmware/prebuilt/NOTICES.md",
+   "bytes": 2885,
+   "sha256": "00f8f4f2bf3a805ddf418f88c5d5c032a759f5defa6a546317ae03d1e6703c85"
+  },
+  {
    "path": "firmware/README.md",
-   "bytes": 13877,
-   "sha256": "cd7b1bd84ec51a2ef71580f493bd0330d7d9ab0cd444af7ae3d9d59227170fff"
+   "bytes": 15632,
+   "sha256": "14ccdea237e4a9b7de08e732d63347ff3a07bce8348fa40c37560e0e12646a2d"
   },
   {
    "path": "firmware/src/main.cpp",
@@ -2285,8 +2310,8 @@
   },
   {
    "path": "LICENSES.md",
-   "bytes": 2194,
-   "sha256": "b77c1850b8ac7b851b2227b6eb751c578c5d83062f7cfc5722d2f1a9a3a4fc37"
+   "bytes": 2357,
+   "sha256": "81d861cdbc80bb76fe700e4a6048de5270d6de2748895641f1eabd99fa8f3401"
   },
   {
    "path": "made-parts/README.md",
@@ -2574,6 +2599,11 @@
    "sha256": "fb27a4fba72dce695b102d4b5e48f28b5c33db70f0e630583aa6fb30745dc80b"
   },
   {
+   "path": "print-plates/Nov24_rack_mount_V0_mount_and_screen_side.3mf",
+   "bytes": 448944,
+   "sha256": "c18b4ed49621c3dac13afc687bdb52171ef7f64199ff5ffabc32e65608668714"
+  },
+  {
    "path": "print-plates/Plate10_optional_battery_pads_TPU.3mf",
    "bytes": 1736,
    "sha256": "9db6303114e05a73afd6ce403a42c6204b4358cd9433870fbad4b7dd2f01b6ba"
@@ -2599,6 +2629,11 @@
    "sha256": "33996bdadace71d1f5c316480584099f9cc47b684fd57d21d1c0929a341a8ea4"
   },
   {
+   "path": "print-plates/Plate15_fixed_parts.3mf",
+   "bytes": 607991,
+   "sha256": "03c29e21b98d9886807743d288561628388a7d30333f4287311e7cab091b6fe8"
+  },
+  {
    "path": "print-plates/Plate16_wago_bracket_v2.3mf",
    "bytes": 41379,
    "sha256": "403aaf7c2b24a7fc80dae96522a09fa6e07a0b8a5c8c54f6c90ecb02819a2736"
@@ -2609,9 +2644,19 @@
    "sha256": "d935008bf4ad935f229fab789cd177443b22d1fc0c0db2699489b3892e77a680"
   },
   {
+   "path": "print-plates/Plate18_next_print.3mf",
+   "bytes": 1564689,
+   "sha256": "6740135897a357eb89b0ffe6cca6ec9650a2b993cfdfb24cf83a86beb1c648b0"
+  },
+  {
    "path": "print-plates/Plate19_rack_mount_and_no_sliding_nuts.3mf",
    "bytes": 1332863,
    "sha256": "35c124dbe7ddb540a6d2fe6c6aa6a3dfadbf40bca88143aa8b152b8cfea5f648"
+  },
+  {
+   "path": "print-plates/Plate1_frame_drum_cartridges.3mf",
+   "bytes": 692021,
+   "sha256": "d20e8a7495e2514f5837728d900590fba72467394504416fa66b50effbc9ef20"
   },
   {
    "path": "print-plates/Plate20_exit_swivel_v2.3mf",
@@ -2627,6 +2672,11 @@
    "path": "print-plates/Plate22_exit_housing_v3.3mf",
    "bytes": 234041,
    "sha256": "c5326d2b9e0baa3681c4eaa925f5c61b1b40f21b275b46c2cfa1f8acea0ad2bb"
+  },
+  {
+   "path": "print-plates/Plate23_catch_up_A.3mf",
+   "bytes": 1729425,
+   "sha256": "8deaacf76751c4a760b78fd1869fa3d84e3746d29f196789f12748cbd74de9e7"
   },
   {
    "path": "print-plates/Plate24_catch_up_B.3mf",
@@ -2659,6 +2709,11 @@
    "sha256": "1d952ada62f9b1a7171c967229138e1e8a04cddf6949fb56900b772936f97d5d"
   },
   {
+   "path": "print-plates/Plate2_side_left.3mf",
+   "bytes": 569711,
+   "sha256": "7b0d1b9d5242fb329a2ae58cb09db60efb7a713ca76ae6a7f9039e18706fbd39"
+  },
+  {
    "path": "print-plates/Plate30_print_now_PETG.3mf",
    "bytes": 568670,
    "sha256": "3199ae1f744033ebf4e7878627857e10af7aed4d3a6b72bdc8491d6329d71552"
@@ -2674,6 +2729,36 @@
    "sha256": "4e0687954736c9358e08c0450a9183172caa9e73ccf477b7b9533da7f27c1aed"
   },
   {
+   "path": "print-plates/Plate33_captive_nut_gears_PETG.3mf",
+   "bytes": 297464,
+   "sha256": "03ff0a5f01c93a63da2d27f76c378681803a422146d2fa10c648edd53d7d9b21"
+  },
+  {
+   "path": "print-plates/Plate37_board_plate_v3_and_ODrive_bracket_v5.3mf",
+   "bytes": 4075969,
+   "sha256": "3f2c9175422fedddb8a7e44eb79c3f8b4b4e8efa18551017d2c6a5ebd112edfc"
+  },
+  {
+   "path": "print-plates/Plate38_cover_right_v2_board_plate_v3_ODrive_bracket_v5.3mf",
+   "bytes": 4719467,
+   "sha256": "f3852f49d98a325b4513f95b5db75a599ebcc1cf4012a1183762b75328563c88"
+  },
+  {
+   "path": "print-plates/Plate39_cover_left_v2_board_plate_v3_ODrive_bracket_v5.3mf",
+   "bytes": 4633164,
+   "sha256": "2f316bf57955c6720e5882a177e2645ff8ef9ff5fe9d6b3ffa3f9c072cd24067"
+  },
+  {
+   "path": "print-plates/Plate3_side_right.3mf",
+   "bytes": 394226,
+   "sha256": "386e1ab9d5f9894aae4eba2dd1a6240cbe18561702b310465346838ab07c04b0"
+  },
+  {
+   "path": "print-plates/Plate40_ODrive_bracket_v6_PETG.3mf",
+   "bytes": 136369,
+   "sha256": "f02b6cb8f7c9fd3029154a0a3b4fa19a4fa293788fab4c0245ac05d5b50205c7"
+  },
+  {
    "path": "print-plates/Plate41_side_right_v2_PETG.3mf",
    "bytes": 828459,
    "sha256": "d1696f24b5b70f6b08b9277ece2a4e2055acd388f9747623065bafc26e939cc8"
@@ -2682,6 +2767,11 @@
    "path": "print-plates/Plate42_V0_rope_guides_and_left_end_PETG.3mf",
    "bytes": 465356,
    "sha256": "35d0fd6c7cd4fa88db123dafd50d7fb093b01cf765840e66856c7ec655c869fc"
+  },
+  {
+   "path": "print-plates/Plate43_V0_square_frame_traveller_tie_PETG.3mf",
+   "bytes": 751897,
+   "sha256": "956e67c328ea45bf54b81c09f47ca852e0e895b50631516946ba7929165ec4be"
   },
   {
    "path": "print-plates/Plate43b_V0_square_frame_traveller_tie_PETG.3mf",
@@ -2704,14 +2794,39 @@
    "sha256": "65f63b167b8fa8c9e9651bca10606cfd154c36f9c029056d11088a11cd3ee1a9"
   },
   {
+   "path": "print-plates/Plate4_cover_left.3mf",
+   "bytes": 268000,
+   "sha256": "80d7491ff626d468df0526588b8666c66d434b9a1bf644a7eff6719d5be04c02"
+  },
+  {
+   "path": "print-plates/Plate5_cover_right.3mf",
+   "bytes": 300301,
+   "sha256": "eabdbb369fff020c86d90ec47f1d5bf090bc00ff02e22074fa731dc3aaad64be"
+  },
+  {
+   "path": "print-plates/Plate6_drum_gears_and_level-wind.3mf",
+   "bytes": 709661,
+   "sha256": "43870a409fc1ab17ddfd2bace84db5dc7107d95e8c00e52a526df158d05b2ce2"
+  },
+  {
    "path": "print-plates/Plate7_exit_swivel.3mf",
    "bytes": 579759,
    "sha256": "9421228dea605dae1568447e027d18f5f5fa547047897891637a51ae0eb41415"
   },
   {
+   "path": "print-plates/Plate8_rack_mount_and_latch.3mf",
+   "bytes": 575634,
+   "sha256": "88866d1f420b822faa062a35658616ee32672ea0b3ea21971bbc824c38bbf544"
+  },
+  {
+   "path": "print-plates/Plate9_electronics_mounts_and_bearing_cheeks.3mf",
+   "bytes": 952649,
+   "sha256": "8c83b0b44c0ab0ef30d9a343dae2b22dbd0b46ce11dc10042854909adbd49d4e"
+  },
+  {
    "path": "print-plates/README.md",
-   "bytes": 12822,
-   "sha256": "c6c314e43eb41e92f42dc0f7933d21349497af176831102f905f5a0361279c53"
+   "bytes": 16658,
+   "sha256": "21deb2b536c7ce4b13fa01b764462b20ff5deaf6593dd5b7139ad1719f88ed3b"
   },
   {
    "path": "printed-parts/battery_front_pad.step",
@@ -3485,8 +3600,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 7401,
-   "sha256": "a3a36b33551d997ccdf674c6b1df75a4a526d856d16c6ad1686083a331fb583c"
+   "bytes": 7197,
+   "sha256": "3a8da8c0312f62b419ece04c606227b8fac9f72fdb15a7aeabbaf5ba0355b6e4"
   },
   {
    "path": "VENDOR_CAD.md",
@@ -3495,8 +3610,8 @@
   },
   {
    "path": "VERIFY_REPORT.md",
-   "bytes": 36157,
-   "sha256": "6a756bafc7f685767d74bf886ef3c428ec200a6e3c747b0b1956dcdbf07375c9"
+   "bytes": 38527,
+   "sha256": "e09ded593305ec2d1a0bd10abe8d28014fe6cb567c72238357cb297d25673405"
   },
   {
    "path": "WIRING.md",
