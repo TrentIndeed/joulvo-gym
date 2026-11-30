@@ -1875,8 +1875,8 @@
  "files": [
   {
    "path": "assembly/ONSHAPE.md",
-   "bytes": 3443,
-   "sha256": "0e90e5944cf7b4238468eb9a38506cf301410f361bdab5d90d14aac26d5b0a2d"
+   "bytes": 3675,
+   "sha256": "d8c2449946f82719b2e2cff677a6b4f94f0e6a707c6430018e965a62b3c087ba"
   },
   {
    "path": "assembly/V0_assembly_with_placeholders.glb",
@@ -3600,8 +3600,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 7197,
-   "sha256": "3a8da8c0312f62b419ece04c606227b8fac9f72fdb15a7aeabbaf5ba0355b6e4"
+   "bytes": 7308,
+   "sha256": "33ce13715d4a2eb27d4d02096e866acde651d69d70cd3964c9af34acca57806d"
   },
   {
    "path": "VENDOR_CAD.md",
