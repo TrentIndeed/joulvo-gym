@@ -6,16 +6,17 @@ This page is for the maker: the steps to put [`V0_full_assembly.step`](V0_full_a
 anyone can open V0 in a browser without installing anything. Onshape (onshape.com) runs in the browser, and a document can be
 shared publicly by link.
 
-**Link:** https://cad.onshape.com/documents/5fc0a6c68ebba410275914a4/w/45bd1a47cc913affe6380898/e/d7b9dd8ff2ab1543b532f56c (public; set up on November 30, 2026 from a slimmer copy of `V0_full_assembly.step`: the same solids and part names, without face colours or p-curves, so it fit the browser upload. Onshape gives each imported group its own colour.)
+**Link:** https://cad.onshape.com/documents/5fc0a6c68ebba410275914a4/w/45bd1a47cc913affe6380898/e/d7b9dd8ff2ab1543b532f56c (public; set up on November 30, 2026 from a slimmer copy of `V0_full_assembly.step`: the same solids and part names, without face colours or p-curves, so it fit the browser upload. Onshape gives each imported group its own colour. Updated the same day to the round stand-ins: the imported file was updated in place, then the bought-parts group was imported on its own and swapped in with Replace instance, so the link did not change.)
 
 ## What the file holds
 
 - Every printed part of V0 in its place, named after its file in [`../printed-parts/`](../printed-parts/) and grouped like that
   folder's README (chassis, enclosure, drum, level-wind, exit swivel, electronics mounts, rack mount, battery pads). The two parts
   used twice (the cheek nut keeper and the battery hold-down pad) are in twice.
-- The main bought parts as plain see-through boxes named `PLACEHOLDER_...` at the places the CAD model gives them. They are not the
-  makers' CAD: [`../VENDOR_CAD.md`](../VENDOR_CAD.md) says where each maker publishes its own.
-- 79 solids in all (44 printed, 35 boxes), in millimetres, in the unit's coordinates: x to the right, y to the back, z up.
+- The main bought parts as plain see-through stand-ins named `PLACEHOLDER_...` at the places the CAD model gives them: a cylinder
+  (with its bore) for each round part (bearings, rollers, pulleys, axles, the shaft, the lead screw, hubs, the coupling, the
+  collar, the T8 nut, the magnet and the motor) and a box for the rest. They are not the makers' CAD: [`../VENDOR_CAD.md`](../VENDOR_CAD.md) says where each maker publishes its own.
+- 91 solids in all (44 printed, 47 stand-ins), in millimetres, in the unit's coordinates: x to the right, y to the back, z up.
 - About 22 MB.
 
 ## Steps
@@ -33,7 +34,7 @@ shared publicly by link.
 7. In the document's properties, put this text in the description:
 
    > Joulvo Gym V0, the 3D-printed prototype, stopped on November 27, 2026. Not load-tested; not recommended to build: V1 is the
-   > version to wait for. Printed parts: CERN-OHL-S-2.0. The boxes named PLACEHOLDER are bought parts, not their makers' CAD.
+   > version to wait for. Printed parts: CERN-OHL-S-2.0. The parts named PLACEHOLDER are plain stand-ins for bought parts, not their makers' CAD.
    > Files, build notes and known issues: https://github.com/TrentIndeed/joulvo-gym/tree/main/v0
 
 8. Share it publicly: **Share**, then turn on **Make public** (on the free plan it already is). Check the link in a private browser
@@ -42,9 +43,9 @@ shared publicly by link.
 
 ## Checks after import
 
-- The part count in the assembly's instance list is 79.
+- The part count in the assembly's instance list is 91.
 - `cover_left_v2` and `cover_right_v2` hide to show the drum, the level-wind and the electronics mounts inside.
-- No part name contains anything other than the release's file names and the `PLACEHOLDER_` boxes.
+- No part name contains anything other than the release's file names and the `PLACEHOLDER_` stand-ins.
 
 The same parts are also in [`V0_assembly_with_placeholders.glb`](V0_assembly_with_placeholders.glb) for viewers that open glTF,
 and each printed part is a separate STEP and STL in [`../printed-parts/`](../printed-parts/).

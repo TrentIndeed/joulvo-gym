@@ -1875,8 +1875,8 @@
  "files": [
   {
    "path": "assembly/ONSHAPE.md",
-   "bytes": 3675,
-   "sha256": "d8c2449946f82719b2e2cff677a6b4f94f0e6a707c6430018e965a62b3c087ba"
+   "bytes": 4116,
+   "sha256": "08e5c0737439146775b3c973cca081af62e8d7c1e489f01ff0ebd4ccdffd28bb"
   },
   {
    "path": "assembly/V0_assembly_with_placeholders.glb",
@@ -1885,13 +1885,13 @@
   },
   {
    "path": "assembly/V0_full_assembly.png",
-   "bytes": 130034,
-   "sha256": "70497513e6fb9a0ecd3a7d42d4ab5ab70e07b7a0960652e289fd77f1f0b9aef3"
+   "bytes": 85900,
+   "sha256": "73862ae8c7047388e75c8a1805afd87144dade6a8d92c267dc4e2e7a6b390df7"
   },
   {
    "path": "assembly/V0_full_assembly.step",
-   "bytes": 22426526,
-   "sha256": "5d77101ea8ad99508bc8b44841513736385dff294631b67f53d53944a6e41505"
+   "bytes": 22412234,
+   "sha256": "32186b5e9d1eb64eb832f71bb542d991586bca62c9e88be24558853d1d1e6f05"
   },
   {
    "path": "bom.csv",
@@ -3600,8 +3600,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 7308,
-   "sha256": "33ce13715d4a2eb27d4d02096e866acde651d69d70cd3964c9af34acca57806d"
+   "bytes": 7535,
+   "sha256": "6d9b6182ae3b90adabb01687fb7f42d056883e3022f4d4f58d66ff9e5c1336b2"
   },
   {
    "path": "VENDOR_CAD.md",
@@ -3610,8 +3610,8 @@
   },
   {
    "path": "VERIFY_REPORT.md",
-   "bytes": 38527,
-   "sha256": "e09ded593305ec2d1a0bd10abe8d28014fe6cb567c72238357cb297d25673405"
+   "bytes": 38691,
+   "sha256": "3e661f336de1733f803fd602411e9971d47967a41cccf064def03c87262ac0a3"
   },
   {
    "path": "WIRING.md",
